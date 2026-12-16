@@ -1,220 +1,172 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abteilungen &amp; Struktur – LSPD Leader-Bewerbung Scott Sanchez | Grand Roleplay</title>
-  <meta name="description" content="Abteilungen, Einheiten und Ausbildungsstruktur des LSPD unter Scott Sanchez auf Grand Roleplay.">
-  <meta name="theme-color" content="#050811">
-  <link rel="icon" type="image/svg+xml" href="assets/lspd-crest.svg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Abteilungen · LSPD Leader-Bewerbung Scott Sanchez | GRAND RP</title>
+  <meta name="description" content="Abteilungen, Spezialeinheiten und Fuhrpark am Mission Row LSPD unter Scott Sanchez.">
+  <meta name="theme-color" content="#07070a">
+  <link rel="icon" href="assets/lspd-crest.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
+  <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
+  <script src="assets/app.js" defer></script>
 </head>
 <body>
-  <div class="top-accent" aria-hidden="true"></div>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="backdrop" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container nav-inner">
+  <header class="site-header" data-header>
+    <div class="container header-inner">
       <a class="brand" href="index.html">
-        <img src="assets/lspd-crest.svg" alt="LSPD Wappen">
-        <span class="brand-text">
-          <span class="brand-title">LSPD Bewerbung</span>
-          <span class="brand-sub">Scott Sanchez • ID 170396</span>
-        </span>
+        <img src="assets/lspd-crest.svg" alt="LSPD Wappen" width="36" height="40">
+        <span><strong>GRAND RP</strong><small>LSPD · Chief of Police</small></span>
       </a>
-
-      <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="index.html">Vorstellung</a>
-        <a href="warum-ich.html">Warum ich?</a>
-        <a href="rp-konzept.html">RP verbessern</a>
-        <a href="rangkonzept.html">Rangkonzept 1–30</a>
-        <a href="abteilungen.html" class="active">Abteilungen</a>
-        <a href="schlusswort.html">Schlusswort</a>
+      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="warum-ich.html">Warum ich?</a></li>
+          <li><a href="rp-konzept.html">RP verbessern</a></li>
+          <li><a href="rangkonzept.html">Rangkonzept 1–30</a></li>
+          <li><a href="abteilungen.html" aria-current="page">Abteilungen</a></li>
+          <li><a href="schlusswort.html">Schlusswort</a></li>
+        </ul>
       </nav>
-
-      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
-        </svg>
-      </button>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Helles Design aktivieren">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <nav class="mobile-nav" aria-label="Mobile Navigation">
-    <a href="index.html">Vorstellung</a>
-    <a href="warum-ich.html">Warum ich?</a>
-    <a href="rp-konzept.html">RP verbessern</a>
-    <a href="rangkonzept.html">Rangkonzept 1–30</a>
-    <a href="abteilungen.html" class="active">Abteilungen</a>
-    <a href="schlusswort.html">Schlusswort</a>
-  </nav>
-
-  <main>
-    <section class="page-hero">
-      <div class="container reveal">
-        <span class="section-kicker">Kapitel 04 • Organisationsstruktur</span>
-        <h1>Abteilungen &amp; <span class="gradient-text">Spezialeinheiten</span></h1>
-        <p>
-          Statt dutzender unübersichtlicher Mini-Gruppen setze ich auf sechs schlagkräftige, klar definierte Abteilungen.
-          Jede Einheit hat einen festen Aufgabenbereich, klare Aufnahmekriterien und eine direkte Leitung.
-        </p>
-      </div>
+  <main id="inhalt">
+    <section class="page-hero container">
+      <p class="eyebrow" data-reveal>Kapitel 04 · Organisationsstruktur</p>
+      <h1 class="display" data-reveal style="--d:1">Abteilungen &amp; <em>Einheiten.</em></h1>
+      <p class="lead" data-reveal style="--d:2">
+        Sechs klar getrennte, schlagkräftige Abteilungen – jede mit eindeutigem Auftrag, sauberer Leitung und
+        sinnvoller Verzahnung im Mission Row PD.
+      </p>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="grid-3">
-          <article class="card reveal">
-            <div class="card-icon">PD</div>
-            <h3>Patrol Division</h3>
-            <p>
-              Das Rückgrat des LSPD. Zuständig für sichtbare Präsenz in Los Santos, Notrufe, Verkehrskontrollen,
-              Ersteingriff bei Straftaten und direkten Bürgerkontakt.
-            </p>
-            <ul class="check-list">
-              <li>24/7 Streifenpräsenz in allen Stadtteilen</li>
-              <li>Erste Anlaufstelle für Bürger &amp; Zivilisten</li>
-              <li>Grundlage für jede spätere Spezialisierung</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon gold">PA</div>
-            <h3>Police Academy &amp; HR</h3>
-            <p>
-              Verantwortlich für Bewerbungsgespräche, Grundausbildung, FTO-Begleitung, Modulprüfungen und die
-              Einarbeitung neuer Beamter.
-            </p>
-            <ul class="check-list">
-              <li>Strukturierte Theorie- und Praxismodule</li>
-              <li>Praxisnahe Streifenbegleitung durch FTOs</li>
-              <li>Freundliches, professionelles Onboarding</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon emerald">SWAT</div>
-            <h3>S.W.A.T.</h3>
-            <p>
-              Taktische Spezialeinheit für Hochrisiko-Einsätze wie Geiselnahmen, bewaffnete Raubüberfälle,
-              Zugriffe und Absicherung von Großlagen.
-            </p>
-            <ul class="check-list">
-              <li>Regelmäßige Taktik-, Funk- und Zugriffstrainings</li>
-              <li>Verhandlungs- und Sicherungsteams</li>
-              <li>Enge Abstimmung mit FIB &amp; SAHP bei Großevents</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon">CID</div>
-            <h3>Detective Bureau</h3>
-            <p>
-              Ermittlungsabteilung für komplexe Fälle, Beweissicherung, Zeugengespräche und strukturierte
-              Aufklärung organisierter Kriminalität.
-            </p>
-            <ul class="check-list">
-              <li>Saubere Fallakten und rechtssichere Beweise</li>
-              <li>Informationsaustausch mit anderen Ermittlungsbehörden</li>
-              <li>Spannendes, tiefgehendes Ermittlungs-RP</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon gold">IA</div>
-            <h3>Internal Affairs</h3>
-            <p>
-              Unabhängige Dienstaufsicht innerhalb des LSPD. Bearbeitet Bürgerbeschwerden, prüft Dienstvergehen
-              und schützt die Integrität der Organisation.
-            </p>
-            <ul class="check-list">
-              <li>Objektive, sachliche Klärung ohne Vorverurteilung</li>
-              <li>Vertrauliche Anlaufstelle für interne Konflikte</li>
-              <li>Sicherung von Regelwerkstreue &amp; Qualitätsstandards</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon emerald">ASU</div>
-            <h3>Traffic &amp; Air Support</h3>
-            <p>
-              Spezialisiert auf Verkehrssicherheit, koordinierte Verfolgungsjagden, Abschlepp- &amp; Kontrollaktionen
-              sowie taktische Luftaufklärung per Helikopter.
-            </p>
-            <ul class="check-list">
-              <li>Professionelle Pursuit-Taktiken &amp; Sperren</li>
-              <li>Helikopter-Aufklärung bei Fluchten und Großlagen</li>
-              <li>Präventions- und Fahrsicherheitsevents</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
+    <section class="section-tight container">
+      <figure class="media-frame" data-reveal style="margin-bottom: 32px;">
+        <img src="assets/img/mission-row-fleet.jpg" alt="Mission Row LSPD Fuhrpark – Patrol Interceptors und S.W.A.T. Einheit" style="max-height: 390px; object-fit: cover;">
+        <figcaption class="media-caption">
           <div>
-            <span class="section-kicker">Einstieg &amp; Karriere</span>
-            <h2>Der Weg vom Bewerber zum Spezialisten</h2>
+            <small>Mission Row PD · Hinterhof &amp; Garage</small>
+            <strong>Patrol Division &amp; S.W.A.T. einsatzbereit für Los Santos</strong>
           </div>
-        </div>
+          <span class="badge badge-ooc">6 Abteilungen</span>
+        </figcaption>
+      </figure>
 
-        <div class="timeline">
-          <div class="timeline-item reveal">
-            <div class="timeline-step">SCHRITT 1</div>
-            <div>
-              <h3>Bewerbung &amp; persönliches Gespräch</h3>
-              <p>
-                Kurze, unkomplizierte Bewerbung am HQ oder über Bewerbungsphasen mit einem fairen Gespräch zu
-                RP-Verständnis, Motivation und Grundregeln.
-              </p>
-            </div>
-          </div>
+      <div class="grid-3">
+        <article class="card spotlight" data-reveal>
+          <span class="badge badge-ooc" style="margin-bottom:12px;">PD · Streifendienst</span>
+          <h3 class="h3">Patrol Division</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Das Rückgrat des LSPD: sichtbare Präsenz in allen Stadtteilen, Notrufe, Verkehrskontrollen und direkter Bürgerkontakt.
+          </p>
+          <ul class="check-list">
+            <li>24/7 Streifenpräsenz rund um Mission Row &amp; Los Santos</li>
+            <li>Erste Anlaufstelle für Bürger &amp; Notlagen</li>
+            <li>Fundament für jede weitere Spezialisierung</li>
+          </ul>
+        </article>
 
-          <div class="timeline-item reveal">
-            <div class="timeline-step">SCHRITT 2</div>
-            <div>
-              <h3>Police Academy &amp; FTO-Streifen</h3>
-              <p>
-                Kompakte Einweisung in Funkcodes, Rechtsgrundlagen, Verkehrskontrollen und Deeskalation – direkt
-                kombiniert mit echten Praxisstreifen an der Seite eines Ausbilders.
-              </p>
-            </div>
-          </div>
+        <article class="card spotlight" data-reveal style="--d:1">
+          <span class="badge badge-ic" style="margin-bottom:12px;">PA · Ausbildung</span>
+          <h3 class="h3">Police Academy &amp; HR</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Bewerbungsgespräche, Grundausbildung, FTO-Streifen und Modulprüfungen für einen starken Einstieg neuer Beamter.
+          </p>
+          <ul class="check-list">
+            <li>Praxisnahe Theorie- und Einsatzmodule</li>
+            <li>Persönliches FTO-Mentoring auf Streife</li>
+            <li>Freundliches, strukturiertes Onboarding</li>
+          </ul>
+        </article>
 
-          <div class="timeline-item reveal">
-            <div class="timeline-step">SCHRITT 3</div>
-            <div>
-              <h3>Patrol Division &amp; Spezialisierung</h3>
-              <p>
-                Nach erfolgreicher Probezeit stehen allen engagierten Officers Spezialisierungen (S.W.A.T., Detective,
-                FTO, Traffic/Air, IA) sowie der Aufstieg in Führungsrollen offen.
-              </p>
-            </div>
-          </div>
-        </div>
+        <article class="card spotlight" data-reveal style="--d:2">
+          <span class="badge badge-success" style="margin-bottom:12px;">SWAT · Taktik</span>
+          <h3 class="h3">S.W.A.T.</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Taktische Spezialeinheit für Geiselnahmen, bewaffnete Raubüberfälle, Zugriffe und Hochrisiko-Lagen.
+          </p>
+          <ul class="check-list">
+            <li>Regelmäßige Taktik-, Funk- und Zugriffstrainings</li>
+            <li>Verhandlungs- und Sicherungsteams</li>
+            <li>Abstimmung mit FIB &amp; SAHP bei Großevents</li>
+          </ul>
+        </article>
 
-        <div class="page-pager reveal">
-          <a class="pager-link" href="rangkonzept.html">
-            <span class="pager-dir">← Zurück</span>
-            <span class="pager-title">Rangkonzept (1–30)</span>
-          </a>
-          <a class="pager-link next" href="schlusswort.html">
-            <span class="pager-dir">Nächstes Kapitel →</span>
-            <span class="pager-title">Schlusswort &amp; Kurzprofil</span>
-          </a>
-        </div>
+        <article class="card spotlight" data-reveal>
+          <span class="badge badge-ooc" style="margin-bottom:12px;">CID · Ermittlung</span>
+          <h3 class="h3">Detective Bureau</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Aufklärung komplexer Straftaten, Spurensicherung, Zeugenaussagen und fundierte Fallakten gegen organisierte Kriminalität.
+          </p>
+          <ul class="check-list">
+            <li>Rechtssichere Beweis- und Aktenführung</li>
+            <li>Informationsaustausch mit anderen Behörden</li>
+            <li>Tiefgehendes, spannendes Ermittlungs-RP</li>
+          </ul>
+        </article>
+
+        <article class="card spotlight" data-reveal style="--d:1">
+          <span class="badge badge-ic" style="margin-bottom:12px;">IA · Dienstaufsicht</span>
+          <h3 class="h3">Internal Affairs</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Objektive Klärung von Bürger- und internen Beschwerden zur Wahrung von Disziplin, Fairness und Regelwerkstreue.
+          </p>
+          <ul class="check-list">
+            <li>Neutrale Prüfung ohne Vorverurteilung</li>
+            <li>Vertrauliche Anlaufstelle bei internen Konflikten</li>
+            <li>Schutz des Ansehens des LSPD</li>
+          </ul>
+        </article>
+
+        <article class="card spotlight" data-reveal style="--d:2">
+          <span class="badge badge-success" style="margin-bottom:12px;">ASU · Verkehr &amp; Luft</span>
+          <h3 class="h3">Traffic &amp; Air Support</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Verkehrssicherheit, koordinierte Verfolgungsjagden, Kontrollaktionen und Luftaufklärung per Helikopter.
+          </p>
+          <ul class="check-list">
+            <li>Saubere Pursuit-Taktiken &amp; Absperrungen</li>
+            <li>Helikopter-Unterstützung bei Fluchten</li>
+            <li>Öffentliche Fahrsicherheits- &amp; Präventionsevents</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="page-pager" data-reveal>
+        <a class="pager-link" href="rangkonzept.html">
+          <span class="pager-dir">← Zurück</span>
+          <span class="pager-title">Rangkonzept 1–30</span>
+        </a>
+        <a class="pager-link next" href="schlusswort.html">
+          <span class="pager-dir">Nächstes Kapitel →</span>
+          <span class="pager-title">Schlusswort &amp; Übersicht</span>
+        </a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 LSPD Leader-Bewerbung – <strong>Scott Sanchez</strong> (ID 170396) • Grand Roleplay</div>
+      <div>© 2026 GRAND RP · LSPD Bewerbung – <strong>Scott Sanchez</strong> (ID 170396)</div>
       <div class="footer-links">
-        <a href="index.html">Vorstellung</a>
+        <a href="index.html">Start</a>
         <a href="warum-ich.html">Warum ich?</a>
         <a href="rp-konzept.html">RP verbessern</a>
         <a href="rangkonzept.html">Rangkonzept</a>
@@ -223,7 +175,5 @@
       </div>
     </div>
   </footer>
-
-  <script src="assets/app.js"></script>
 </body>
 </html>

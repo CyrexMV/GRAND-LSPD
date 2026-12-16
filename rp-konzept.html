@@ -1,227 +1,204 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RP verbessern – LSPD Leader-Bewerbung Scott Sanchez | Grand Roleplay</title>
-  <meta name="description" content="Konzept von Scott Sanchez zur nachhaltigen Verbesserung des Roleplays im LSPD und auf Grand Roleplay.">
-  <meta name="theme-color" content="#050811">
-  <link rel="icon" type="image/svg+xml" href="assets/lspd-crest.svg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RP verbessern · LSPD Leader-Bewerbung Scott Sanchez | GRAND RP</title>
+  <meta name="description" content="Wie Scott Sanchez das Roleplay im LSPD und auf Grand Roleplay nachhaltig verbessern möchte.">
+  <meta name="theme-color" content="#07070a">
+  <link rel="icon" href="assets/lspd-crest.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
+  <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
+  <script src="assets/app.js" defer></script>
 </head>
 <body>
-  <div class="top-accent" aria-hidden="true"></div>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="backdrop" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container nav-inner">
+  <header class="site-header" data-header>
+    <div class="container header-inner">
       <a class="brand" href="index.html">
-        <img src="assets/lspd-crest.svg" alt="LSPD Wappen">
-        <span class="brand-text">
-          <span class="brand-title">LSPD Bewerbung</span>
-          <span class="brand-sub">Scott Sanchez • ID 170396</span>
-        </span>
+        <img src="assets/lspd-crest.svg" alt="LSPD Wappen" width="36" height="40">
+        <span><strong>GRAND RP</strong><small>LSPD · Chief of Police</small></span>
       </a>
-
-      <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="index.html">Vorstellung</a>
-        <a href="warum-ich.html">Warum ich?</a>
-        <a href="rp-konzept.html" class="active">RP verbessern</a>
-        <a href="rangkonzept.html">Rangkonzept 1–30</a>
-        <a href="abteilungen.html">Abteilungen</a>
-        <a href="schlusswort.html">Schlusswort</a>
+      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="warum-ich.html">Warum ich?</a></li>
+          <li><a href="rp-konzept.html" aria-current="page">RP verbessern</a></li>
+          <li><a href="rangkonzept.html">Rangkonzept 1–30</a></li>
+          <li><a href="abteilungen.html">Abteilungen</a></li>
+          <li><a href="schlusswort.html">Schlusswort</a></li>
+        </ul>
       </nav>
-
-      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
-        </svg>
-      </button>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Helles Design aktivieren">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <nav class="mobile-nav" aria-label="Mobile Navigation">
-    <a href="index.html">Vorstellung</a>
-    <a href="warum-ich.html">Warum ich?</a>
-    <a href="rp-konzept.html" class="active">RP verbessern</a>
-    <a href="rangkonzept.html">Rangkonzept 1–30</a>
-    <a href="abteilungen.html">Abteilungen</a>
-    <a href="schlusswort.html">Schlusswort</a>
-  </nav>
+  <main id="inhalt">
+    <section class="page-hero container">
+      <p class="eyebrow" data-reveal>Kapitel 02 · RP-Vision</p>
+      <h1 class="display" data-reveal style="--d:1">Wie ich das <em>RP verbessere.</em></h1>
+      <p class="lead" data-reveal style="--d:2">
+        Das LSPD begegnet täglich mehr Spielern als jede andere Fraktion. Genau dort setzen wir an:
+        weniger stumpfes Abfertigen, mehr echte Interaktion, Deeskalation und spannende Events für ganz Los Santos.
+      </p>
+    </section>
 
-  <main>
-    <section class="page-hero">
-      <div class="container reveal">
-        <span class="section-kicker">Kapitel 02 • RP-Vision &amp; Qualitätsstandards</span>
-        <h1>Wie möchte ich das <span class="gradient-text">RP verbessern?</span></h1>
-        <p>
-          Das LSPD hat täglich die meisten Berührungspunkte mit Bürgern, Gangs, Familien und anderen Staatsorganisationen.
-          Genau deshalb kann das LSPD den größten positiven Einfluss auf die gesamte Roleplay-Qualität auf dem Server ausüben.
-        </p>
+    <section class="section-tight container">
+      <figure class="media-frame" data-reveal style="margin-bottom: 32px;">
+        <img src="assets/img/mission-row-interior.jpg" alt="Mission Row LSPD Briefing Room und Einsatzleitung" style="max-height: 390px; object-fit: cover;">
+        <figcaption class="media-caption">
+          <div>
+            <small>Mission Row PD · Lagezentrum</small>
+            <strong>Strukturierte Einsatzbesprechungen &amp; RP-Qualitätsstandards</strong>
+          </div>
+          <span class="badge badge-success">RP vor Gunplay</span>
+        </figcaption>
+      </figure>
+
+      <div class="grid-3">
+        <article class="card spotlight" data-reveal>
+          <span class="bento-num">01</span>
+          <h3 class="h3" style="margin-top:8px;">RP vor Gunplay &amp; Deeskalation</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Nicht jeder Einsatz muss im Schusswechsel enden. Wir schulen gezielt Verhandlungsführung, ruhige Ansprache
+            und realistische Eskalationsstufen.
+          </p>
+          <ul class="check-list">
+            <li>Ausgebildete Verhandlungsführer bei Geiselnahmen &amp; Shoprobs</li>
+            <li>Lebendige Verkehrskontrollen statt reiner Routine-Abfertigung</li>
+            <li>Respektvoller Umgang auch bei Festnahmen im SG</li>
+          </ul>
+        </article>
+
+        <article class="card spotlight" data-reveal style="--d:1">
+          <span class="bento-num">02</span>
+          <h3 class="h3" style="margin-top:8px;">Bürgernähe &amp; Zivilisten-RP</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Zivilisten sollen im Mission Row PD einen echten Ansprechpartner finden – nicht nur Strafzettel.
+          </p>
+          <ul class="check-list">
+            <li>Regelmäßige Bürger-Sprechstunden &amp; Tag der offenen Tür</li>
+            <li>Fahrsicherheitstrainings &amp; Präventionsaktionen</li>
+            <li>Offener Empfang am HQ für Anliegen, Anzeigen &amp; Bewerbungen</li>
+          </ul>
+        </article>
+
+        <article class="card spotlight" data-reveal style="--d:2">
+          <span class="bento-num">03</span>
+          <h3 class="h3" style="margin-top:8px;">Fairplay mit Gangs &amp; Familien</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Gutes Crime-vs.-State-RP funktioniert nur auf Augenhöhe. Beide Seiten sollen Spaß an der Situation haben.
+          </p>
+          <ul class="check-list">
+            <li>Kein Power-RP, kein unnötiges Provozieren von Tatverdächtigen</li>
+            <li>Verlässliche Absprachen bei Verhandlungen</li>
+            <li>Konsequentes Durchgreifen bei OOC-Toxizität in eigenen Reihen</li>
+          </ul>
+        </article>
+
+        <article class="card spotlight" data-reveal>
+          <span class="bento-num">04</span>
+          <h3 class="h3" style="margin-top:8px;">Zusammenarbeit der Orgas</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Enge Abstimmung mit FIB, SAHP, National Guard, EMS und Government hebt Großlagen auf ein neues Niveau.
+          </p>
+          <ul class="check-list">
+            <li>Gemeinsame Taktik- und Funkübungen</li>
+            <li>Klare Einsatzleitung ohne Kompetenzgerangel</li>
+            <li>Aktiver Schutz und Unterstützung des EMS im Einsatz</li>
+          </ul>
+        </article>
+
+        <article class="card spotlight" data-reveal style="--d:1">
+          <span class="bento-num">05</span>
+          <h3 class="h3" style="margin-top:8px;">Events &amp; Abwechslung</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Geplante RP-Events halten die Motivation intern hoch und beleben die gesamte Stadt.
+          </p>
+          <ul class="check-list">
+            <li>Schwerpunkt-Verkehrskontrollen &amp; Sicherheitsaktionen</li>
+            <li>Interne Verfolgungs- und Zugriffstrainings</li>
+            <li>Öffentliche Community-Events rund um Mission Row</li>
+          </ul>
+        </article>
+
+        <article class="card spotlight" data-reveal style="--d:2">
+          <span class="bento-num">06</span>
+          <h3 class="h3" style="margin-top:8px;">Mentoring &amp; Qualitätskontrolle</h3>
+          <p style="margin-top:8px; color:var(--muted);">
+            Neue Officers werden durch echte Field Training Officers begleitet, statt allein gelassen zu werden.
+          </p>
+          <ul class="check-list">
+            <li>Praxisnahe FTO-Streifen ab Tag 1</li>
+            <li>Transparente Beschwerdeklärung über Internal Affairs</li>
+            <li>Anerkennung herausragender RP-Leistungen</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
+    <section class="section-tight container">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal>Umsetzung</p>
+        <h2 class="h2" data-reveal style="--d:1">Die ersten <em>30 Tage.</em></h2>
+      </header>
+
+      <div class="timeline">
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-step">WOCHE 1</div>
           <div>
-            <span class="section-kicker">Die 6 Säulen meines RP-Konzepts</span>
-            <h2>Konkrete Maßnahmen statt leerer Versprechen</h2>
+            <h3 class="h3">Fundament &amp; High Command</h3>
+            <p>Besetzung der Schlüsselpositionen, schlanke Dienstvorschriften, klare Funkcodes und Öffnung der Bewerbungsphase im Mission Row PD.</p>
           </div>
         </div>
-
-        <div class="grid-3">
-          <article class="card reveal">
-            <div class="card-icon emerald">01</div>
-            <h3>RP vor Gunplay &amp; Deeskalation</h3>
-            <p>
-              Nicht jeder Einsatz muss in einer Schießerei enden. Ich schule gezielt Verhandlungsführung, ruhige Ansprache
-              und kreative Lösungen bei Geiselnahmen, Shoprobs und Verkehrskontrollen.
-            </p>
-            <ul class="check-list">
-              <li>Ausgebildete Verhandlungsführer im Dienst</li>
-              <li>Realistischer Einsatz von Eskalationsstufen</li>
-              <li>Sinnvolle Gespräche statt reiner „Abfertigung“ im SG</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon">02</div>
-            <h3>Bürgernähe &amp; Zivilisten-RP</h3>
-            <p>
-              Zivilisten sollen das LSPD nicht nur als Strafzettel-Behörde erleben, sondern als verlässlichen Ansprechpartner
-              in Los Santos.
-            </p>
-            <ul class="check-list">
-              <li>Regelmäßige Bürger-Sprechstunden &amp; Tag der offenen Tür</li>
-              <li>Fahrsicherheitstrainings &amp; Präventionsaktionen</li>
-              <li>Freundliches, respektvolles Auftreten bei jeder Kontrolle</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon gold">03</div>
-            <h3>Fairplay gegenüber Gangs &amp; Familien</h3>
-            <p>
-              Gutes Crime-vs.-State-RP funktioniert nur auf Augenhöhe. Beide Seiten sollen Spaß an der Situation haben –
-              auch dann, wenn man einmal verliert.
-            </p>
-            <ul class="check-list">
-              <li>Kein Power-RP, kein unnötiges Provozieren von Tatverdächtigen</li>
-              <li>Faire Verhandlungen und saubere Übergaben</li>
-              <li>Konsequentes Vorgehen gegen OOC-Toxizität innerhalb der eigenen Reihen</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon">04</div>
-            <h3>Starke Zusammenarbeit der Orgas</h3>
-            <p>
-              Reibungslose Kommunikation mit FIB, SAHP, National Guard, EMS und Government macht Großlagen deutlich
-              spannender und realistischer.
-            </p>
-            <ul class="check-list">
-              <li>Gemeinsame Einsatzübungen und Funk-Standards</li>
-              <li>Klare Einsatzleitung und respektvolle Kompetenzteilung</li>
-              <li>Aktive Unterstützung des EMS bei Großschadenslagen</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon emerald">05</div>
-            <h3>Abwechslungsreiche Events &amp; Szenarien</h3>
-            <p>
-              Neben dem normalen Streifenalltag schaffen organisierte RP-Events langfristige Motivation für interne
-              Mitglieder und die gesamte Stadt.
-            </p>
-            <ul class="check-list">
-              <li>Geplante Großkontrollen &amp; Verkehrsschwerpunkte</li>
-              <li>Interne Taktik- und Verfolgungs-Trainings</li>
-              <li>Öffentliche Community-Events (z. B. Fahrzeug-Show, Spendenläufe)</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-icon gold">06</div>
-            <h3>Qualitätssicherung &amp; Feedbackkultur</h3>
-            <p>
-              Hohes RP-Niveau hält man nur durch kontinuierliche Begleitung. Neue Officers erhalten echte Mentoren statt
-              nach fünf Minuten allein gelassen zu werden.
-            </p>
-            <ul class="check-list">
-              <li>Praxisnahe FTO-Begleitung (Field Training Officer) auf Streife</li>
-              <li>Transparente Beschwerde- und Klärungsstelle durch Internal Affairs</li>
-              <li>Anerkennung von außergewöhnlich gutem RP (Officer of the Week)</li>
-            </ul>
-          </article>
+        <div class="timeline-item" data-reveal style="--d:1">
+          <div class="timeline-step">WOCHE 2</div>
+          <div>
+            <h3 class="h3">Ausbildungsoffensive &amp; Präsenz</h3>
+            <p>Strukturierte Academy-Lehrgänge, intensive FTO-Streifen, gemeinsame Abstimmungen mit SAHP/FIB/EMS/GOV und Aufbau von S.W.A.T. &amp; Detectives.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal style="--d:2">
+          <div class="timeline-step">WOCHE 3–4</div>
+          <div>
+            <h3 class="h3">Community-Events &amp; Feinschliff</h3>
+            <p>Erste öffentliche LSPD-Events für Zivilisten, Auswertung des internen Feedbacks und nachhaltige Festigung unserer RP-Standards.</p>
+          </div>
         </div>
       </div>
-    </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="section-kicker">Umsetzungsplan • Erste 30 Tage</span>
-            <h2>So setze ich das Konzept ab Tag 1 um</h2>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-item reveal">
-            <div class="timeline-step">WOCHE 1</div>
-            <div>
-              <h3>Fundament &amp; Kern-Team aufbauen</h3>
-              <p>
-                Besetzung der Schlüsselpositionen im High Command und in den Abteilungsleitungen, Einrichtung klarer
-                Dienstvorschriften, Funkcodes und eines schlanken Bewerbungs- &amp; Ausbildungsprozesses.
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-step">WOCHE 2</div>
-            <div>
-              <h3>Ausbildungsoffensive &amp; Streifenpräsenz</h3>
-              <p>
-                Strukturierte Rekrutierung neuer Officers, intensive FTO-Streifen, erste gemeinsame Abstimmungen mit
-                SAHP, FIB, EMS und GOV sowie Aufbau der S.W.A.T.- und Detective-Einheiten.
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-step">WOCHE 3–4</div>
-            <div>
-              <h3>Community-Events &amp; Feinschliff</h3>
-              <p>
-                Durchführung erster öffentlicher LSPD-Events für Zivilisten, Auswertung des internen Feedbacks,
-                Optimierung von Abläufen und Etablierung einer dauerhaft hohen RP-Qualität.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="page-pager reveal">
-          <a class="pager-link" href="warum-ich.html">
-            <span class="pager-dir">← Zurück</span>
-            <span class="pager-title">Warum genau ich Leader?</span>
-          </a>
-          <a class="pager-link next" href="rangkonzept.html">
-            <span class="pager-dir">Nächstes Kapitel →</span>
-            <span class="pager-title">Rangkonzept (1–30)</span>
-          </a>
-        </div>
+      <div class="page-pager" data-reveal>
+        <a class="pager-link" href="warum-ich.html">
+          <span class="pager-dir">← Zurück</span>
+          <span class="pager-title">Warum genau ich Leader?</span>
+        </a>
+        <a class="pager-link next" href="rangkonzept.html">
+          <span class="pager-dir">Nächstes Kapitel →</span>
+          <span class="pager-title">Rangkonzept 1–30</span>
+        </a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 LSPD Leader-Bewerbung – <strong>Scott Sanchez</strong> (ID 170396) • Grand Roleplay</div>
+      <div>© 2026 GRAND RP · LSPD Bewerbung – <strong>Scott Sanchez</strong> (ID 170396)</div>
       <div class="footer-links">
-        <a href="index.html">Vorstellung</a>
+        <a href="index.html">Start</a>
         <a href="warum-ich.html">Warum ich?</a>
         <a href="rp-konzept.html">RP verbessern</a>
         <a href="rangkonzept.html">Rangkonzept</a>
@@ -230,7 +207,5 @@
       </div>
     </div>
   </footer>
-
-  <script src="assets/app.js"></script>
 </body>
 </html>
