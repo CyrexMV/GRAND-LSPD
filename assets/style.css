@@ -70,9 +70,10 @@
   --radius-lg: 22px;
   --radius-xl: 28px;
 
-  --container: 1200px;
-  --gutter: clamp(16px, 4vw, 40px);
-  --header-h: 76px;
+  --container: 1140px;
+  --gutter: clamp(18px, 3.5vw, 40px);
+  --header-h: 72px;
+  --sidebar-w: 256px;
 
   --ease-out: cubic-bezier(.16, 1, .3, 1);
   --ease-spring: cubic-bezier(.22, 1.3, .36, 1);
@@ -90,7 +91,7 @@
 html {
   background: var(--bg);
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-h) + 28px);
+  scroll-padding-top: 28px;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -98,6 +99,7 @@ body {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
+  padding-left: var(--sidebar-w);
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.66;
@@ -187,50 +189,60 @@ p, li { text-wrap: pretty; }
 .section-tight { padding-block: clamp(38px, 4.8vw, 64px); }
 
 /* --------------------------------------------------------------------------
-   Header & Navigation
+   Left Sidebar Navigation (Desktop) & Top Bar (Mobile)
    -------------------------------------------------------------------------- */
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-w);
+  height: 100dvh;
   z-index: 120;
-  height: var(--header-h);
-  border-bottom: 1px solid transparent;
-  transition: background .28s var(--ease-out), border-color .28s var(--ease-out), backdrop-filter .28s var(--ease-out);
+  background: color-mix(in srgb, var(--bg-elev) 82%, transparent);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border-right: 1px solid var(--line);
+  box-shadow: 12px 0 40px -24px var(--shadow-color);
+  transition: background .28s var(--ease-out), border-color .28s var(--ease-out);
 }
 
 .site-header.is-scrolled {
-  background: color-mix(in srgb, var(--bg) 82%, transparent);
-  backdrop-filter: blur(20px) saturate(140%);
-  -webkit-backdrop-filter: blur(20px) saturate(140%);
-  border-bottom-color: var(--line);
+  border-right-color: var(--line-strong);
 }
 
 .header-inner {
+  width: 100%;
   height: 100%;
+  margin: 0;
+  padding: 24px 16px 20px;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 20px;
 }
 
 .brand {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
   flex-shrink: 0;
+  padding: 4px 6px 18px;
+  border-bottom: 1px solid var(--line);
 }
 
 .brand-crests {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding-right: 10px;
+  padding-right: 8px;
   border-right: 1px solid var(--line);
 }
 
 .brand img {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   object-fit: contain;
   filter: drop-shadow(0 4px 10px var(--glow-blue));
   transition: transform .25s var(--ease-out);
@@ -242,57 +254,89 @@ p, li { text-wrap: pretty; }
   display: flex;
   flex-direction: column;
   line-height: 1.15;
+  min-width: 0;
 }
 
 .brand strong {
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   font-weight: 700;
   letter-spacing: 0.03em;
 }
 
 .brand small {
   font-family: var(--font-mono);
-  font-size: 0.67rem;
-  letter-spacing: 0.08em;
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent-bright);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site-nav {
+  flex: 1;
+  overflow-y: auto;
 }
 
 .site-nav ul {
   display: flex;
-  align-items: center;
-  gap: 3px;
-  padding: 5px;
-  border-radius: 999px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  box-shadow: inset 0 1px 0 var(--highlight-top);
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
 }
 
 .site-nav a {
-  display: inline-flex;
+  position: relative;
+  display: flex;
   align-items: center;
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 0.855rem;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 0.89rem;
   font-weight: 500;
   color: var(--muted);
-  transition: color .2s, background .2s, box-shadow .2s;
+  border: 1px solid transparent;
+  transition: color .2s, background .2s, border-color .2s, transform .2s var(--ease-out);
   white-space: nowrap;
 }
 
-.site-nav a:hover { color: var(--text); }
+.site-nav a:hover {
+  color: var(--text);
+  background: var(--surface-2);
+  transform: translateX(3px);
+}
 
 .site-nav a[aria-current="page"] {
   color: var(--text);
   background: var(--accent-soft);
-  box-shadow: inset 0 0 0 1px var(--accent-line), 0 4px 14px -6px rgb(59 130 246 / .55);
+  border-color: var(--accent-line);
+  box-shadow: inset 0 1px 0 var(--highlight-top), 0 6px 18px -10px rgb(59 130 246 / .6);
+}
+
+.site-nav a[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 22%;
+  bottom: 22%;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--accent-bright);
 }
 
 .header-actions {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: flex-start;
+  gap: 10px;
 }
 
 .icon-btn {
@@ -923,7 +967,7 @@ p, li { text-wrap: pretty; }
    -------------------------------------------------------------------------- */
 .rank-toolbar {
   position: sticky;
-  top: calc(var(--header-h) + 10px);
+  top: 14px;
   z-index: 40;
   display: flex;
   flex-wrap: wrap;
@@ -1417,6 +1461,42 @@ p, li { text-wrap: pretty; }
    Responsive
    -------------------------------------------------------------------------- */
 @media (max-width: 960px) {
+  body {
+    padding-left: 0;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    height: var(--header-h);
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    box-shadow: none;
+  }
+
+  .header-inner {
+    width: min(100% - 2 * var(--gutter), var(--container));
+    margin-inline: auto;
+    padding: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .brand {
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  .header-actions {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+
   .hero,
   .grid-2,
   .grid-3,
