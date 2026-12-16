@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" fill="none">
+  <defs>
+    <linearGradient id="rpBg" x1="0" y1="0" x2="960" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1630"/>
+      <stop offset="100%" stop-color="#060a14"/>
+    </linearGradient>
+    <linearGradient id="stepLine" x1="80" y1="140" x2="880" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="280" rx="20" fill="url(#rpBg)"/>
+  <text x="36" y="40" fill="#93c5fd" font-family="Geist Mono, monospace" font-size="12" font-weight="600" letter-spacing="2">SO ENTSTEHT BESSERES RP IN LOS SANTOS</text>
+
+  <!-- Connecting Flow Line -->
+  <line x1="130" y1="114" x2="830" y2="114" stroke="url(#stepLine)" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <!-- Step 1 -->
+  <rect x="36" y="72" width="204" height="174" rx="16" fill="#0d1c3a" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <circle cx="72" cy="108" r="18" fill="#1d4ed8"/>
+  <text x="72" y="113" text-anchor="middle" fill="#fff" font-family="Geist Mono, monospace" font-size="12" font-weight="700">01</text>
+  <text x="54" y="156" fill="#ffffff" font-family="Geist, system-ui, sans-serif" font-size="15" font-weight="700">Erst reden</text>
+  <text x="54" y="180" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">Verhandlungen und ruhige</text>
+  <text x="54" y="198" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">Kontrollen statt direkt</text>
+  <text x="54" y="216" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">alles eskalieren zu lassen.</text>
+
+  <!-- Step 2 -->
+  <rect x="264" y="72" width="204" height="174" rx="16" fill="#0d1c3a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <circle cx="300" cy="108" r="18" fill="#0284c7"/>
+  <text x="300" y="113" text-anchor="middle" fill="#fff" font-family="Geist Mono, monospace" font-size="12" font-weight="700">02</text>
+  <text x="282" y="156" fill="#ffffff" font-family="Geist, system-ui, sans-serif" font-size="15" font-weight="700">Offenes HQ</text>
+  <text x="282" y="180" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">Besetzte Leitstelle, Events</text>
+  <text x="282" y="198" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">und echte Ansprechpartner</text>
+  <text x="282" y="216" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">für alle Zivilisten.</text>
+
+  <!-- Step 3 -->
+  <rect x="492" y="72" width="204" height="174" rx="16" fill="#0d1c3a" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <circle cx="528" cy="108" r="18" fill="#2563eb"/>
+  <text x="528" y="113" text-anchor="middle" fill="#fff" font-family="Geist Mono, monospace" font-size="12" font-weight="700">03</text>
+  <text x="510" y="156" fill="#ffffff" font-family="Geist, system-ui, sans-serif" font-size="15" font-weight="700">Fairplay</text>
+  <text x="510" y="180" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">Respekt vor Gangs und</text>
+  <text x="510" y="198" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">Familien — auch wenn man</text>
+  <text x="510" y="216" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">mal eine Lage verliert.</text>
+
+  <!-- Step 4 -->
+  <rect x="720" y="72" width="204" height="174" rx="16" fill="#0d1c3a" stroke="#4ade80" stroke-opacity="0.42"/>
+  <circle cx="756" cy="108" r="18" fill="#15803d"/>
+  <text x="756" y="113" text-anchor="middle" fill="#fff" font-family="Geist Mono, monospace" font-size="12" font-weight="700">04</text>
+  <text x="738" y="156" fill="#ffffff" font-family="Geist, system-ui, sans-serif" font-size="15" font-weight="700">Starkes Team</text>
+  <text x="738" y="180" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">FTO-Begleitung für Neue</text>
+  <text x="738" y="198" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">und enge Abstimmung mit</text>
+  <text x="738" y="216" fill="#94a3b8" font-family="Geist, system-ui, sans-serif" font-size="12">GOV, FIB, SAHP &amp; EMS.</text>
+</svg>

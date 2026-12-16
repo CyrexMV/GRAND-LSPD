@@ -9,9 +9,9 @@
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=8">
+  <link rel="stylesheet" href="assets/style.css?v=9">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=7" defer></script>
+  <script src="assets/app.js?v=9" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -29,12 +29,12 @@
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html">Start</a></li>
-          <li><a href="warum-ich.html">Warum ich?</a></li>
-          <li><a href="rp-konzept.html">RP verbessern</a></li>
-          <li><a href="rangkonzept.html" aria-current="page">Rangkonzept 1–30</a></li>
-          <li><a href="abteilungen.html">Abteilungen</a></li>
-          <li><a href="schlusswort.html">Schlusswort</a></li>
+          <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Start</a></li>
+          <li><a href="rangkonzept.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>Ränge 30–1</a></li>
+          <li><a href="abteilungen.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Abteilungen</a></li>
+          <li><a href="rp-konzept.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>RP verbessern</a></li>
+          <li><a href="warum-ich.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Warum ich?</a></li>
+          <li><a href="schlusswort.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Schlusswort</a></li>
         </ul>
       </nav>
       <div class="header-actions">
@@ -52,7 +52,7 @@
 
   <main id="inhalt">
     <section class="page-hero container">
-      <p class="eyebrow" data-reveal>Kapitel 03 · Ränge</p>
+      <p class="eyebrow" data-reveal>Kapitel 01 · Hierarchie</p>
       <h1 class="display" data-reveal style="--d:1">Rangkonzept <em>30 bis 1.</em></h1>
       <p class="lead" data-reveal style="--d:2">
         Oben steht der höchste Rang (<strong>Rang 30 · Chief of Police</strong>) und ganz unten der niedrigste (<strong>Rang 1 · Suspendiert</strong>).
@@ -61,6 +61,10 @@
     </section>
 
     <section class="section-tight container">
+      <div class="graphic-card" data-reveal style="margin-bottom: 24px;">
+        <img src="assets/img/rank-pyramid-graphic.svg" alt="Grafik der 6 LSPD Laufbahnstufen von Rang 30 bis Rang 01">
+      </div>
+
       <div class="rank-toolbar" data-reveal>
         <div class="filter-group" role="group" aria-label="Rangstufen filtern">
           <button class="filter-btn active" type="button" data-filter="all">Alle (30–1)</button>
@@ -279,6 +283,10 @@
     <section class="section-tight container">
       <div class="grid-2" data-reveal>
         <article class="card spotlight">
+          <div class="card-head-row">
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></span>
+            <span class="badge badge-ic">Aufstieg</span>
+          </div>
           <h3 class="h3">Wie man aufsteigt</h3>
           <ul class="check-list">
             <li>Aktiv im Dienst sein und zuverlässig mitziehen</li>
@@ -287,6 +295,10 @@
           </ul>
         </article>
         <article class="card spotlight">
+          <div class="card-head-row">
+            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <span class="badge badge-ooc">Fairness</span>
+          </div>
           <h3 class="h3">Keine Rang-Inflation</h3>
           <ul class="check-list">
             <li>Zwischen Beförderungen gibt es sinnvolle Wartezeiten</li>
@@ -297,13 +309,13 @@
       </div>
 
       <div class="page-pager" data-reveal>
-        <a class="pager-link" href="rp-konzept.html">
+        <a class="pager-link" href="index.html">
           <span class="pager-dir">← Zurück</span>
-          <span class="pager-title">RP verbessern</span>
+          <span class="pager-title">Start &amp; Vorstellung</span>
         </a>
         <a class="pager-link next" href="abteilungen.html">
           <span class="pager-dir">Weiter →</span>
-          <span class="pager-title">Abteilungen &amp; Einheiten</span>
+          <span class="pager-title">Kapitel 02 · Abteilungen</span>
         </a>
       </div>
     </section>
@@ -315,7 +327,7 @@
       <div class="rank-modal-head">
         <div>
           <div class="rank-modal-meta">
-            <span id="modal-rank-num" class="badge badge-ic">Rang 30</span>
+            <span id="modal-rank-num" class="badge badge-ic">Rang 30 / 30</span>
             <span id="modal-tier" class="badge badge-ooc">Leader</span>
           </div>
           <h3 id="modal-title" class="h2" style="font-size:1.55rem;">Chief of Police</h3>
@@ -361,10 +373,10 @@
       </div>
       <div class="footer-links">
         <a href="index.html">Start</a>
-        <a href="warum-ich.html">Warum ich?</a>
-        <a href="rp-konzept.html">RP verbessern</a>
-        <a href="rangkonzept.html">Rangkonzept</a>
+        <a href="rangkonzept.html">Ränge 30–1</a>
         <a href="abteilungen.html">Abteilungen</a>
+        <a href="rp-konzept.html">RP verbessern</a>
+        <a href="warum-ich.html">Warum ich?</a>
         <a href="schlusswort.html">Schlusswort</a>
       </div>
     </div>
