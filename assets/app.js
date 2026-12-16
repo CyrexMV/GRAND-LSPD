@@ -179,5 +179,262 @@
 
     searchInput?.addEventListener('input', applyFilters);
     applyFilters();
+
+    /* ---------- Rank Detail Modal ---------- */
+    const rankDetails = {
+      30: {
+        tier: 'Leader',
+        tasks: ['Gesamtleitung des LSPD und Repräsentation nach außen', 'Zusammenarbeit mit Government, Orga-Verwaltung und anderen Leadern', 'Letzte Entscheidung bei Struktur, Personal und Großprojekten'],
+        req: 'Ernennung durch die Organisationsverwaltung (Scott Sanchez).',
+        perms: 'Volle Befugnisse im gesamten Department, Leitungs- und Vetorecht.'
+      },
+      29: {
+        tier: 'Leitung',
+        tasks: ['Vertritt den Chief of Police in allen Bereichen', 'Koordiniert das High Command und größere Orga-Projekte', 'Ansprechpartner für Abteilungsleiter bei wichtigen Entscheidungen'],
+        req: 'Hohes Vertrauen der Leitung, starke Aktivität und nachgewiesene Führungserfahrung.',
+        perms: 'Volle Stellvertreter-Befugnis, Einstellungen, Kündigungen und Beförderungen bis High Command.'
+      },
+      28: {
+        tier: 'Leitung',
+        tasks: ['Unterstützt Chief und Deputy Chief im Tagesgeschäft', 'Überwacht Personalentwicklung, Stimmung und Abläufe', 'Leitet interne Projekte, Events und größere Besprechungen'],
+        req: 'Langjährige Erfahrung im High Command und absolut zuverlässiges Auftreten.',
+        perms: 'Führungsbefugnis über alle Abteilungen, Mitsprache bei allen Leitungsentscheidungen.'
+      },
+      27: {
+        tier: 'High Command',
+        tasks: ['Kontrolliert Dienststandards, Aktenqualität und Beförderungsvorschläge', 'Unterstützt Internal Affairs bei schwierigen Fällen', 'Achtet darauf, dass die Regeln in jeder Abteilung eingehalten werden'],
+        req: 'Bewährter Commander oder Captain mit neutraler, sachlicher Arbeitsweise.',
+        perms: 'Abteilungsübergreifende Dienstaufsicht und Prüfungsrecht.'
+      },
+      26: {
+        tier: 'High Command',
+        tasks: ['Koordiniert das Zusammenspiel zwischen Patrol, S.W.A.T., CID und Academy', 'Plant gemeinsame Einsätze mit FIB, SAHP, NG und Government', 'Übernimmt bei Großlagen die Gesamteinsatzleitung'],
+        req: 'Erfolgreiche Leitung einer Hauptabteilung als Captain.',
+        perms: 'Weisungsbefugnis gegenüber allen Abteilungen im Einsatz und Dienstalltag.'
+      },
+      25: {
+        tier: 'High Command',
+        tasks: ['Verantwortliche Leitung einer Hauptabteilung (Patrol, Academy, S.W.A.T., CID oder IA)', 'Plant Trainings, prüft Beförderungen im eigenen Bereich', 'Hält engen Kontakt zur Leitungsebene'],
+        req: 'Erfahrung als Lieutenant, klare Struktur und starke Aktivität in der jeweiligen Abteilung.',
+        perms: 'Abteilungsleitung, Aufnahme und Ausschluss innerhalb der eigenen Unit.'
+      },
+      24: {
+        tier: 'High Command',
+        tasks: ['Stellvertretende Leitung einer Hauptabteilung', 'Betreut das Personal, führt Gespräche und leitet Großlagen', 'Übernimmt bei Abwesenheit des Captains dessen Aufgaben'],
+        req: 'Bewährter Junior Lieutenant mit ruhiger Einsatzführung.',
+        perms: 'Beförderungsvorschläge, Einsatzleitung und Vertretung des Captains.'
+      },
+      23: {
+        tier: 'High Command',
+        tasks: ['Einstieg ins Command-Team und Unterstützung der Abteilungsleiter', 'Übernimmt Einsatz- und Verhandlungsleitungen bei Shoprobs oder Geiselnahmen', 'Hilft bei der Organisation von Bewerbungsphasen'],
+        req: 'Starke Leistung als Supervisor und bestandene Command-Einweisung.',
+        perms: 'Erweiterte Führungsbefugnis im Dienst und Einsatzleitung bei Großlagen.'
+      },
+      22: {
+        tier: 'Supervisor',
+        tasks: ['Bearbeitet Bürgerbeschwerden und interne Meldungen neutral und sachlich', 'Führt Anhörungen durch und dokumentiert Vorfälle sauber', 'Schützt das LSPD vor Regelverstößen und internem Stress'],
+        req: 'Absolut vertrauenswürdiges, neutrales Auftreten und top Regelwerkskenntnis.',
+        perms: 'Ermittlungsrecht bei internen Beschwerden und Empfehlung von Sanktionen.'
+      },
+      21: {
+        tier: 'Supervisor',
+        tasks: ['Hält die Verbindung zwischen Streifendienst und Spezialeinheiten', 'Organisiert regelmäßige Trainings und Schichtabläufe', 'Unterstützt die Lieutenants im operativen Geschäft'],
+        req: 'Erfahrung als Staff Sergeant und sehr gute Übersicht bei Einsätzen.',
+        perms: 'Schichtkoordination, Trainingsleitung und Prüfungsabnahme.'
+      },
+      20: {
+        tier: 'Supervisor',
+        tasks: ['Stellvertretende Leitung kleinerer Teams und Teilbereiche', 'Nimmt praktische Prüfungen ab und prüft Streifenberichte', 'Springt ein, wenn Sergeants Unterstützung brauchen'],
+        req: 'Bewährter Sergeant mit konstanter Aktivität und Vorbildfunktion.',
+        perms: 'Prüfungsberechtigung und erweiterte Aufsicht im Streifendienst.'
+      },
+      19: {
+        tier: 'Supervisor',
+        tasks: ['Leitet laufende Streifen, teilt Fahrzeuge und Funk ein', 'Übernimmt die Einsatzleitung bei Standard- und mittleren Lagen', 'Erster Ansprechpartner für Officers bei Fragen im Dienst'],
+        req: 'Erfolgreiche Zeit als Corporal und bestandene Supervisor-Prüfung.',
+        perms: 'Schicht- und Einsatzleitung, Funkkontrolle und direkte Weisungsbefugnis auf Streife.'
+      },
+      18: {
+        tier: 'Supervisor',
+        tasks: ['Erster Führungsrang als direkte Unterstützung der Sergeants', 'Achtet auf saubere Funkdisziplin und ordentliches Auftreten', 'Hilft jüngeren Officers bei Unsicherheiten im Einsatz'],
+        req: 'Gute Leistung als Senior Specialist oder Lead Officer und Führungsbereitschaft.',
+        perms: 'Unterstützende Einsatzkoordination und Vertretung des Sergeants vor Ort.'
+      },
+      17: {
+        tier: 'Spezialist',
+        tasks: ['Führender Fachspezialist innerhalb von S.W.A.T., Detective Bureau oder FTO-Team', 'Leitet interne Übungen und arbeitet neue Spezialisten ein', 'Übernimmt anspruchsvolle Aufgaben in der eigenen Einheit'],
+        req: 'Längere, sehr gute Arbeit als S.W.A.T. Operator, Detective oder FTO.',
+        perms: 'Teamführung innerhalb der Spezialeinheit und Ausbildung neuer Unit-Mitglieder.'
+      },
+      16: {
+        tier: 'Spezialist',
+        tasks: ['Taktische Spezialeinheit für Geiselnahmen, Shoprobs und Razzien', 'Sichert Gefahrenbereiche ab und führt koordinierte Zugriffe durch', 'Nimmt regelmäßig an Taktik- und Schießtrainings teil'],
+        req: 'Mindestens Rang 11+ im Streifendienst und bestandenes S.W.A.T.-Auswahlverfahren.',
+        perms: 'Zugang zu S.W.A.T.-Ausrüstung, Einsatzfahrzeugen und taktischen Einsätzen.'
+      },
+      15: {
+        tier: 'Spezialist',
+        tasks: ['Führt eigenständige Ermittlungen gegen Gangs und kriminelle Gruppen', 'Wertet Beweise aus, führt Vernehmungen und schreibt Fallakten', 'Arbeitet eng mit FIB und Staatsanwaltschaft (Government) zusammen'],
+        req: 'Bewährter Junior Detective mit sauberer, verlässlicher Aktenführung.',
+        perms: 'Zivilstreife (nach Vorgabe), eigene Ermittlungsakten und Beweissicherung.'
+      },
+      14: {
+        tier: 'Spezialist',
+        tasks: ['Einstieg in das Detective Bureau', 'Unterstützt erfahrene Detectives bei Zeugengesprächen und Spurensicherung', 'Lernt den Aufbau rechtssicherer Ermittlungsakten'],
+        req: 'Gutes RP-Verständnis, ruhige Arbeitsweise und Aufnahme ins Detective Bureau.',
+        perms: 'Mitarbeit an Ermittlungsfällen unter Anleitung erfahrener Detectives.'
+      },
+      13: {
+        tier: 'Spezialist',
+        tasks: ['Bildet neue Recruits und Cadets in Theorie und Praxis aus', 'Fährt begleitete Ausbildungsstreifen und gibt ehrliches Feedback', 'Nimmt Grund- und Modulprüfungen ab'],
+        req: 'Vorbildliches Verhalten, Geduld, Regelwerkssicherheit und FTO-Einweisung.',
+        perms: 'Ausbildungs- und Prüfungsberechtigung für Recruits, Cadets und Probationary Officers.'
+      },
+      12: {
+        tier: 'Spezialist',
+        tasks: ['Spezialist für Verfolgungsjagden, Schwerpunktkontrollen und Luftunterstützung', 'Unterstützt Bodeneinheiten mit dem Helikopter bei Fluchten', 'Hilft bei Fahrsicherheits- und Präventionsaktionen'],
+        req: 'Sehr sicheres Fahrverhalten, Flugschein (für ASU) und Einweisung.',
+        perms: 'Zugang zu schnellen Pursuit-Fahrzeugen und LSPD-Helikoptern.'
+      },
+      11: {
+        tier: 'Streifendienst',
+        tasks: ['Koordiniert mehrere Streifenwagen bei größeren Einsätzen in der Stadt', 'Bildet die Schnittstelle zwischen Patrol Division und Spezialisten', 'Unterstützt Sergeants bei der Einteilung der Streifen'],
+        req: 'Sehr erfahrener Master Officer mit starker Übersicht und Ruhe.',
+        perms: 'Vor-Ort-Koordination mehrerer Streifen und Qualifikation für Spezialisierungen.'
+      },
+      10: {
+        tier: 'Streifendienst',
+        tasks: ['Routinierter Streifenbeamter mit starker Vorbildfunktion', 'Darf Cadets auf Streife mitnehmen und ihnen Tipps für den Alltag geben', 'Bearbeitet auch komplexe Einsätze souverän'],
+        req: 'Konstante Aktivität als Senior Officer ohne negative Auffälligkeiten.',
+        perms: 'Berechtigung zur Mitnahme von Cadets und Zugang zu erweiterten Streifenfahrzeugen.'
+      },
+      9: {
+        tier: 'Streifendienst',
+        tasks: ['Ansprechpartner für jüngere Officers auf Streife', 'Übernimmt bei kleineren Einsätzen die Koordination vor Ort', 'Sorgt für sauberes, bürgernahes Auftreten im Dienst'],
+        req: 'Gute Leistung als Officer III und sicheres Auftreten im Funk und RP.',
+        perms: 'Erweiterte Einsatzverantwortung im Streifendienst.'
+      },
+      8: {
+        tier: 'Streifendienst',
+        tasks: ['Fährt selbstständig Streife und übernimmt anspruchsvollere Notrufe', 'Hilft neuen Kollegen bei Fragen zu Gesetzen und Abläufen', 'Unterstützt bei größeren Kontrollen und Absperrungen'],
+        req: 'Routinierte Arbeit als Officer II und zuverlässige Präsenz.',
+        perms: 'Volle Streifenbefugnis inklusive Unterstützung bei Spezialeinsätzen.'
+      },
+      7: {
+        tier: 'Streifendienst',
+        tasks: ['Eigenständige Bearbeitung von Verkehrskontrollen, Notrufen und Festnahmen', 'Schreibt saubere Berichte und Akten', 'Festigt Funkdisziplin und Zusammenarbeit im Team'],
+        req: 'Erfolgreiche Zeit als Officer I und gute Rückmeldungen der Supervisors.',
+        perms: 'Standard-Streifenbefugnis und Teilnahme an Aufbaumodulen.'
+      },
+      6: {
+        tier: 'Streifendienst',
+        tasks: ['Erster vollwertiger Rang nach der Probezeit', 'Fährt reguläre Streife, bearbeitet Notrufe und Verkehrskontrollen', 'Sammelt Erfahrung im täglichen Umgang mit Bürgern und Gangs'],
+        req: 'Erfolgreich abgeschlossene Probezeit als Probationary Officer.',
+        perms: 'Vollwertige Streifen- und Dienstbefugnis in der Patrol Division.'
+      },
+      5: {
+        tier: 'Ausbildung',
+        tasks: ['Probezeit nach bestandener Grundprüfung', 'Fährt im normalen Streifendienst mit und zeigt, dass das Gelernte sitzt', 'Bekommen regelmäßig kurzes Feedback von FTOs und Sergeants'],
+        req: 'Bestandene Grundausbildung als Police Cadet.',
+        perms: 'Eingeschränkte Streifenbefugnis während der Probezeit.'
+      },
+      4: {
+        tier: 'Ausbildung',
+        tasks: ['Praktische Ausbildungsphase an der Seite eines FTOs', 'Übt Verkehrskontrollen, Funkdurchsagen, Rechte verlesen und Deeskalation', 'Bereitet sich auf die praktische Abschlussprüfung vor'],
+        req: 'Abgeschlossene Theorie-Einweisung als Police Recruit.',
+        perms: 'Streifenfahrten ausschließlich in Begleitung eines FTO oder Master Officers.'
+      },
+      3: {
+        tier: 'Ausbildung',
+        tasks: ['Beginn der Grundausbildung in der Police Academy', 'Lernt Funkcodes, Dienstvorschriften, Gesetze und Serverregeln', 'Nimmt an den ersten Einweisungen am Mission Row HQ teil'],
+        req: 'Erfolgreiches Bewerbungsgespräch und Aufnahme in die Academy.',
+        perms: 'Kein selbstständiger Streifendienst, Fokus auf Einweisung und Lernen.'
+      },
+      2: {
+        tier: 'Ausbildung',
+        tasks: ['Einstiegs- und Orientierungsphase direkt nach der Einstellung', 'Bekommt Ausrüstung, Funk-Zugang und Einführung ins Mission Row HQ', 'Schnuppert in den Ablauf des Departments hinein'],
+        req: 'Angenommene Bewerbung beim LSPD.',
+        perms: 'Beobachtungs- und Orientierungsstatus im HQ.'
+      },
+      1: {
+        tier: 'Status',
+        tasks: ['Vorübergehende Freistellung vom aktiven Dienst', 'Wird genutzt, solange ein Vorfall von Internal Affairs oder der Leitung geprüft wird', 'Nach Klärung erfolgt Rückkehr in den alten Rang oder entsprechende Maßnahme'],
+        req: 'Wird nur bei laufenden Prüfungen oder Dienstvergehen temporär vergeben.',
+        perms: 'Keine Dienst-, Funk- oder Einsatzbefugnis während der Suspendierung.'
+      }
+    };
+
+    const modalBackdrop = document.querySelector('#rank-modal-backdrop');
+    const modalRankNum = document.querySelector('#modal-rank-num');
+    const modalTier = document.querySelector('#modal-tier');
+    const modalTitle = document.querySelector('#modal-title');
+    const modalDesc = document.querySelector('#modal-desc');
+    const modalTasks = document.querySelector('#modal-tasks');
+    const modalReq = document.querySelector('#modal-req');
+    const modalPerms = document.querySelector('#modal-perms');
+    const modalClose = document.querySelector('#modal-close');
+    const modalHigher = document.querySelector('#modal-higher');
+    const modalLower = document.querySelector('#modal-lower');
+
+    let currentRankNum = null;
+
+    const openRankModal = (num) => {
+      if (!modalBackdrop || !rankDetails[num]) return;
+      const row = rankList.querySelector(`.rank-row[data-rank="${num}"]`);
+      const info = rankDetails[num];
+      currentRankNum = num;
+
+      modalRankNum.textContent = `Rang ${String(num).padStart(2, '0')}`;
+      modalTier.textContent = info.tier;
+      modalTitle.textContent = row ? row.querySelector('.rank-title').textContent : `Rang ${num}`;
+      modalDesc.textContent = row ? row.querySelector('.rank-desc').textContent : '';
+      modalTasks.innerHTML = info.tasks.map((t) => `<li>${t}</li>`).join('');
+      modalReq.textContent = info.req;
+      modalPerms.textContent = info.perms;
+
+      if (modalHigher) modalHigher.disabled = num >= 30;
+      if (modalLower) modalLower.disabled = num <= 1;
+
+      modalBackdrop.classList.add('is-open');
+      modalBackdrop.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      modalClose?.focus();
+    };
+
+    const closeRankModal = () => {
+      if (!modalBackdrop) return;
+      modalBackdrop.classList.remove('is-open');
+      modalBackdrop.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    };
+
+    rows.forEach((row) => {
+      const num = Number(row.getAttribute('data-rank'));
+      row.setAttribute('tabindex', '0');
+      row.setAttribute('role', 'button');
+      row.addEventListener('click', () => openRankModal(num));
+      row.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openRankModal(num);
+        }
+      });
+    });
+
+    modalClose?.addEventListener('click', closeRankModal);
+    modalBackdrop?.addEventListener('click', (e) => {
+      if (e.target === modalBackdrop) closeRankModal();
+    });
+    modalHigher?.addEventListener('click', () => {
+      if (currentRankNum && currentRankNum < 30) openRankModal(currentRankNum + 1);
+    });
+    modalLower?.addEventListener('click', () => {
+      if (currentRankNum && currentRankNum > 1) openRankModal(currentRankNum - 1);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modalBackdrop?.classList.contains('is-open')) {
+        closeRankModal();
+      }
+    });
   }
 })();
