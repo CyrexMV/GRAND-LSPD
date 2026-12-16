@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rangkonzept (1–30) – LSPD Leader-Bewerbung Scott Sanchez | Grand Roleplay</title>
+  <meta name="description" content="Vollständiges LSPD Rangkonzept von Rang 1 (niedrig) bis Rang 30 (hoch) für Grand Roleplay.">
+  <meta name="theme-color" content="#050811">
+  <link rel="icon" type="image/svg+xml" href="assets/lspd-crest.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="top-accent" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/lspd-crest.svg" alt="LSPD Wappen">
+        <span class="brand-text">
+          <span class="brand-title">LSPD Bewerbung</span>
+          <span class="brand-sub">Scott Sanchez • ID 170396</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="index.html">Vorstellung</a>
+        <a href="warum-ich.html">Warum ich?</a>
+        <a href="rp-konzept.html">RP verbessern</a>
+        <a href="rangkonzept.html" class="active">Rangkonzept 1–30</a>
+        <a href="abteilungen.html">Abteilungen</a>
+        <a href="schlusswort.html">Schlusswort</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html">Vorstellung</a>
+    <a href="warum-ich.html">Warum ich?</a>
+    <a href="rp-konzept.html">RP verbessern</a>
+    <a href="rangkonzept.html" class="active">Rangkonzept 1–30</a>
+    <a href="abteilungen.html">Abteilungen</a>
+    <a href="schlusswort.html">Schlusswort</a>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="section-kicker">Kapitel 03 • Hierarchie &amp; Aufstiegssystem</span>
+        <h1>Rangkonzept <span class="gradient-text">1 bis 30</span> (niedrig – hoch)</h1>
+        <p>
+          Eine klare, nachvollziehbare Rangstruktur sorgt für Motivation und Ordnung im Dienstalltag.
+          Alle 30 Ränge sind von <strong>Rang 1 (niedrig)</strong> bis <strong>Rang 30 (hoch)</strong> aufgebaut und in sechs logische Laufbahnstufen gegliedert.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="rank-toolbar reveal">
+          <div class="filter-group" role="group" aria-label="Rangstufen filtern">
+            <button class="filter-btn active" type="button" data-filter="all">Alle (1–30)</button>
+            <button class="filter-btn" type="button" data-filter="academy">Ausbildung (1–5)</button>
+            <button class="filter-btn" type="button" data-filter="patrol">Streifendienst (6–11)</button>
+            <button class="filter-btn" type="button" data-filter="specialist">Spezialisten (12–17)</button>
+            <button class="filter-btn" type="button" data-filter="supervisor">Supervisors (18–22)</button>
+            <button class="filter-btn" type="button" data-filter="command">High Command (23–27)</button>
+            <button class="filter-btn" type="button" data-filter="executive">Leitung (28–30)</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input id="rank-search" class="rank-search" type="search" placeholder="Rang oder Aufgabe suchen..." aria-label="Rang suchen">
+            <span id="rank-count" class="badge-pill blue">30 / 30 Ränge</span>
+          </div>
+        </div>
+
+        <div id="rank-list" class="rank-list">
+          <!-- 1-5: Ausbildung & Status -->
+          <div class="rank-row" data-tier="academy">
+            <div class="rank-num">Rang 01</div>
+            <div class="rank-title">Suspendiert</div>
+            <div class="rank-desc">Vorübergehende Dienstfreistellung während einer laufenden Prüfung durch Internal Affairs oder Leitung.</div>
+            <span class="badge-pill">Status</span>
+          </div>
+          <div class="rank-row" data-tier="academy">
+            <div class="rank-num">Rang 02</div>
+            <div class="rank-title">Praktikant / Bewerber</div>
+            <div class="rank-desc">Einstiegs- und Orientierungsphase zur formalen Aufnahme in die Police Academy.</div>
+            <span class="badge-pill">Ausbildung</span>
+          </div>
+          <div class="rank-row" data-tier="academy">
+            <div class="rank-num">Rang 03</div>
+            <div class="rank-title">Police Recruit</div>
+            <div class="rank-desc">Beginn der Grundausbildung: Rechtskunde, Funkdisziplin, Dienstvorschriften und Server-Regelwerk.</div>
+            <span class="badge-pill">Ausbildung</span>
+          </div>
+          <div class="rank-row" data-tier="academy">
+            <div class="rank-num">Rang 04</div>
+            <div class="rank-title">Police Cadet</div>
+            <div class="rank-desc">Praktische Ausbildungsphase mit begleiteten Streifenfahrten an der Seite eines FTO.</div>
+            <span class="badge-pill">Ausbildung</span>
+          </div>
+          <div class="rank-row" data-tier="academy">
+            <div class="rank-num">Rang 05</div>
+            <div class="rank-title">Probationary Officer</div>
+            <div class="rank-desc">Probezeit nach bestandener Grundprüfung zur Festigung der Einsatz- und RP-Qualität.</div>
+            <span class="badge-pill">Ausbildung</span>
+          </div>
+
+          <!-- 6-11: Streifendienst / Patrol -->
+          <div class="rank-row" data-tier="patrol">
+            <div class="rank-num">Rang 06</div>
+            <div class="rank-title">Officer I</div>
+            <div class="rank-desc">Vollwertiger Streifenbeamter für Verkehrskontrollen, Notrufe und allgemeine Streifentätigkeit.</div>
+            <span class="badge-pill blue">Streifendienst</span>
+          </div>
+          <div class="rank-row" data-tier="patrol">
+            <div class="rank-num">Rang 07</div>
+            <div class="rank-title">Officer II</div>
+            <div class="rank-desc">Erfahrener Streifenbeamter mit sicherer Einsatzbearbeitung und eigenständiger Aktenführung.</div>
+            <span class="badge-pill blue">Streifendienst</span>
+          </div>
+          <div class="rank-row" data-tier="patrol">
+            <div class="rank-num">Rang 08</div>
+            <div class="rank-title">Officer III</div>
+            <div class="rank-desc">Routinierter Beamter, unterstützt neue Officers im Alltag und übernimmt anspruchsvollere Einsätze.</div>
+            <span class="badge-pill blue">Streifendienst</span>
+          </div>
+          <div class="rank-row" data-tier="patrol">
+            <div class="rank-num">Rang 09</div>
+            <div class="rank-title">Senior Officer</div>
+            <div class="rank-desc">Führender Streifenbeamter im Feld, erster Ansprechpartner bei kleineren Einsatzlagen.</div>
+            <span class="badge-pill blue">Streifendienst</span>
+          </div>
+          <div class="rank-row" data-tier="patrol">
+            <div class="rank-num">Rang 10</div>
+            <div class="rank-title">Master Officer</div>
+            <div class="rank-desc">Sehr erfahrener Patrol-Beamter mit Vorbildfunktion und Berechtigung zur Mitnahme von Cadets.</div>
+            <span class="badge-pill blue">Streifendienst</span>
+          </div>
+          <div class="rank-row" data-tier="patrol">
+            <div class="rank-num">Rang 11</div>
+            <div class="rank-title">Senior Lead Officer</div>
+            <div class="rank-desc">Koordiniert mehrere Streifenwagen vor Ort und bildet die Brücke zur Spezialisten- und Führungsebene.</div>
+            <span class="badge-pill blue">Streifendienst</span>
+          </div>
+
+          <!-- 12-17: Spezialisten & Einheiten -->
+          <div class="rank-row" data-tier="specialist">
+            <div class="rank-num">Rang 12</div>
+            <div class="rank-title">Traffic &amp; Air Specialist</div>
+            <div class="rank-desc">Spezialisiert auf Hochgeschwindigkeits-Verfolgungen, Verkehrsschwerpunkte und Luftunterstützung (ASU).</div>
+            <span class="badge-pill emerald">Spezialist</span>
+          </div>
+          <div class="rank-row" data-tier="specialist">
+            <div class="rank-num">Rang 13</div>
+            <div class="rank-title">Field Training Officer (FTO)</div>
+            <div class="rank-desc">Ausbilder für Praxisstreifen, Modul-Trainings, Bewertungen und Mentoring neuer Recruits/Cadets.</div>
+            <span class="badge-pill emerald">Spezialist</span>
+          </div>
+          <div class="rank-row" data-tier="specialist">
+            <div class="rank-num">Rang 14</div>
+            <div class="rank-title">Junior Detective</div>
+            <div class="rank-desc">Einstieg ins Detective Bureau: Spurensicherung, Zeugenaussagen und Unterstützung bei Ermittlungen.</div>
+            <span class="badge-pill emerald">Spezialist</span>
+          </div>
+          <div class="rank-row" data-tier="specialist">
+            <div class="rank-num">Rang 15</div>
+            <div class="rank-title">Detective</div>
+            <div class="rank-desc">Eigenständige Ermittlungen gegen kriminelle Strukturen, verdeckte Informationsbeschaffung und Aktenaufbau.</div>
+            <span class="badge-pill emerald">Spezialist</span>
+          </div>
+          <div class="rank-row" data-tier="specialist">
+            <div class="rank-num">Rang 16</div>
+            <div class="rank-title">S.W.A.T. Operator</div>
+            <div class="rank-desc">Taktische Spezialeinheit für Geiselnahmen, Shoprobs, Razzien und bewaffnete Hochrisiko-Lagen.</div>
+            <span class="badge-pill emerald">Spezialist</span>
+          </div>
+          <div class="rank-row" data-tier="specialist">
+            <div class="rank-num">Rang 17</div>
+            <div class="rank-title">Senior Specialist</div>
+            <div class="rank-desc">Führender Fachspezialist in seiner jeweiligen Einheit (Senior S.W.A.T., Senior Detective oder Senior FTO).</div>
+            <span class="badge-pill emerald">Spezialist</span>
+          </div>
+
+          <!-- 18-22: Mittlere Führung / Supervisors -->
+          <div class="rank-row" data-tier="supervisor">
+            <div class="rank-num">Rang 18</div>
+            <div class="rank-title">Corporal</div>
+            <div class="rank-desc">Erste Führungsverantwortung: unterstützt Sergeants in der Einsatzkoordination und achtet auf Disziplin.</div>
+            <span class="badge-pill blue">Supervisor</span>
+          </div>
+          <div class="rank-row" data-tier="supervisor">
+            <div class="rank-num">Rang 19</div>
+            <div class="rank-title">Sergeant</div>
+            <div class="rank-desc">Schicht- und Einsatzleitung im Tagesgeschäft, Funkkontrolle und direkte Betreuung der Streifenkräfte.</div>
+            <span class="badge-pill blue">Supervisor</span>
+          </div>
+          <div class="rank-row" data-tier="supervisor">
+            <div class="rank-num">Rang 20</div>
+            <div class="rank-title">Staff Sergeant</div>
+            <div class="rank-desc">Stellvertretende Leitung von Teilbereichen, Prüfungsabnahme und Überwachung interner Standards.</div>
+            <span class="badge-pill blue">Supervisor</span>
+          </div>
+          <div class="rank-row" data-tier="supervisor">
+            <div class="rank-num">Rang 21</div>
+            <div class="rank-title">Master Sergeant</div>
+            <div class="rank-desc">Übergreifende Koordination zwischen Patrol und Spezialeinheiten sowie Planung von Trainings und Einsätzen.</div>
+            <span class="badge-pill blue">Supervisor</span>
+          </div>
+          <div class="rank-row" data-tier="supervisor">
+            <div class="rank-num">Rang 22</div>
+            <div class="rank-title">Internal Affairs Inspector</div>
+            <div class="rank-desc">Dienstaufsicht, Bearbeitung von Bürger- und internen Beschwerden sowie Sicherung der Regelwerkstreue.</div>
+            <span class="badge-pill blue">Supervisor</span>
+          </div>
+
+          <!-- 23-27: High Command -->
+          <div class="rank-row" data-tier="command">
+            <div class="rank-num">Rang 23</div>
+            <div class="rank-title">Junior Lieutenant</div>
+            <div class="rank-desc">Einstieg in das Command-Team zur Unterstützung der Abteilungsleitungen und Übernahme von Großlagen.</div>
+            <span class="badge-pill">High Command</span>
+          </div>
+          <div class="rank-row" data-tier="command">
+            <div class="rank-num">Rang 24</div>
+            <div class="rank-title">Lieutenant</div>
+            <div class="rank-desc">Stellvertretende Abteilungsleitung, Personalbetreuung und Verhandlungs-/Einsatzleitung bei Großereignissen.</div>
+            <span class="badge-pill">High Command</span>
+          </div>
+          <div class="rank-row" data-tier="command">
+            <div class="rank-num">Rang 25</div>
+            <div class="rank-title">Captain</div>
+            <div class="rank-desc">Verantwortliche Leitung einer Hauptabteilung (Patrol, Academy, S.W.A.T., Detective Bureau oder IA).</div>
+            <span class="badge-pill">High Command</span>
+          </div>
+          <div class="rank-row" data-tier="command">
+            <div class="rank-num">Rang 26</div>
+            <div class="rank-title">Commander</div>
+            <div class="rank-desc">Abteilungsübergreifende Steuerung, Koordination mit anderen Staatsorganisationen und Eventplanung.</div>
+            <span class="badge-pill">High Command</span>
+          </div>
+          <div class="rank-row" data-tier="command">
+            <div class="rank-num">Rang 27</div>
+            <div class="rank-title">Deputy Inspector</div>
+            <div class="rank-desc">Qualitäts- und Kontrollinstanz im High Command, prüft Beförderungsvorschläge und Dienststandards.</div>
+            <span class="badge-pill">High Command</span>
+          </div>
+
+          <!-- 28-30: Executive / Leitung -->
+          <div class="rank-row" data-tier="executive">
+            <div class="rank-num">Rang 28</div>
+            <div class="rank-title">Assistant Chief of Police</div>
+            <div class="rank-desc">Mitglied der Führungsspitze, verantwortlich für Personalentwicklung, Struktur und interne Projekte.</div>
+            <span class="badge-pill gold">Executive</span>
+          </div>
+          <div class="rank-row" data-tier="executive">
+            <div class="rank-num">Rang 29</div>
+            <div class="rank-title">Deputy Chief of Police</div>
+            <div class="rank-desc">Stellvertretender Leader des LSPD mit voller Entscheidungs- und Vertretungsbefugnis.</div>
+            <span class="badge-pill gold">Executive</span>
+          </div>
+          <div class="rank-row" data-tier="executive">
+            <div class="rank-num">Rang 30</div>
+            <div class="rank-title">Chief of Police</div>
+            <div class="rank-desc">Gesamtleitung des Los Santos Police Department, strategische Ausrichtung &amp; Repräsentation (Scott Sanchez).</div>
+            <span class="badge-pill gold">Leader</span>
+          </div>
+        </div>
+
+        <div id="rank-empty" class="rank-empty">
+          Kein Rang entspricht deiner aktuellen Suche. Setze den Filter zurück, um alle 30 Ränge zu sehen.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2 reveal">
+          <article class="card">
+            <h3>Klare Beförderungskriterien</h3>
+            <p>
+              Jeder Aufstieg im LSPD folgt transparenten Kriterien statt Willkür. So bleibt der Anreiz hoch, langfristig
+              gute Arbeit zu leisten.
+            </p>
+            <ul class="check-list">
+              <li>Regelmäßige Aktivität &amp; zuverlässige Anwesenheit im Dienst</li>
+              <li>Sauberes RP-Verhalten, Funkdisziplin und Regelwerkstreue</li>
+              <li>Abgeschlossene Ausbildungsmodule für Spezial- und Führungsränge</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Uprank-Sperren &amp; Fairness</h3>
+            <p>
+              Um „Rang-Inflation“ zu vermeiden, gibt es sinnvolle Mindestzeiten zwischen Beförderungen sowie
+              leistungsbasierte Prüfungen beim Wechsel in die nächste Laufbahnstufe.
+            </p>
+            <ul class="check-list">
+              <li>Kein Überspringen wichtiger Grundmodule</li>
+              <li>Abteilungsleiter schlagen verdiente Officers aktiv vor</li>
+              <li>Transparente Begründung bei Beförderungen und Sanktionen</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="page-pager reveal">
+          <a class="pager-link" href="rp-konzept.html">
+            <span class="pager-dir">← Zurück</span>
+            <span class="pager-title">Wie möchte ich das RP verbessern?</span>
+          </a>
+          <a class="pager-link next" href="abteilungen.html">
+            <span class="pager-dir">Nächstes Kapitel →</span>
+            <span class="pager-title">Abteilungen &amp; Struktur</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 LSPD Leader-Bewerbung – <strong>Scott Sanchez</strong> (ID 170396) • Grand Roleplay</div>
+      <div class="footer-links">
+        <a href="index.html">Vorstellung</a>
+        <a href="warum-ich.html">Warum ich?</a>
+        <a href="rp-konzept.html">RP verbessern</a>
+        <a href="rangkonzept.html">Rangkonzept</a>
+        <a href="abteilungen.html">Abteilungen</a>
+        <a href="schlusswort.html">Schlusswort</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

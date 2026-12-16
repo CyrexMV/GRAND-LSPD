@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 144" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="16" y1="8" x2="112" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="45%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#9A6B1E"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="64" y1="14" x2="64" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#162A52"/>
+      <stop offset="100%" stop-color="#091122"/>
+    </linearGradient>
+    <linearGradient id="blueAccent" x1="28" y1="28" x2="100" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M64 6L114 24V64C114 98.5 92.8 123.8 64 138C35.2 123.8 14 98.5 14 64V24L64 6Z" fill="url(#navyGrad)" stroke="url(#goldGrad)" stroke-width="5"/>
+  <!-- Inner Shield Rim -->
+  <path d="M64 15L105 30V63C105 92.2 87.2 114.2 64 127.5C40.8 114.2 23 92.2 23 63V30L64 15Z" fill="none" stroke="rgba(247,220,140,0.35)" stroke-width="1.5"/>
+  <!-- Top Banner -->
+  <path d="M29 36C40 31.5 52 29 64 29C76 29 88 31.5 99 36V49C88 45 76 43 64 43C52 43 40 45 29 49V36Z" fill="url(#blueAccent)" opacity="0.28"/>
+  <text x="64" y="42" text-anchor="middle" fill="#F7DC8C" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="11.5" letter-spacing="2.4">L.S.P.D.</text>
+  <!-- Center 7-point / 5-point Star -->
+  <polygon points="64,51 69.8,64.8 84.8,66.1 73.4,76 76.8,90.6 64,82.8 51.2,90.6 54.6,76 43.2,66.1 58.2,64.8" fill="url(#goldGrad)"/>
+  <circle cx="64" cy="72" r="7.5" fill="#0C172E" stroke="#F7DC8C" stroke-width="1.5"/>
+  <!-- Bottom Ribbon -->
+  <path d="M36 99H92L86 111H42L36 99Z" fill="rgba(59,130,246,0.22)" stroke="url(#goldGrad)" stroke-width="1.2"/>
+  <text x="64" y="108" text-anchor="middle" fill="#E5E7EB" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="7.5" letter-spacing="1.6">CHIEF OF POLICE</text>
+</svg>
