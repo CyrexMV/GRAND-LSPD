@@ -17,13 +17,13 @@
   --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --font-serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
 
-  --bg: light-dark(#e6effb, #0a152e);
-  --bg-elev: light-dark(#ffffff, #102044);
-  --surface: light-dark(rgb(255 255 255 / .86), rgb(18 35 74 / .68));
-  --surface-2: light-dark(rgb(29 78 216 / .08), rgb(37 99 235 / .16));
-  --line: light-dark(rgb(15 35 80 / .13), rgb(147 197 253 / .18));
-  --line-strong: light-dark(rgb(15 35 80 / .25), rgb(147 197 253 / .34));
-  --grid-line: light-dark(rgb(29 78 216 / .06), rgb(96 165 250 / .06));
+  --bg: light-dark(#eef3fa, #060a14);
+  --bg-elev: light-dark(#ffffff, #0c1324);
+  --surface: light-dark(rgb(255 255 255 / .82), rgb(15 26 52 / .48));
+  --surface-2: light-dark(rgb(29 78 216 / .06), rgb(59 130 246 / .09));
+  --line: light-dark(rgb(15 35 80 / .11), rgb(147 197 253 / .13));
+  --line-strong: light-dark(rgb(15 35 80 / .22), rgb(147 197 253 / .26));
+  --grid-line: light-dark(rgb(29 78 216 / .055), rgb(96 165 250 / .045));
 
   --text: light-dark(#0b1426, #edf4ff);
   --muted: light-dark(#445572, #98adc9);
@@ -55,8 +55,8 @@
   --success-soft: light-dark(rgb(21 128 61 / .1), rgb(74 222 128 / .12));
   --purple: light-dark(#6d28d9, #a78bfa);
 
-  --glow-blue: light-dark(rgb(37 99 235 / .22), rgb(37 99 235 / .42));
-  --glow-sky: light-dark(rgb(56 189 248 / .18), rgb(14 165 233 / .26));
+  --glow-blue: light-dark(rgb(37 99 235 / .16), rgb(37 99 235 / .28));
+  --glow-sky: light-dark(rgb(56 189 248 / .14), rgb(56 189 248 / .16));
   --shadow-color: light-dark(rgb(15 35 80 / .12), rgb(0 0 0 / .62));
   --shadow: 0 1px 1px var(--shadow-color), 0 24px 60px -28px var(--shadow-color);
 
@@ -165,9 +165,8 @@ p, li { text-wrap: pretty; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(1000px 620px at 12% -8%, var(--glow-blue), transparent 65%),
-    radial-gradient(880px 560px at 88% 12%, var(--glow-sky), transparent 62%),
-    linear-gradient(180deg, light-dark(rgb(29 78 216 / .05), rgb(20 45 102 / .55)) 0%, transparent 55%, light-dark(rgb(29 78 216 / .06), rgb(10 21 46 / .7)) 100%);
+    radial-gradient(900px 540px at 14% -6%, var(--glow-blue), transparent 64%),
+    radial-gradient(760px 480px at 88% 8%, var(--glow-sky), transparent 60%);
 }
 
 /* Container & Sections */
