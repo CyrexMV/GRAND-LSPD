@@ -3,184 +3,269 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Abteilungen · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
-  <meta name="description" content="Die 6 Abteilungen im Mission Row LSPD unter Scott Sanchez auf Grand Roleplay.">
-  <meta name="theme-color" content="#060a14">
+  <title>03 · Einheiten · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
+  <meta name="description" content="Die 6 Abteilungen des LSPD unter Scott Sanchez – mit interaktivem Unit-Inspektor und Live-Organigramm.">
+  <meta name="theme-color" content="#050914">
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="assets/style.css?v=10">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=9" defer></script>
+  <script src="assets/app.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="backdrop" aria-hidden="true"></div>
+  <div class="scroll-laser" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
 
-  <header class="site-header" data-header>
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-crests">
-          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="32" height="32">
-          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="32" height="32">
+  <header class="top-dock-wrap" data-header>
+    <div class="container dock-bar">
+      <a class="dock-brand" href="index.html">
+        <span class="dock-seals">
+          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="30" height="30">
+          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="30" height="30">
         </span>
-        <span><strong>LSPD</strong><small>Scott Sanchez · #170396</small></span>
+        <span class="dock-brand-meta">
+          <strong>LSPD DOSSIER</strong>
+          <small>Scott Sanchez · #170396</small>
+        </span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+
+      <nav class="dock-nav" id="site-nav" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Start</a></li>
-          <li><a href="rangkonzept.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>Ränge 30–1</a></li>
-          <li><a href="abteilungen.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Abteilungen</a></li>
-          <li><a href="rp-konzept.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>RP verbessern</a></li>
-          <li><a href="warum-ich.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Warum ich?</a></li>
-          <li><a href="schlusswort.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Schlusswort</a></li>
+          <li><a href="index.html"><span class="nav-idx">00</span>Dossier</a></li>
+          <li><a href="warum-ich.html"><span class="nav-idx">01</span>Warum ich?</a></li>
+          <li><a href="rp-konzept.html"><span class="nav-idx">02</span>RP-Vision</a></li>
+          <li><a href="abteilungen.html" aria-current="page"><span class="nav-idx">03</span>Einheiten</a></li>
+          <li><a href="rangkonzept.html"><span class="nav-idx">04</span>Ränge 30–1</a></li>
+          <li><a href="schlusswort.html"><span class="nav-idx">05</span>Abschluss</a></li>
         </ul>
       </nav>
-      <div class="header-actions">
+
+      <div class="dock-actions">
+        <button class="cmd-trigger" type="button" data-cmd-open aria-label="Schnellsuche öffnen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Suche</span>
+          <span class="cmd-kbd">Strg+K</span>
+        </button>
         <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Helles Design aktivieren">
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
         </button>
         <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
-          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main id="inhalt">
-    <section class="page-hero container">
-      <p class="eyebrow" data-reveal>Kapitel 02 · Aufbau</p>
-      <h1 class="display" data-reveal style="--d:1">Unsere <em>Abteilungen.</em></h1>
-      <p class="lead" data-reveal style="--d:2">
-        Keine 15 unnötigen Untergruppen, sondern 6 sinnvolle Abteilungen, die man im Alltag auch wirklich besetzt bekommt.
-      </p>
+    <section class="sub-hero container">
+      <div class="sub-hero-grid">
+        <div>
+          <span class="kicker" data-reveal>Kapitel 03 // Struktur &amp; Units</span>
+          <h1 class="title-xl" data-reveal style="--d:1">Sechs aktive <span class="text-gradient">Einheiten.</span></h1>
+          <p class="lead" data-reveal style="--d:2" style="margin-top:14px;">
+            Keine 15 leeren Untergruppen, die nur auf dem Papier existieren – sondern 6 klar getrennte Abteilungen, die im Alltag auch wirklich besetzt und aktiv sind.
+          </p>
+        </div>
+        <div class="sub-hero-stat" data-reveal style="--d:2">
+          <small>Organisationsaufbau</small>
+          <strong>6 Kern-Abteilungen</strong>
+          <span style="font-size:.82rem;color:var(--muted);">Jede mit eigenem Captain (Rang 25)</span>
+        </div>
+      </div>
     </section>
 
+    <!-- ANIMATED LIVE ORGANIGRAMM -->
     <section class="section-tight container">
-      <div class="graphic-card" data-reveal style="margin-bottom: 24px;">
-        <img src="assets/img/lspd-org-chart.svg" alt="Organigramm des LSPD: Chief of Police, High Command und die 6 Abteilungen">
+      <div class="vector-stage" data-reveal>
+        <img src="assets/img/lspd-org-chart.svg" alt="Animiertes Organigramm des LSPD: Chief of Police, High Command und 6 Abteilungen">
+      </div>
+    </section>
+
+    <!-- INTERACTIVE UNIT INSPECTOR -->
+    <section class="section-tight container" aria-labelledby="unit-title">
+      <div style="margin-bottom:26px;">
+        <span class="kicker" data-reveal>Unit-Inspektor</span>
+        <h2 class="title-lg" id="unit-title" data-reveal style="--d:1">Jede Abteilung <span class="text-gradient">im Detail.</span></h2>
       </div>
 
-      <figure class="media-frame" data-reveal style="margin-bottom: 32px;">
-        <img src="assets/img/mrpd-offices.jpg" alt="Büros und Einsatzbereich der Abteilungen im Mission Row PD" style="max-height: 390px; object-fit: cover;">
+      <div class="interactive-deck" data-deck data-reveal>
+        <div class="deck-selector" role="tablist" aria-label="LSPD Einheiten">
+          <button class="deck-btn is-active" type="button" role="tab" aria-selected="true" data-target="unit-pd">
+            <div class="deck-btn-left">
+              <span class="deck-code">PD</span>
+              <div><strong>Patrol Division</strong><small>Streifendienst &amp; Notrufe</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="unit-pa">
+            <div class="deck-btn-left">
+              <span class="deck-code">PA</span>
+              <div><strong>Police Academy &amp; HR</strong><small>Bewerbung &amp; FTO-Ausbildung</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="unit-swat">
+            <div class="deck-btn-left">
+              <span class="deck-code">SWAT</span>
+              <div><strong>S.W.A.T. Unit</strong><small>Spezialeinheit &amp; Taktik</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="unit-cid">
+            <div class="deck-btn-left">
+              <span class="deck-code">CID</span>
+              <div><strong>Detective Bureau</strong><small>Ermittlungen &amp; Fallakten</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="unit-ia">
+            <div class="deck-btn-left">
+              <span class="deck-code">IA</span>
+              <div><strong>Internal Affairs</strong><small>Neutrale Dienstaufsicht</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="unit-asu">
+            <div class="deck-btn-left">
+              <span class="deck-code">ASU</span>
+              <div><strong>Traffic &amp; Air Support</strong><small>Pursuit &amp; Helikopter</small></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="deck-viewport">
+          <div class="deck-pane is-active" id="unit-pd" role="tabpanel">
+            <span class="chip chip-blue" style="margin-bottom:12px;">01 // Patrol Division</span>
+            <h3 class="title-lg" style="font-size:1.7rem;">Das tägliche Gesicht des LSPD in Los Santos</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Die Patrol Division ist das Rückgrat unserer Behörde. Hier laufen alle regulären Streifenfahrten, Notrufe, Verkehrskontrollen und Erstmaßnahmen zusammen. Jeder Officer startet hier seine Laufbahn, bevor er sich spezialisiert.
+            </p>
+            <ul class="bullet-list">
+              <li>Sichtbare 24/7-Streifenpräsenz in der gesamten Stadt</li>
+              <li>Ersteintreffende Kräfte bei Überfällen, Unfällen und Notrufen</li>
+              <li>Bürgernahe Kontrollen und Unterstützung der Mission Row Lobby</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Einstieg ab</small><strong>Rang 06 · Officer I</strong></div>
+              <div class="deck-meta-box"><small>Schichtleitung</small><strong>Sergeants (19–21)</strong></div>
+              <div class="deck-meta-box"><small>Einheitsleitung</small><strong>Captain (Rang 25)</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="unit-pa" role="tabpanel">
+            <span class="chip chip-cyan" style="margin-bottom:12px;">02 // Police Academy &amp; HR</span>
+            <h3 class="title-lg" style="font-size:1.7rem;">Sauberes Onboarding &amp; echte Praxis mit FTOs</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Statt endloser PowerPoint-Monologe setzen unsere Ausbilder (Field Training Officers) auf kurze, klare Theorie und nehmen neue Cadets sofort mit auf echte Ausbildungsstreifen.
+            </p>
+            <ul class="bullet-list">
+              <li>Regelmäßige Bewerbungsphasen direkt am Mission Row HQ</li>
+              <li>Schulung in Funkcodes, Gesetzen, Rechten und Server-Regelwerk</li>
+              <li>Faire Modul- und Abschlussprüfungen ohne Vetternwirtschaft</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Ausbilder ab</small><strong>Rang 13 · FTO</strong></div>
+              <div class="deck-meta-box"><small>Zielgruppe</small><strong>Ränge 02 – 05</strong></div>
+              <div class="deck-meta-box"><small>Fokus</small><strong>Praxis vor Theorie</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="unit-swat" role="tabpanel">
+            <span class="chip chip-emerald" style="margin-bottom:12px;">03 // S.W.A.T. Spezialeinheit</span>
+            <h3 class="title-lg" style="font-size:1.7rem;">Disziplinierte Taktik für Hochrisiko-Einsätze</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Wenn es zu Geiselnahmen, bewaffneten Raubüberfällen oder geplanten Razzien kommt, übernimmt das S.W.A.T. die taktische Sicherung und arbeitet eng mit den Verhandlungsführern zusammen.
+            </p>
+            <ul class="bullet-list">
+              <li>Wöchentliche Zugriffs-, Funk- und Häuserkampf-Trainings</li>
+              <li>Klare Abstimmung mit Verhandlungsführung statt Alleingängen</li>
+              <li>Enge Kooperation mit FIB &amp; SAHP bei großen Server-Events</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Operator-Rang</small><strong>Rang 16 · S.W.A.T.</strong></div>
+              <div class="deck-meta-box"><small>Aufnahme</small><strong>Auswahlverfahren</strong></div>
+              <div class="deck-meta-box"><small>Einsatzgebiet</small><strong>Raids &amp; Großlagen</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="unit-cid" role="tabpanel">
+            <span class="chip chip-blue" style="margin-bottom:12px;">04 // Detective Bureau (CID)</span>
+            <h3 class="title-lg" style="font-size:1.7rem;">Tiefgehendes Ermittlungs-RP &amp; saubere Fallakten</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Für alle, die mehr wollen als reine Streifenfahrten: Unser Detective Bureau sammelt Beweise, führt Zeugen- und Verhörgespräche und baut wasserdichte Akten gegen kriminelle Strukturen auf.
+            </p>
+            <ul class="bullet-list">
+              <li>Spurensicherung, Observationen und strukturierte Befragungen</li>
+              <li>Direkte Zusammenarbeit mit Staatsanwaltschaft (GOV) und FIB</li>
+              <li>Langfristiges, spannendes Akten- und Ermittlungs-Roleplay</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Einstieg ab</small><strong>Rang 14 · Jr. Detective</strong></div>
+              <div class="deck-meta-box"><small>Partner</small><strong>GOV &amp; FIB</strong></div>
+              <div class="deck-meta-box"><small>Fokus</small><strong>Beweise &amp; Akten</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="unit-ia" role="tabpanel">
+            <span class="chip chip-cyan" style="margin-bottom:12px;">05 // Internal Affairs</span>
+            <h3 class="title-lg" style="font-size:1.7rem;">Unabhängige Dienstaufsicht ohne Wegschauen</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Damit das LSPD glaubwürdig bleibt, müssen Bürgerbeschwerden und interne Fehltritte ernst genommen werden. Internal Affairs prüft jeden Fall neutral nach Fakten – unabhängig vom Rang.
+            </p>
+            <ul class="bullet-list">
+              <li>Anlaufstelle für Bürger, Rechtsanwälte und eigene Officers</li>
+              <li>Sachliche Anhörung beider Seiten ohne Vorverurteilung</li>
+              <li>Frühzeitige Verhinderung von Regelbrüchen und Orga-Warns</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Inspector-Rang</small><strong>Rang 22 · IA Inspector</strong></div>
+              <div class="deck-meta-box"><small>Unterstellt</small><strong>Direkt der Leitung</strong></div>
+              <div class="deck-meta-box"><small>Prinzip</small><strong>100 % Neutralität</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="unit-asu" role="tabpanel">
+            <span class="chip chip-emerald" style="margin-bottom:12px;">06 // Traffic &amp; Air Support (ASU)</span>
+            <h3 class="title-lg" style="font-size:1.7rem;">Übersicht aus der Luft &amp; Kontrolle auf der Straße</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Bei schnellen Fluchtfahrzeugen ersetzt ein gut geflogener Helikopter fünf Streifenwagen, die sich gegenseitig rammen. Die ASU koordiniert Verfolgungen ruhig aus der Luft und leitet Bodeneinheiten sicher ans Ziel.
+            </p>
+            <ul class="bullet-list">
+              <li>Luftaufklärung und saubere Funk-Calls bei Verfolgungsjagden</li>
+              <li>Koordinierte Schwerpunktkontrollen im Stadtgebiet</li>
+              <li>Präventions-Events und Fahrsicherheitstrainings für Bürger</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Spezialisten-Rang</small><strong>Rang 12 · Traffic/Air</strong></div>
+              <div class="deck-meta-box"><small>Voraussetzung</small><strong>Pursuit- &amp; Flugprüfung</strong></div>
+              <div class="deck-meta-box"><small>Vorteil</small><strong>Weniger Chaos am Boden</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <figure class="media-frame" data-reveal style="margin-top:24px;">
+        <img src="assets/img/mrpd-offices.jpg" alt="Büros und Arbeitsbereich der LSPD Abteilungen im Mission Row PD" style="max-height:380px;object-fit:cover;">
         <figcaption class="media-caption">
           <div>
-            <small>Mission Row PD · Abteilungen &amp; Büros</small>
-            <strong>Sechs klare Abteilungen unter einem Dach</strong>
+            <small>Mission Row PD · Bullpen &amp; Büros</small>
+            <strong>Kurze Wege zwischen Patrol, Detectives und Abteilungsleitungen</strong>
           </div>
-          <span class="badge badge-ic">6 Units</span>
+          <span class="chip chip-blue">Mission Row HQ</span>
         </figcaption>
       </figure>
 
-      <div class="grid-3">
-        <article class="card spotlight" data-reveal>
-          <div class="card-head-row">
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg></span>
-            <span class="badge badge-ic">PD · Streife</span>
-          </div>
-          <h3 class="h3">Patrol Division</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Der wichtigste Teil im LSPD: normale Streifenfahrten, Notrufe, Verkehrskontrollen und sichtbare Präsenz in ganz Los Santos.
-          </p>
-          <ul class="check-list">
-            <li>Immer aktiv in der Stadt unterwegs</li>
-            <li>Erster Ansprechpartner für Bürger</li>
-            <li>Jeder fängt hier an, bevor er sich spezialisiert</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:1">
-          <div class="card-head-row">
-            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
-            <span class="badge badge-ooc">PA · Ausbildung</span>
-          </div>
-          <h3 class="h3">Police Academy &amp; HR</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Kümmert sich um Bewerbungsgespräche, Grundausbildung, FTO-Streifen und nimmt die Prüfungen ab.
-          </p>
-          <ul class="check-list">
-            <li>Kurze, verständliche Einweisungen ohne unnötiges Gerede</li>
-            <li>Direkt raus auf Streife mit einem FTO</li>
-            <li>Hilft neuen Leuten, sich schnell einzuleben</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:2">
-          <div class="card-head-row">
-            <span class="icon-tile success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg></span>
-            <span class="badge badge-success">SWAT · Spezialeinheit</span>
-          </div>
-          <h3 class="h3">S.W.A.T.</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Zuständig für Geiselnahmen, Shoprobs, Razzien und Einsätze, bei denen es gefährlich wird.
-          </p>
-          <ul class="check-list">
-            <li>Regelmäßige Trainings für Zugriffe und Taktik</li>
-            <li>Saubere Absprache mit Verhandlungsführern</li>
-            <li>Unterstützt FIB und SAHP bei Großlagen</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal>
-          <div class="card-head-row">
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
-            <span class="badge badge-ic">CID · Ermittlungen</span>
-          </div>
-          <h3 class="h3">Detective Bureau</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Ermittelt gegen Gangs und organisierte Kriminalität, sichert Beweise und schreibt ordentliche Fallakten.
-          </p>
-          <ul class="check-list">
-            <li>Ruhiges, durchdachtes Ermittlungs-RP</li>
-            <li>Zusammenarbeit mit FIB und Staatsanwaltschaft (Government)</li>
-            <li>Saubere Beweissicherung für Razzien</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:1">
-          <div class="card-head-row">
-            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m3 14 2-7 2 7a2 2 0 0 1-4 0z"/><path d="m17 14 2-7 2 7a2 2 0 0 1-4 0z"/></svg></span>
-            <span class="badge badge-ooc">IA · Dienstaufsicht</span>
-          </div>
-          <h3 class="h3">Internal Affairs</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Bearbeitet Bürgerbeschwerden und interne Vorfälle, damit alles fair bleibt und Regelverstöße schnell geklärt werden.
-          </p>
-          <ul class="check-list">
-            <li>Hört sich immer beide Seiten an</li>
-            <li>Ansprechpartner bei internem Stress</li>
-            <li>Sorgt dafür, dass der Ruf des LSPD sauber bleibt</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:2">
-          <div class="card-head-row">
-            <span class="icon-tile success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 12 20 4"/><circle cx="12" cy="12" r="2"/></svg></span>
-            <span class="badge badge-success">ASU · Verkehr &amp; Heli</span>
-          </div>
-          <h3 class="h3">Traffic &amp; Air Support</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Unterstützt bei Verfolgungsjagden aus der Luft, organisiert Verkehrskontrollen und sorgt auf den Straßen für Ordnung.
-          </p>
-          <ul class="check-list">
-            <li>Helikopter-Unterstützung bei Fluchten</li>
-            <li>Geplante Schwerpunktkontrollen in der Stadt</li>
-            <li>Aktionen wie Fahrsicherheitstrainings für Bürger</li>
-          </ul>
-        </article>
-      </div>
-
       <div class="page-pager" data-reveal>
-        <a class="pager-link" href="rangkonzept.html">
+        <a class="pager-card" href="rp-konzept.html">
           <span class="pager-dir">← Zurück</span>
-          <span class="pager-title">Kapitel 01 · Rangkonzept 30–1</span>
+          <span class="pager-title">02 · RP-Vision &amp; Simulator</span>
         </a>
-        <a class="pager-link next" href="rp-konzept.html">
+        <a class="pager-card next" href="rangkonzept.html">
           <span class="pager-dir">Weiter →</span>
-          <span class="pager-title">Kapitel 03 · RP verbessern</span>
+          <span class="pager-title">04 · Rangkonzept 30–1</span>
         </a>
       </div>
     </section>
@@ -188,18 +273,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-crests">
+      <div class="footer-seals">
         <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="26" height="26">
         <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="26" height="26">
-        <span>LSPD Bewerbung · <strong>Scott Sanchez</strong> (ID 170396)</span>
+        <span>LSPD Command Dossier · <strong>Scott Sanchez</strong> (#170396)</span>
       </div>
       <div class="footer-links">
-        <a href="index.html">Start</a>
-        <a href="rangkonzept.html">Ränge 30–1</a>
-        <a href="abteilungen.html">Abteilungen</a>
-        <a href="rp-konzept.html">RP verbessern</a>
+        <a href="index.html">Dossier</a>
         <a href="warum-ich.html">Warum ich?</a>
-        <a href="schlusswort.html">Schlusswort</a>
+        <a href="rp-konzept.html">RP-Vision</a>
+        <a href="abteilungen.html">Einheiten</a>
+        <a href="rangkonzept.html">Ränge 30–1</a>
+        <a href="schlusswort.html">Abschluss</a>
       </div>
     </div>
   </footer>

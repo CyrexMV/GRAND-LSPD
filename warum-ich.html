@@ -3,161 +3,190 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Warum ich? · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
+  <title>01 · Warum ich? · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
   <meta name="description" content="Warum Scott Sanchez (Leon, Ex-Admin) der richtige Leader für das LSPD auf Grand RP ist.">
-  <meta name="theme-color" content="#060a14">
+  <meta name="theme-color" content="#050914">
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="assets/style.css?v=10">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=9" defer></script>
+  <script src="assets/app.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="backdrop" aria-hidden="true"></div>
+  <div class="scroll-laser" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
 
-  <header class="site-header" data-header>
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-crests">
-          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="32" height="32">
-          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="32" height="32">
+  <header class="top-dock-wrap" data-header>
+    <div class="container dock-bar">
+      <a class="dock-brand" href="index.html">
+        <span class="dock-seals">
+          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="30" height="30">
+          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="30" height="30">
         </span>
-        <span><strong>LSPD</strong><small>Scott Sanchez · #170396</small></span>
+        <span class="dock-brand-meta">
+          <strong>LSPD DOSSIER</strong>
+          <small>Scott Sanchez · #170396</small>
+        </span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+
+      <nav class="dock-nav" id="site-nav" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Start</a></li>
-          <li><a href="rangkonzept.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>Ränge 30–1</a></li>
-          <li><a href="abteilungen.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Abteilungen</a></li>
-          <li><a href="rp-konzept.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>RP verbessern</a></li>
-          <li><a href="warum-ich.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Warum ich?</a></li>
-          <li><a href="schlusswort.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Schlusswort</a></li>
+          <li><a href="index.html"><span class="nav-idx">00</span>Dossier</a></li>
+          <li><a href="warum-ich.html" aria-current="page"><span class="nav-idx">01</span>Warum ich?</a></li>
+          <li><a href="rp-konzept.html"><span class="nav-idx">02</span>RP-Vision</a></li>
+          <li><a href="abteilungen.html"><span class="nav-idx">03</span>Einheiten</a></li>
+          <li><a href="rangkonzept.html"><span class="nav-idx">04</span>Ränge 30–1</a></li>
+          <li><a href="schlusswort.html"><span class="nav-idx">05</span>Abschluss</a></li>
         </ul>
       </nav>
-      <div class="header-actions">
+
+      <div class="dock-actions">
+        <button class="cmd-trigger" type="button" data-cmd-open aria-label="Schnellsuche öffnen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Suche</span>
+          <span class="cmd-kbd">Strg+K</span>
+        </button>
         <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Helles Design aktivieren">
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
         </button>
         <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
-          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main id="inhalt">
-    <section class="page-hero container">
-      <p class="eyebrow" data-reveal>Kapitel 04 · Motivation &amp; Erfahrung</p>
-      <h1 class="display" data-reveal style="--d:1">Warum genau <em>ich</em> Leader?</h1>
-      <p class="lead" data-reveal style="--d:2">
-        Eine große Orga wie das LSPD läuft nicht von alleine. Man braucht jemanden, der die Ruhe bewahrt,
-        das Regelwerk wirklich draufhat und auch nach den ersten Wochen noch voll dahintersteht.
-      </p>
-    </section>
-
-    <section class="section-tight container">
-      <div class="callout" data-reveal style="margin-bottom: 28px;">
+    <section class="sub-hero container">
+      <div class="sub-hero-grid">
         <div>
-          <span class="badge badge-ic" style="margin-bottom:12px;">Erfahrung · Ehemaliges Admin-Team</span>
-          <h2 class="h2" style="font-size: clamp(1.5rem, 2.5vw, 2rem);">Ich war selbst im <em>Admin-Team</em></h2>
-          <p>
-            Durch meine Zeit als Admin auf Grand RP weiß ich ganz genau, woran Orgas oft scheitern und wie schnell
-            unnötige Warns entstehen. Ich kenne das Regelwerk bis ins Detail, kann Situationen neutral einschätzen
-            und merke sofort, wenn intern etwas aus dem Ruder läuft.
+          <span class="kicker" data-reveal>Kapitel 01 // Qualifikation &amp; Haltung</span>
+          <h1 class="title-xl" data-reveal style="--d:1">Warum genau <span class="text-gradient">ich</span> Leader?</h1>
+          <p class="lead" data-reveal style="--d:2" style="margin-top:14px;">
+            Das LSPD ist keine Orga, die man nebenbei laufen lässt. Man braucht Ruhe, ein sicheres Gespür für Regeln und den Willen, auch nach Woche 3 noch jeden Tag präsent zu sein.
           </p>
         </div>
-        <span class="badge badge-success">Regelfest &amp; Fair</span>
-      </div>
-
-      <div class="grid-3">
-        <article class="card spotlight" data-reveal>
-          <div class="card-head-row">
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            <span class="bento-num">01</span>
-          </div>
-          <h3 class="h3">Regelwerk sitzt</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Im LSPD passieren jeden Tag unzählige Situationen mit Gangs, Familien und Zivilisten. Weil ich das Regelwerk aus der Admin-Zeit genau kenne, kann ich meine Leute richtig schulen und Orga-Warns vermeiden.
-          </p>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:1">
-          <div class="card-head-row">
-            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m3 14 2-7 2 7a2 2 0 0 1-4 0z"/><path d="m17 14 2-7 2 7a2 2 0 0 1-4 0z"/></svg></span>
-            <span class="bento-num">02</span>
-          </div>
-          <h3 class="h3">Sachlich bei Stress</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Wenn es mal Ärger gibt, egal ob intern oder mit einer anderen Fraktion, höre ich mir immer beide Seiten an. Ich entscheide nach Fakten und nicht danach, mit wem ich gut befreundet bin.
-          </p>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:2">
-          <div class="card-head-row">
-            <span class="icon-tile success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-            <span class="bento-num">03</span>
-          </div>
-          <h3 class="h3">Blick für den ganzen Server</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Mir geht es nicht darum, dass das LSPD jede Situation „gewinnt“. Gutes RP entsteht nur, wenn beide Seiten ihren Spaß haben und man sich gegenseitig respektiert.
-          </p>
-        </article>
+        <div class="sub-hero-stat" data-reveal style="--d:2">
+          <small>Entscheidender Vorteil</small>
+          <strong>Ehem. Admin-Team</strong>
+          <span style="font-size:.82rem;color:var(--muted);">Regelfest · Neutral · Serverblick</span>
+        </div>
       </div>
     </section>
 
-    <section class="section-tight container">
-      <header class="section-head">
-        <p class="eyebrow" data-reveal>Mein Führungsstil</p>
-        <h2 class="h2" data-reveal style="--d:1">Wie ich das LSPD <em>führen</em> will.</h2>
-      </header>
-
-      <div class="grid-2">
-        <article class="card spotlight" data-reveal>
-          <div class="card-head-row">
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-            <span class="badge badge-ic">Leistung zählt</span>
+    <!-- BESPOKE STICKY-SPLIT LAYOUT -->
+    <section class="section container">
+      <div class="sticky-split">
+        <aside class="sticky-aside" data-reveal>
+          <div class="panel tilt-card" style="background:linear-gradient(150deg, var(--blue-soft), var(--surface-strong));border-color:var(--line-strong);">
+            <span class="chip chip-emerald" style="margin-bottom:14px;">Hintergrund-Vorteil</span>
+            <h2 class="title-md" style="font-size:1.4rem;">Erfahrung direkt aus dem Admin-Team</h2>
+            <p style="margin-top:10px;color:var(--muted);font-size:.93rem;">
+              Weil ich selbst schon als Admin auf Grand RP gearbeitet habe, kenne ich die typischen Fehlerquellen von Staatsorgas aus erster Hand. Ich weiß, wie schnell aus Chaos im Funk ein Orga-Warn wird – und wie man das von Tag 1 an sauber verhindert.
+            </p>
+            <div class="kv-list">
+              <div class="kv-row"><span>Bewerber</span><b>Scott Sanchez / Leon</b></div>
+              <div class="kv-row"><span>Fokus</span><b>Fairness &amp; Aktivität</b></div>
+              <div class="kv-row"><span>Toleranz bei Regelbruch</span><b>Null</b></div>
+            </div>
           </div>
-          <h3 class="h3">Kein Vitamin B</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Nichts killt die Motivation schneller, als wenn Freunde direkt hohe Ränge bekommen. Bei mir zählt, wer aktiv ist, gutes RP macht und sich für die Orga einsetzt.
-          </p>
-          <ul class="check-list">
-            <li>Klare Regeln, wann man aufsteigen kann</li>
-            <li>Auch neue Spieler bekommen bei uns eine echte Chance</li>
-            <li>Ehrliches Feedback, wenn etwas gut oder schlecht läuft</li>
+        </aside>
+
+        <div class="stack-cards">
+          <article class="panel tilt-card" data-reveal>
+            <div class="panel-head">
+              <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <span class="chip chip-blue">01 // REGELWERK</span>
+            </div>
+            <h3 class="title-md">Regelsicherheit ohne Ausreden</h3>
+            <p style="margin-top:8px;color:var(--muted);">
+              Im LSPD hat man täglich heikle Situationen mit Gangs, Familien und Zivilisten. Da ich das Server-Regelwerk aus meiner Admin-Zeit im Schlaf kenne, schule ich meine Leute praxisnah und sorge dafür, dass wir gar nicht erst in Grauzonen rutschen.
+            </p>
+          </article>
+
+          <article class="panel tilt-card" data-reveal style="--d:1">
+            <div class="panel-head">
+              <span class="icon-box cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m3 14 2-7 2 7a2 2 0 0 1-4 0z"/><path d="m17 14 2-7 2 7a2 2 0 0 1-4 0z"/></svg></span>
+              <span class="chip chip-cyan">02 // OBJEKTIVITÄT</span>
+            </div>
+            <h3 class="title-md">Sachlich bleiben, wenn es kracht</h3>
+            <p style="margin-top:8px;color:var(--muted);">
+              Wenn es Beschwerden oder Stress mit einer anderen Fraktion gibt, schalte ich nicht auf stur. Ich höre mir immer beide Seiten ruhig an, schaue auf die Fakten und kläre Dinge vernünftig – völlig egal, ob es einen Cadet oder jemanden aus dem High Command betrifft.
+            </p>
+          </article>
+
+          <article class="panel tilt-card" data-reveal style="--d:2">
+            <div class="panel-head">
+              <span class="icon-box emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <span class="chip chip-emerald">03 // SERVERBLICK</span>
+            </div>
+            <h3 class="title-md">RP für beide Seiten denken</h3>
+            <p style="margin-top:8px;color:var(--muted);">
+              Als Ex-Admin denkt man automatisch über den eigenen Tellerrand hinaus. Mir geht es nicht darum, jede Schießerei auf Krampf zu gewinnen, sondern darum, dass State, Crime und Zivilisten gemeinsam starke Situationen erleben.
+            </p>
+          </article>
+
+          <article class="panel tilt-card" data-reveal style="--d:3">
+            <div class="panel-head">
+              <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span>
+              <span class="chip chip-blue">04 // PRÄSENZ</span>
+            </div>
+            <h3 class="title-md">Draußen auf Streife statt unsichtbar im Büro</h3>
+            <p style="margin-top:8px;color:var(--muted);">
+              Ein Chief, den man nur auf der Mitgliederliste liest, bringt niemandem etwas. Ich fahre selbst auf Streife mit, übernehme Einsatzleitungen und halte meine Tür für jeden Officer offen.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VORHER / UNTER MEINER LEITUNG MATRIX -->
+    <section class="section-tight container" aria-labelledby="diff-title">
+      <div style="margin-bottom:26px;">
+        <span class="kicker" data-reveal>Klartext-Vergleich</span>
+        <h2 class="title-lg" id="diff-title" data-reveal style="--d:1">Was ich konkret <span class="text-gradient">anders mache.</span></h2>
+      </div>
+
+      <div class="compare-grid">
+        <article class="panel compare-col bad" data-reveal>
+          <span class="chip" style="margin-bottom:12px;">Typische Probleme in Orgas</span>
+          <h3 class="title-md">Was ich im LSPD nicht dulde</h3>
+          <ul class="bullet-list">
+            <li>Freunde bekommen direkt hohe Ränge ohne Leistung („Vitamin B“)</li>
+            <li>Neue Recruits werden nach 10 Minuten Theorie allein auf Streife gelassen</li>
+            <li>Bei Kontrollen und im SG werden Spieler wortlos abgefertigt</li>
+            <li>OOC-Provokationen, Arroganz oder unnötiges Eskalieren im Funk</li>
           </ul>
         </article>
 
-        <article class="card spotlight" data-reveal style="--d:1">
-          <div class="card-head-row">
-            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span>
-            <span class="badge badge-ooc">Präsenz</span>
-          </div>
-          <h3 class="h3">Aktiv im Dienst statt nur im Büro</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Ich möchte kein Leader sein, den man nie sieht. Ich fahre selbst mit auf Streife, bin bei größeren Einsätzen dabei und für jeden Officer ansprechbar.
-          </p>
-          <ul class="check-list">
-            <li>Regelmäßige Besprechungen, bei denen jeder Ideen einbringen kann</li>
-            <li>Feste Abteilungsleiter, die auch wirklich Verantwortung übernehmen</li>
-            <li>Enge Abstimmung mit dem Government und den anderen Staatsorgas</li>
+        <article class="panel tilt-card compare-col good" data-reveal style="--d:1">
+          <span class="chip chip-emerald" style="margin-bottom:12px;">Mein Standard am Mission Row</span>
+          <h3 class="title-md">Wie es unter Scott Sanchez läuft</h3>
+          <ul class="bullet-list">
+            <li><strong>Echte Leistung zählt:</strong> Jeder Aufstieg hat klare, für alle sichtbare Kriterien</li>
+            <li><strong>FTO-Begleitung:</strong> Neue Officers lernen den Job direkt draußen mit Ausbildern</li>
+            <li><strong>Dialog &amp; Deeskalation:</strong> Normale Gespräche und saubere Verhandlungen</li>
+            <li><strong>Saubere Konfliktlösung:</strong> Internal Affairs &amp; Leitung klären Probleme sofort sachlich</li>
           </ul>
         </article>
       </div>
 
       <div class="page-pager" data-reveal>
-        <a class="pager-link" href="rp-konzept.html">
+        <a class="pager-card" href="index.html">
           <span class="pager-dir">← Zurück</span>
-          <span class="pager-title">Kapitel 03 · RP verbessern</span>
+          <span class="pager-title">00 · Command Dossier</span>
         </a>
-        <a class="pager-link next" href="schlusswort.html">
+        <a class="pager-card next" href="rp-konzept.html">
           <span class="pager-dir">Weiter →</span>
-          <span class="pager-title">Kapitel 05 · Schlusswort</span>
+          <span class="pager-title">02 · RP-Vision &amp; Simulator</span>
         </a>
       </div>
     </section>
@@ -165,18 +194,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-crests">
+      <div class="footer-seals">
         <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="26" height="26">
         <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="26" height="26">
-        <span>LSPD Bewerbung · <strong>Scott Sanchez</strong> (ID 170396)</span>
+        <span>LSPD Command Dossier · <strong>Scott Sanchez</strong> (#170396)</span>
       </div>
       <div class="footer-links">
-        <a href="index.html">Start</a>
-        <a href="rangkonzept.html">Ränge 30–1</a>
-        <a href="abteilungen.html">Abteilungen</a>
-        <a href="rp-konzept.html">RP verbessern</a>
+        <a href="index.html">Dossier</a>
         <a href="warum-ich.html">Warum ich?</a>
-        <a href="schlusswort.html">Schlusswort</a>
+        <a href="rp-konzept.html">RP-Vision</a>
+        <a href="abteilungen.html">Einheiten</a>
+        <a href="rangkonzept.html">Ränge 30–1</a>
+        <a href="schlusswort.html">Abschluss</a>
       </div>
     </div>
   </footer>

@@ -3,185 +3,251 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>RP verbessern · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
-  <meta name="description" content="Wie Scott Sanchez das Roleplay im LSPD auf Grand Roleplay verbessern möchte.">
-  <meta name="theme-color" content="#060a14">
+  <title>02 · RP-Vision · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
+  <meta name="description" content="Wie Scott Sanchez das Roleplay im LSPD auf Grand Roleplay spürbar verbessert – mit interaktivem Einsatz-Simulator.">
+  <meta name="theme-color" content="#050914">
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="assets/style.css?v=10">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=9" defer></script>
+  <script src="assets/app.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="backdrop" aria-hidden="true"></div>
+  <div class="scroll-laser" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
 
-  <header class="site-header" data-header>
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-crests">
-          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="32" height="32">
-          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="32" height="32">
+  <header class="top-dock-wrap" data-header>
+    <div class="container dock-bar">
+      <a class="dock-brand" href="index.html">
+        <span class="dock-seals">
+          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="30" height="30">
+          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="30" height="30">
         </span>
-        <span><strong>LSPD</strong><small>Scott Sanchez · #170396</small></span>
+        <span class="dock-brand-meta">
+          <strong>LSPD DOSSIER</strong>
+          <small>Scott Sanchez · #170396</small>
+        </span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+
+      <nav class="dock-nav" id="site-nav" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Start</a></li>
-          <li><a href="rangkonzept.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>Ränge 30–1</a></li>
-          <li><a href="abteilungen.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Abteilungen</a></li>
-          <li><a href="rp-konzept.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>RP verbessern</a></li>
-          <li><a href="warum-ich.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Warum ich?</a></li>
-          <li><a href="schlusswort.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Schlusswort</a></li>
+          <li><a href="index.html"><span class="nav-idx">00</span>Dossier</a></li>
+          <li><a href="warum-ich.html"><span class="nav-idx">01</span>Warum ich?</a></li>
+          <li><a href="rp-konzept.html" aria-current="page"><span class="nav-idx">02</span>RP-Vision</a></li>
+          <li><a href="abteilungen.html"><span class="nav-idx">03</span>Einheiten</a></li>
+          <li><a href="rangkonzept.html"><span class="nav-idx">04</span>Ränge 30–1</a></li>
+          <li><a href="schlusswort.html"><span class="nav-idx">05</span>Abschluss</a></li>
         </ul>
       </nav>
-      <div class="header-actions">
+
+      <div class="dock-actions">
+        <button class="cmd-trigger" type="button" data-cmd-open aria-label="Schnellsuche öffnen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Suche</span>
+          <span class="cmd-kbd">Strg+K</span>
+        </button>
         <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Helles Design aktivieren">
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
         </button>
         <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
-          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main id="inhalt">
-    <section class="page-hero container">
-      <p class="eyebrow" data-reveal>Kapitel 03 · RP-Ideen</p>
-      <h1 class="display" data-reveal style="--d:1">Wie ich das <em>RP verbessern</em> will.</h1>
-      <p class="lead" data-reveal style="--d:2">
-        Das LSPD hat am meisten Kontakt zu allen Spielern in der Stadt. Wenn wir unseren Job ordentlich machen,
-        merkt man das direkt auf dem ganzen Server.
-      </p>
+    <section class="sub-hero container">
+      <div class="sub-hero-grid">
+        <div>
+          <span class="kicker" data-reveal>Kapitel 02 // RP verbessern</span>
+          <h1 class="title-xl" data-reveal style="--d:1">Mehr <span class="text-gradient">echtes RP</span> im Alltag.</h1>
+          <p class="lead" data-reveal style="--d:2" style="margin-top:14px;">
+            Keine andere Fraktion begegnet täglich so vielen Spielern wie das LSPD. Wenn wir ruhig bleiben, verhandeln und fair spielen, hebt das automatisch die Stimmung auf dem ganzen Server.
+          </p>
+        </div>
+        <div class="sub-hero-stat" data-reveal style="--d:2">
+          <small>Grundsatz im Dienst</small>
+          <strong>Dialog vor Waffe</strong>
+          <span style="font-size:.82rem;color:var(--muted);">Bürgernah · Fair · Strukturiert</span>
+        </div>
+      </div>
     </section>
 
+    <!-- ANIMATED VECTOR GRAPHIC -->
     <section class="section-tight container">
-      <div class="graphic-card" data-reveal style="margin-bottom: 24px;">
-        <img src="assets/img/rp-cycle-graphic.svg" alt="Grafik: Vier Schritte für besseres RP im LSPD">
+      <div class="vector-stage" data-reveal>
+        <img src="assets/img/rp-cycle-graphic.svg" alt="Animierte Grafik: Vier Schritte für besseres RP im LSPD">
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SCENARIO SIMULATOR (Completely new format!) -->
+    <section class="section-tight container" aria-labelledby="sim-title">
+      <div style="margin-bottom:26px;">
+        <span class="kicker" data-reveal>Einsatz-Simulator</span>
+        <h2 class="title-lg" id="sim-title" data-reveal style="--d:1">Wie wir in der <span class="text-gradient">Praxis handeln.</span></h2>
+        <p class="lead" data-reveal style="--d:2" style="margin-top:8px;">Wähle eine typische Alltagssituation auf Grand RP aus, um zu sehen, wie das LSPD unter meiner Führung vorgeht:</p>
       </div>
 
-      <figure class="media-frame" data-reveal style="margin-bottom: 32px;">
-        <img src="assets/img/mrpd-lobby.jpg" alt="Mission Row Police Department Empfangshalle und Information" style="max-height: 400px; object-fit: cover;">
+      <div class="interactive-deck" data-deck data-reveal>
+        <div class="deck-selector" role="tablist" aria-label="RP Szenarien">
+          <button class="deck-btn is-active" type="button" role="tab" aria-selected="true" data-target="scen-1">
+            <div class="deck-btn-left">
+              <span class="deck-code">FALL A</span>
+              <div><strong>Shoprob &amp; Geiselnahme</strong><small>Verhandlung statt Stürmen</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="scen-2">
+            <div class="deck-btn-left">
+              <span class="deck-code">FALL B</span>
+              <div><strong>Verkehrskontrolle &amp; HQ</strong><small>Umgang mit Zivilisten</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="scen-3">
+            <div class="deck-btn-left">
+              <span class="deck-code">FALL C</span>
+              <div><strong>Gangs &amp; Familien</strong><small>Crime vs. State auf Augenhöhe</small></div>
+            </div>
+          </button>
+          <button class="deck-btn" type="button" role="tab" aria-selected="false" data-target="scen-4">
+            <div class="deck-btn-left">
+              <span class="deck-code">FALL D</span>
+              <div><strong>Großlage mit Staatsorgas</strong><small>GOV · FIB · SAHP · NG · EMS</small></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="deck-viewport">
+          <div class="deck-pane is-active" id="scen-1" role="tabpanel">
+            <span class="chip chip-blue" style="margin-bottom:12px;">Szenario A // Geiselnahme &amp; Raub</span>
+            <h3 class="title-lg" style="font-size:1.65rem;">Saubere Verhandlungen statt blindem Geballer</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Viele Einsätze kippen nur deshalb sofort in eine Schießerei, weil niemand ruhig die Verhandlung übernimmt. Bei uns gibt es pro Schicht feste Verhandlungsführer und eine klare Sperrzone durch Patrol und S.W.A.T.
+            </p>
+            <ul class="bullet-list">
+              <li>Leben der Geisel steht im RP immer an erster Stelle</li>
+              <li>Zugesagte Forderungen (z. B. freie Fahrt) werden fair eingehalten</li>
+              <li>Klare Funkruhe am Einsatzort, damit Verhandlungen nicht gestört werden</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Fokus</small><strong>Deeskalation</strong></div>
+              <div class="deck-meta-box"><small>Leitung vor Ort</small><strong>S.W.A.T. / Supervisor</strong></div>
+              <div class="deck-meta-box"><small>Ziel</small><strong>Spannendes RP für beide</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="scen-2" role="tabpanel">
+            <span class="chip chip-cyan" style="margin-bottom:12px;">Szenario B // Zivilisten &amp; Mission Row</span>
+            <h3 class="title-lg" style="font-size:1.65rem;">Ein offenes HQ und normale Gespräche auf Streife</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Zivilisten sollen nicht das Gefühl haben, dass das LSPD nur Strafzettel verteilt. Wer am Mission Row PD vorbeikommt, trifft auf eine besetzte Lobby – egal ob für Anzeigen, Fragen oder eine Bewerbung.
+            </p>
+            <ul class="bullet-list">
+              <li>Bei kleinen Verkehrsfehlern auch mal eine mündliche Verwarnung mit gutem Gespräch</li>
+              <li>Regelmäßige offene Bewerbungsphasen direkt in der Mission Row Lobby</li>
+              <li>Kleine Bürger-Aktionen wie Tag der offenen Tür oder Fahrsicherheitstrainings</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Standort</small><strong>Mission Row Lobby</strong></div>
+              <div class="deck-meta-box"><small>Einheit</small><strong>Patrol &amp; Academy</strong></div>
+              <div class="deck-meta-box"><small>Ziel</small><strong>Echte Bürgernähe</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="scen-3" role="tabpanel">
+            <span class="chip chip-emerald" style="margin-bottom:12px;">Szenario C // Crime vs. State</span>
+            <h3 class="title-lg" style="font-size:1.65rem;">Fairplay gegenüber Gangs und Familien</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Ohne aktive Gangs und Familien wäre der Polizeialltag langweilig. Deshalb behandeln wir Tatverdächtige auch nach einer Festnahme mit Respekt – ohne blöde Sprüche im SG und ohne unnötiges Hinhalten.
+            </p>
+            <ul class="bullet-list">
+              <li>Kein Power-RP und kein Provozieren am Boden oder in Handschellen</li>
+              <li>Rechte sauber verlesen, Anwälte (Government) ordentlich einbinden</li>
+              <li>Wer intern OOC-Frust schiebt oder toxisch wird, bekommt sofort Konsequenzen</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Haltung</small><strong>Respekt auf Augenhöhe</strong></div>
+              <div class="deck-meta-box"><small>Kontrolle</small><strong>Internal Affairs</strong></div>
+              <div class="deck-meta-box"><small>Ziel</small><strong>Null OOC-Toxizität</strong></div>
+            </div>
+          </div>
+
+          <div class="deck-pane" id="scen-4" role="tabpanel">
+            <span class="chip chip-blue" style="margin-bottom:12px;">Szenario D // Behörden-Teamwork</span>
+            <h3 class="title-lg" style="font-size:1.65rem;">Hand in Hand mit GOV, FIB, SAHP, NG und EMS</h3>
+            <p style="margin-top:10px;color:var(--muted);">
+              Statt Konkurrenzdenken zwischen den Staatsorgas setze ich auf kurzen, direkten Draht zu den anderen Leadern. Wenn jede Behörde ihre Rolle kennt, laufen Konvois, Razzien und Großlagen tausendmal runder.
+            </p>
+            <ul class="bullet-list">
+              <li>Saubere Aktenübergabe unserer Detectives an FIB und Staatsanwaltschaft (GOV)</li>
+              <li>Gemeinsame Trainings für Großlagen und Absperrungen mit SAHP &amp; NG</li>
+              <li>Konsequenter Schutz des EMS an unübersichtlichen Einsatzorten</li>
+            </ul>
+            <div class="deck-meta-grid">
+              <div class="deck-meta-box"><small>Partner</small><strong>Alle Staatsorgas</strong></div>
+              <div class="deck-meta-box"><small>Koordination</small><strong>High Command</strong></div>
+              <div class="deck-meta-box"><small>Ziel</small><strong>Reibungslose Großlagen</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOBBY PHOTO + 30-DAY PLAN -->
+    <section class="section-tight container">
+      <div class="grid-3">
+        <article class="panel tilt-card" data-reveal>
+          <span class="chip chip-blue" style="margin-bottom:12px;">Woche 01 // Aufbau</span>
+          <h3 class="title-md">Struktur &amp; Kern-Team</h3>
+          <p style="margin-top:8px;color:var(--muted);">
+            High Command und Abteilungsleiter sauber besetzen, schlanke Dienstvorschriften festlegen und sofort die ersten offenen Bewerbungsphasen am Mission Row starten.
+          </p>
+        </article>
+
+        <article class="panel tilt-card" data-reveal style="--d:1">
+          <span class="chip chip-cyan" style="margin-bottom:12px;">Woche 02 // Praxis</span>
+          <h3 class="title-md">FTO-Streifen &amp; Einheiten</h3>
+          <p style="margin-top:8px;color:var(--muted);">
+            Neue Recruits direkt mit erfahrenen FTOs auf die Straße bringen, S.W.A.T.- und Detective-Strukturen hochfahren und erste Übungen mit SAHP &amp; FIB abstimmen.
+          </p>
+        </article>
+
+        <article class="panel tilt-card" data-reveal style="--d:2">
+          <span class="chip chip-emerald" style="margin-bottom:12px;">Woche 03–04 // Alltag</span>
+          <h3 class="title-md">Events &amp; Feinschliff</h3>
+          <p style="margin-top:8px;color:var(--muted);">
+            Erste öffentliche Aktionen für Bürger umsetzen, Feedback aus der Mannschaft einholen und aktive Officers verdient befördern.
+          </p>
+        </article>
+      </div>
+
+      <figure class="media-frame" data-reveal style="margin-top:22px;">
+        <img src="assets/img/mrpd-lobby.jpg" alt="Mission Row Police Department Empfangshalle und Information" style="max-height:380px;object-fit:cover;">
         <figcaption class="media-caption">
           <div>
             <small>Mission Row PD · Empfang &amp; Information</small>
-            <strong>Offenes HQ, vernünftige Kontrollen und sauberes RP</strong>
+            <strong>Anlaufstelle für Bürger, Anzeigen und offene Bewerbungsphasen</strong>
           </div>
-          <span class="badge badge-ic">RP vor Gunplay</span>
+          <span class="chip chip-blue">Bürgernah</span>
         </figcaption>
       </figure>
 
-      <div class="grid-3">
-        <article class="card spotlight" data-reveal>
-          <div class="card-head-row">
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-            <span class="bento-num">01</span>
-          </div>
-          <h3 class="h3">Reden statt sofort schießen</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Viele Situationen eskalieren viel zu schnell. Ich will, dass meine Officers erst mal vernünftig mit den Leuten reden und bei Shoprobs oder Geiselnahmen richtige Verhandlungen führen.
-          </p>
-          <ul class="check-list">
-            <li>Feste Verhandlungsführer im Dienst</li>
-            <li>Normale Verkehrskontrollen, bei denen man auch mal ins Gespräch kommt</li>
-            <li>Im SG respektvoll bleiben statt Leute einfach nur abzufertigen</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:1">
-          <div class="card-head-row">
-            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span>
-            <span class="bento-num">02</span>
-          </div>
-          <h3 class="h3">Mehr für Zivilisten bieten</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Zivilisten sollen nicht nur Angst vor Strafzetteln haben. Das Mission Row PD soll ein Ort sein, wo man gerne vorbeikommt, wenn man Hilfe braucht oder sich bewerben will.
-          </p>
-          <ul class="check-list">
-            <li>Offene Bewerbungsphasen direkt am HQ</li>
-            <li>Kleine Events wie Tag der offenen Tür oder Fahrsicherheitstraining</li>
-            <li>Freundliche und besetzte Leitstelle / Empfang</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:2">
-          <div class="card-head-row">
-            <span class="icon-tile success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></span>
-            <span class="bento-num">03</span>
-          </div>
-          <h3 class="h3">Respekt gegenüber Gangs &amp; Familien</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Ohne Crime-Fraktionen gibt es kein spannendes Polizei-RP. Deshalb ist mir Fairplay extrem wichtig, auch wenn man mal eine Situation verliert.
-          </p>
-          <ul class="check-list">
-            <li>Kein unnötiges Provozieren oder Power-RP</li>
-            <li>Abmachungen bei Verhandlungen werden eingehalten</li>
-            <li>Wer intern toxisch ist oder OOC Stress macht, fliegt raus</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal>
-          <div class="card-head-row">
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-            <span class="bento-num">04</span>
-          </div>
-          <h3 class="h3">Gute Zusammenarbeit der Staatsorgas</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Wenn LSPD, Government, FIB, SAHP, NG und EMS an einem Strang ziehen, machen Großlagen direkt doppelt so viel Spaß.
-          </p>
-          <ul class="check-list">
-            <li>Regelmäßige Absprachen mit dem Government und den anderen Leadern</li>
-            <li>Gemeinsame Übungen für Großlagen und Konvois</li>
-            <li>Das EMS im Einsatz vernünftig absichern</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:1">
-          <div class="card-head-row">
-            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
-            <span class="bento-num">05</span>
-          </div>
-          <h3 class="h3">Richtige Einarbeitung für Neue</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Neue Officers dürfen nicht einfach mit einer Waffe auf die Straße geschickt werden. Jeder soll von erfahrenen Ausbildern auf Streife begleitet werden.
-          </p>
-          <ul class="check-list">
-            <li>Praxisnahe Einweisung statt trockener Theorie-Blöcke</li>
-            <li>FTOs fahren direkt mit den Cadets raus</li>
-            <li>Offene Fragen werden ohne blöde Sprüche geklärt</li>
-          </ul>
-        </article>
-
-        <article class="card spotlight" data-reveal style="--d:2">
-          <div class="card-head-row">
-            <span class="icon-tile success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
-            <span class="bento-num">06</span>
-          </div>
-          <h3 class="h3">Abwechslung im Dienstalltag</h3>
-          <p style="margin-top:8px; color:var(--muted);">
-            Damit niemand nach zwei Wochen die Lust verliert, planen wir regelmäßig interne Trainings, größere Verkehrskontrollen und gemeinsame Aktionen.
-          </p>
-          <ul class="check-list">
-            <li>Geplante Schwerpunktkontrollen in der Stadt</li>
-            <li>Interne Taktik- und Fahrtrainings für Streife &amp; S.W.A.T.</li>
-            <li>Schnelle Klärung von Beschwerden über Internal Affairs</li>
-          </ul>
-        </article>
-      </div>
-
       <div class="page-pager" data-reveal>
-        <a class="pager-link" href="abteilungen.html">
+        <a class="pager-card" href="warum-ich.html">
           <span class="pager-dir">← Zurück</span>
-          <span class="pager-title">Kapitel 02 · Abteilungen</span>
+          <span class="pager-title">01 · Warum genau ich?</span>
         </a>
-        <a class="pager-link next" href="warum-ich.html">
+        <a class="pager-card next" href="abteilungen.html">
           <span class="pager-dir">Weiter →</span>
-          <span class="pager-title">Kapitel 04 · Warum genau ich?</span>
+          <span class="pager-title">03 · Einheiten &amp; Organigramm</span>
         </a>
       </div>
     </section>
@@ -189,18 +255,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-crests">
+      <div class="footer-seals">
         <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="26" height="26">
         <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="26" height="26">
-        <span>LSPD Bewerbung · <strong>Scott Sanchez</strong> (ID 170396)</span>
+        <span>LSPD Command Dossier · <strong>Scott Sanchez</strong> (#170396)</span>
       </div>
       <div class="footer-links">
-        <a href="index.html">Start</a>
-        <a href="rangkonzept.html">Ränge 30–1</a>
-        <a href="abteilungen.html">Abteilungen</a>
-        <a href="rp-konzept.html">RP verbessern</a>
+        <a href="index.html">Dossier</a>
         <a href="warum-ich.html">Warum ich?</a>
-        <a href="schlusswort.html">Schlusswort</a>
+        <a href="rp-konzept.html">RP-Vision</a>
+        <a href="abteilungen.html">Einheiten</a>
+        <a href="rangkonzept.html">Ränge 30–1</a>
+        <a href="schlusswort.html">Abschluss</a>
       </div>
     </div>
   </footer>

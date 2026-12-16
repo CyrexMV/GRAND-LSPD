@@ -3,66 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Rangkonzept 30–1 · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
-  <meta name="description" content="Rangkonzept von Rang 30 (hoch) bis Rang 1 (niedrig) für das LSPD auf Grand Roleplay – klickbar mit Detail-Infos.">
-  <meta name="theme-color" content="#060a14">
+  <title>04 · Rangkonzept 30–1 · LSPD Bewerbung Scott Sanchez | GRAND RP</title>
+  <meta name="description" content="Rangkonzept von Rang 30 (hoch) bis Rang 1 (niedrig) für das LSPD auf Grand Roleplay – interaktiv anklickbar mit Detail-Inspektor.">
+  <meta name="theme-color" content="#050914">
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="assets/style.css?v=10">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=9" defer></script>
+  <script src="assets/app.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="backdrop" aria-hidden="true"></div>
+  <div class="scroll-laser" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
 
-  <header class="site-header" data-header>
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-crests">
-          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="32" height="32">
-          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="32" height="32">
+  <header class="top-dock-wrap" data-header>
+    <div class="container dock-bar">
+      <a class="dock-brand" href="index.html">
+        <span class="dock-seals">
+          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="30" height="30">
+          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="30" height="30">
         </span>
-        <span><strong>LSPD</strong><small>Scott Sanchez · #170396</small></span>
+        <span class="dock-brand-meta">
+          <strong>LSPD DOSSIER</strong>
+          <small>Scott Sanchez · #170396</small>
+        </span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+
+      <nav class="dock-nav" id="site-nav" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Start</a></li>
-          <li><a href="rangkonzept.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>Ränge 30–1</a></li>
-          <li><a href="abteilungen.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Abteilungen</a></li>
-          <li><a href="rp-konzept.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>RP verbessern</a></li>
-          <li><a href="warum-ich.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Warum ich?</a></li>
-          <li><a href="schlusswort.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Schlusswort</a></li>
+          <li><a href="index.html"><span class="nav-idx">00</span>Dossier</a></li>
+          <li><a href="warum-ich.html"><span class="nav-idx">01</span>Warum ich?</a></li>
+          <li><a href="rp-konzept.html"><span class="nav-idx">02</span>RP-Vision</a></li>
+          <li><a href="abteilungen.html"><span class="nav-idx">03</span>Einheiten</a></li>
+          <li><a href="rangkonzept.html" aria-current="page"><span class="nav-idx">04</span>Ränge 30–1</a></li>
+          <li><a href="schlusswort.html"><span class="nav-idx">05</span>Abschluss</a></li>
         </ul>
       </nav>
-      <div class="header-actions">
+
+      <div class="dock-actions">
+        <button class="cmd-trigger" type="button" data-cmd-open aria-label="Schnellsuche öffnen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Suche</span>
+          <span class="cmd-kbd">Strg+K</span>
+        </button>
         <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Helles Design aktivieren">
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
         </button>
         <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
-          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main id="inhalt">
-    <section class="page-hero container">
-      <p class="eyebrow" data-reveal>Kapitel 01 · Hierarchie</p>
-      <h1 class="display" data-reveal style="--d:1">Rangkonzept <em>30 bis 1.</em></h1>
-      <p class="lead" data-reveal style="--d:2">
-        Oben steht der höchste Rang (<strong>Rang 30 · Chief of Police</strong>) und ganz unten der niedrigste (<strong>Rang 1 · Suspendiert</strong>).
-        Klick einfach auf einen beliebigen Rang, um alle Details zu Aufgaben, Voraussetzungen und Befugnissen zu sehen.
-      </p>
+    <section class="sub-hero container">
+      <div class="sub-hero-grid">
+        <div>
+          <span class="kicker" data-reveal>Kapitel 04 // Hierarchie &amp; Aufstieg</span>
+          <h1 class="title-xl" data-reveal style="--d:1">Rang-Matrix <span class="text-gradient">30 bis 01.</span></h1>
+          <p class="lead" data-reveal style="--d:2" style="margin-top:14px;">
+            Oben steht der höchste Rang (<strong>Rang 30 · Chief of Police</strong>) und ganz unten der niedrigste (<strong>Rang 01 · Suspendiert</strong>).
+            Klicke auf jeden beliebigen Rang, um das Detail-Fenster mit Aufgaben, Voraussetzungen und Befugnissen zu öffnen.
+          </p>
+        </div>
+        <div class="sub-hero-stat" data-reveal style="--d:2">
+          <small>Interaktive Ansicht</small>
+          <strong>30 Ränge · 6 Stufen</strong>
+          <span style="font-size:.82rem;color:var(--muted);">Klickbar · Filterbar · Live-Suche</span>
+        </div>
+      </div>
     </section>
 
     <section class="section-tight container">
-      <div class="graphic-card" data-reveal style="margin-bottom: 24px;">
-        <img src="assets/img/rank-pyramid-graphic.svg" alt="Grafik der 6 LSPD Laufbahnstufen von Rang 30 bis Rang 01">
+      <div class="vector-stage" data-reveal style="margin-bottom:24px;">
+        <img src="assets/img/rank-pyramid-graphic.svg" alt="Karriere-Matrix der 6 LSPD Laufbahnstufen von Rang 30 bis Rang 01">
       </div>
 
       <div class="rank-toolbar" data-reveal>
@@ -75,9 +98,9 @@
           <button class="filter-btn" type="button" data-filter="patrol">Streifendienst (11–6)</button>
           <button class="filter-btn" type="button" data-filter="academy">Ausbildung (5–1)</button>
         </div>
-        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-          <input id="rank-search" class="rank-search" type="search" placeholder="Rang oder Aufgabe suchen..." aria-label="Rang suchen">
-          <span id="rank-count" class="badge badge-ic">30 / 30 Ränge</span>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <input id="rank-search" class="rank-search" type="search" placeholder="Rang oder Aufgabe filtern..." aria-label="Rang suchen">
+          <span id="rank-count" class="chip chip-blue">30 / 30 Ränge</span>
         </div>
       </div>
 
@@ -87,19 +110,19 @@
           <div class="rank-num">Rang 30</div>
           <div class="rank-title">Chief of Police</div>
           <div class="rank-desc">Leader des Los Santos Police Department, Hauptansprechpartner für Team, Government und Orga-Verwaltung (Scott Sanchez).</div>
-          <div><span class="badge badge-ooc">Leader</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Leader</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="29" data-tier="executive">
           <div class="rank-num">Rang 29</div>
           <div class="rank-title">Deputy Chief of Police</div>
           <div class="rank-desc">Stellvertretender Leader des LSPD mit voller Vertretung, wenn der Chief nicht im Dienst ist.</div>
-          <div><span class="badge badge-ooc">Leitung</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Leitung</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="28" data-tier="executive">
           <div class="rank-num">Rang 28</div>
           <div class="rank-title">Assistant Chief of Police</div>
           <div class="rank-desc">Direkte Unterstützung der Leitung, zuständig für Personal, Struktur und wichtige Entscheidungen.</div>
-          <div><span class="badge badge-ooc">Leitung</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Leitung</span><span class="rank-hint">Details →</span></div>
         </div>
 
         <!-- 27-23: High Command -->
@@ -107,31 +130,31 @@
           <div class="rank-num">Rang 27</div>
           <div class="rank-title">Deputy Inspector</div>
           <div class="rank-desc">Behält den Überblick über Beförderungen, Regeln und die Stimmung in der gesamten Orga.</div>
-          <div><span class="badge">High Command</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">High Command</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="26" data-tier="command">
           <div class="rank-num">Rang 26</div>
           <div class="rank-title">Commander</div>
           <div class="rank-desc">Koordiniert die Abteilungen untereinander sowie gemeinsame Einsätze mit FIB, SAHP und Government.</div>
-          <div><span class="badge">High Command</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">High Command</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="25" data-tier="command">
           <div class="rank-num">Rang 25</div>
           <div class="rank-title">Captain</div>
           <div class="rank-desc">Leitet eine der Hauptabteilungen (Patrol, Academy, S.W.A.T., Detective Bureau oder IA).</div>
-          <div><span class="badge">High Command</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">High Command</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="24" data-tier="command">
           <div class="rank-num">Rang 24</div>
           <div class="rank-title">Lieutenant</div>
           <div class="rank-desc">Stellvertretender Abteilungsleiter, kümmert sich ums Personal und leitet Verhandlungen.</div>
-          <div><span class="badge">High Command</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">High Command</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="23" data-tier="command">
           <div class="rank-num">Rang 23</div>
           <div class="rank-title">Junior Lieutenant</div>
           <div class="rank-desc">Einstieg ins High Command, unterstützt die Abteilungsleitungen und übernimmt Großlagen.</div>
-          <div><span class="badge">High Command</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">High Command</span><span class="rank-hint">Details →</span></div>
         </div>
 
         <!-- 22-18: Supervisors -->
@@ -139,31 +162,31 @@
           <div class="rank-num">Rang 22</div>
           <div class="rank-title">Internal Affairs Inspector</div>
           <div class="rank-desc">Kümmert sich um Bürgerbeschwerden und interne Probleme, komplett neutral und sachlich.</div>
-          <div><span class="badge badge-ic">Supervisor</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">Supervisor</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="21" data-tier="supervisor">
           <div class="rank-num">Rang 21</div>
           <div class="rank-title">Master Sergeant</div>
           <div class="rank-desc">Hält die Verbindung zwischen Streife und Spezialeinheiten und organisiert Trainings.</div>
-          <div><span class="badge badge-ic">Supervisor</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">Supervisor</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="20" data-tier="supervisor">
           <div class="rank-num">Rang 20</div>
           <div class="rank-title">Staff Sergeant</div>
           <div class="rank-desc">Stellvertretende Leitung in kleineren Bereichen, nimmt Prüfungen ab und prüft Abläufe.</div>
-          <div><span class="badge badge-ic">Supervisor</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">Supervisor</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="19" data-tier="supervisor">
           <div class="rank-num">Rang 19</div>
           <div class="rank-title">Sergeant</div>
           <div class="rank-desc">Leitet Streifen und laufende Einsätze, teilt die Leute ein und hilft bei Fragen sofort weiter.</div>
-          <div><span class="badge badge-ic">Supervisor</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">Supervisor</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="18" data-tier="supervisor">
           <div class="rank-num">Rang 18</div>
           <div class="rank-title">Corporal</div>
           <div class="rank-desc">Erster Führungsrang: unterstützt die Sergeants im Tagesgeschäft und achtet auf Funkdisziplin.</div>
-          <div><span class="badge badge-ic">Supervisor</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-blue">Supervisor</span><span class="rank-hint">Details →</span></div>
         </div>
 
         <!-- 17-12: Spezialisten -->
@@ -171,37 +194,37 @@
           <div class="rank-num">Rang 17</div>
           <div class="rank-title">Senior Specialist</div>
           <div class="rank-desc">Erfahrener Spezialist mit Führungsrolle innerhalb seiner Einheit (S.W.A.T., Detective oder FTO).</div>
-          <div><span class="badge badge-success">Spezialist</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-emerald">Spezialist</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="16" data-tier="specialist">
           <div class="rank-num">Rang 16</div>
           <div class="rank-title">S.W.A.T. Operator</div>
           <div class="rank-desc">Spezialeinheit für Shoprobs, Geiselnahmen, Razzien und gefährliche Zugriffe.</div>
-          <div><span class="badge badge-success">Spezialist</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-emerald">Spezialist</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="15" data-tier="specialist">
           <div class="rank-num">Rang 15</div>
           <div class="rank-title">Detective</div>
           <div class="rank-desc">Führt eigene Ermittlungen gegen Gangs und kriminelle Strukturen und baut saubere Akten auf.</div>
-          <div><span class="badge badge-success">Spezialist</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-emerald">Spezialist</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="14" data-tier="specialist">
           <div class="rank-num">Rang 14</div>
           <div class="rank-title">Junior Detective</div>
           <div class="rank-desc">Einstieg ins Detective Bureau: Spuren sichern, Zeugen befragen und bei Fällen mithelfen.</div>
-          <div><span class="badge badge-success">Spezialist</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-emerald">Spezialist</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="13" data-tier="specialist">
           <div class="rank-num">Rang 13</div>
           <div class="rank-title">Field Training Officer (FTO)</div>
           <div class="rank-desc">Bildet neue Recruits und Cadets aus, nimmt Prüfungen ab und fährt Praxisstreifen.</div>
-          <div><span class="badge badge-success">Spezialist</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-emerald">Spezialist</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="12" data-tier="specialist">
           <div class="rank-num">Rang 12</div>
           <div class="rank-title">Traffic &amp; Air Specialist</div>
           <div class="rank-desc">Zuständig für schnelle Verfolgungsjagden, größere Verkehrskontrollen und Helikopter-Unterstützung.</div>
-          <div><span class="badge badge-success">Spezialist</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-emerald">Spezialist</span><span class="rank-hint">Details →</span></div>
         </div>
 
         <!-- 11-6: Streifendienst -->
@@ -209,37 +232,37 @@
           <div class="rank-num">Rang 11</div>
           <div class="rank-title">Senior Lead Officer</div>
           <div class="rank-desc">Koordiniert mehrere Streifenwagen gleichzeitig und bildet die Brücke zu den Spezialisten.</div>
-          <div><span class="badge badge-ic">Streifendienst</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Streifendienst</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="10" data-tier="patrol">
           <div class="rank-num">Rang 10</div>
           <div class="rank-title">Master Officer</div>
           <div class="rank-desc">Sehr erfahrener Streifenbeamter, darf Cadets mitnehmen und sie im Alltag unterstützen.</div>
-          <div><span class="badge badge-ic">Streifendienst</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Streifendienst</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="9" data-tier="patrol">
           <div class="rank-num">Rang 09</div>
           <div class="rank-title">Senior Officer</div>
           <div class="rank-desc">Ansprechpartner auf Streife, übernimmt bei kleineren Einsätzen die Koordination vor Ort.</div>
-          <div><span class="badge badge-ic">Streifendienst</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Streifendienst</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="8" data-tier="patrol">
           <div class="rank-num">Rang 08</div>
           <div class="rank-title">Officer III</div>
           <div class="rank-desc">Erfahrener Beamter, der neuen Kollegen hilft und auch bei größeren Lagen ruhig bleibt.</div>
-          <div><span class="badge badge-ic">Streifendienst</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Streifendienst</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="7" data-tier="patrol">
           <div class="rank-num">Rang 07</div>
           <div class="rank-title">Officer II</div>
           <div class="rank-desc">Hat schon Routine gesammelt und bearbeitet Einsätze und Akten komplett selbstständig.</div>
-          <div><span class="badge badge-ic">Streifendienst</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Streifendienst</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="6" data-tier="patrol">
           <div class="rank-num">Rang 06</div>
           <div class="rank-title">Officer I</div>
           <div class="rank-desc">Vollwertiger Officer auf Streife für Notrufe, Verkehrskontrollen und normale Einsätze.</div>
-          <div><span class="badge badge-ic">Streifendienst</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip chip-cyan">Streifendienst</span><span class="rank-hint">Details →</span></div>
         </div>
 
         <!-- 5-1: Ausbildung & Status -->
@@ -247,31 +270,31 @@
           <div class="rank-num">Rang 05</div>
           <div class="rank-title">Probationary Officer</div>
           <div class="rank-desc">Grundprüfung bestanden, befindet sich in der kurzen Probezeit im normalen Streifendienst.</div>
-          <div><span class="badge">Ausbildung</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip">Ausbildung</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="4" data-tier="academy">
           <div class="rank-num">Rang 04</div>
           <div class="rank-title">Police Cadet</div>
           <div class="rank-desc">Fährt mit einem Ausbilder (FTO) aktiv auf Streife und lernt den Alltag in der Praxis.</div>
-          <div><span class="badge">Ausbildung</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip">Ausbildung</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="3" data-tier="academy">
           <div class="rank-num">Rang 03</div>
           <div class="rank-title">Police Recruit</div>
           <div class="rank-desc">Start der Grundausbildung: Funkcodes, Gesetze, Verhalten im Dienst und Serverregeln.</div>
-          <div><span class="badge">Ausbildung</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip">Ausbildung</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="2" data-tier="academy">
           <div class="rank-num">Rang 02</div>
           <div class="rank-title">Praktikant / Bewerber</div>
           <div class="rank-desc">Frisch eingestellt, bekommt die erste Einweisung und startet in die Police Academy.</div>
-          <div><span class="badge">Ausbildung</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip">Ausbildung</span><span class="rank-hint">Details →</span></div>
         </div>
         <div class="rank-row" data-rank="1" data-tier="academy">
           <div class="rank-num">Rang 01</div>
           <div class="rank-title">Suspendiert</div>
           <div class="rank-desc">Vom Dienst freigestellt, zum Beispiel während einer laufenden Klärung durch Internal Affairs.</div>
-          <div><span class="badge">Status</span><span class="rank-hint">Info →</span></div>
+          <div><span class="chip">Status</span><span class="rank-hint">Details →</span></div>
         </div>
       </div>
 
@@ -282,55 +305,55 @@
 
     <section class="section-tight container">
       <div class="grid-2" data-reveal>
-        <article class="card spotlight">
-          <div class="card-head-row">
-            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></span>
-            <span class="badge badge-ic">Aufstieg</span>
+        <article class="panel tilt-card">
+          <div class="panel-head">
+            <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></span>
+            <span class="chip chip-blue">Beförderung</span>
           </div>
-          <h3 class="h3">Wie man aufsteigt</h3>
-          <ul class="check-list">
-            <li>Aktiv im Dienst sein und zuverlässig mitziehen</li>
-            <li>Sauberes RP, ordentliche Funkdisziplin und keine Regelverstöße</li>
+          <h3 class="title-md">Wie man bei uns aufsteigt</h3>
+          <ul class="bullet-list">
+            <li>Aktiv im Dienst sein und im Alltag zuverlässig mitziehen</li>
+            <li>Sauberes RP, ruhige Funkdisziplin und keinerlei Regelverstöße</li>
             <li>Für Spezial- und Führungsränge die jeweiligen Module bestehen</li>
           </ul>
         </article>
-        <article class="card spotlight">
-          <div class="card-head-row">
-            <span class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <span class="badge badge-ooc">Fairness</span>
+        <article class="panel tilt-card">
+          <div class="panel-head">
+            <span class="icon-box cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <span class="chip chip-cyan">Transparenz</span>
           </div>
-          <h3 class="h3">Keine Rang-Inflation</h3>
-          <ul class="check-list">
-            <li>Zwischen Beförderungen gibt es sinnvolle Wartezeiten</li>
-            <li>Abteilungsleiter schlagen aktive Leute selbst vor</li>
-            <li>Jeder weiß genau, warum jemand aufsteigt oder eine Pause bekommt</li>
+          <h3 class="title-md">Schutz vor Rang-Inflation</h3>
+          <ul class="bullet-list">
+            <li>Zwischen Beförderungen gibt es feste, faire Mindestzeiten</li>
+            <li>Abteilungsleiter schlagen aktive Officers proaktiv vor</li>
+            <li>Jeder Aufstieg und jede Maßnahme wird offen begründet</li>
           </ul>
         </article>
       </div>
 
       <div class="page-pager" data-reveal>
-        <a class="pager-link" href="index.html">
+        <a class="pager-card" href="abteilungen.html">
           <span class="pager-dir">← Zurück</span>
-          <span class="pager-title">Start &amp; Vorstellung</span>
+          <span class="pager-title">03 · Einheiten &amp; Organigramm</span>
         </a>
-        <a class="pager-link next" href="abteilungen.html">
+        <a class="pager-card next" href="schlusswort.html">
           <span class="pager-dir">Weiter →</span>
-          <span class="pager-title">Kapitel 02 · Abteilungen</span>
+          <span class="pager-title">05 · Abschluss &amp; Daten-Check</span>
         </a>
       </div>
     </section>
   </main>
 
-  <!-- Rank Detail Modal -->
+  <!-- RANK DETAIL INSPECTOR MODAL -->
   <div id="rank-modal-backdrop" class="rank-modal-backdrop" aria-hidden="true">
     <div class="rank-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <div class="rank-modal-head">
-        <div>
+        <div style="width:100%;">
           <div class="rank-modal-meta">
-            <span id="modal-rank-num" class="badge badge-ic">Rang 30 / 30</span>
-            <span id="modal-tier" class="badge badge-ooc">Leader</span>
+            <span id="modal-rank-num" class="chip chip-blue">Rang 30 / 30</span>
+            <span id="modal-tier" class="chip chip-cyan">Leader</span>
           </div>
-          <h3 id="modal-title" class="h2" style="font-size:1.55rem;">Chief of Police</h3>
+          <h3 id="modal-title" class="title-lg" style="font-size:1.55rem;">Chief of Police</h3>
           <div class="rank-progress-track" aria-hidden="true">
             <div id="modal-progress-fill" class="rank-progress-fill" style="width:100%;"></div>
           </div>
@@ -339,11 +362,11 @@
       </div>
 
       <div class="rank-modal-body">
-        <p id="modal-desc" style="color:var(--muted); font-size:0.95rem;"></p>
+        <p id="modal-desc" style="color:var(--muted);font-size:.94rem;"></p>
 
         <div class="rank-modal-block">
           <h4>Aufgaben im Dienst</h4>
-          <ul id="modal-tasks" class="check-list"></ul>
+          <ul id="modal-tasks" class="bullet-list" style="margin-top:4px;"></ul>
         </div>
 
         <div class="rank-modal-block">
@@ -366,18 +389,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-crests">
+      <div class="footer-seals">
         <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="26" height="26">
         <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="26" height="26">
-        <span>LSPD Bewerbung · <strong>Scott Sanchez</strong> (ID 170396)</span>
+        <span>LSPD Command Dossier · <strong>Scott Sanchez</strong> (#170396)</span>
       </div>
       <div class="footer-links">
-        <a href="index.html">Start</a>
-        <a href="rangkonzept.html">Ränge 30–1</a>
-        <a href="abteilungen.html">Abteilungen</a>
-        <a href="rp-konzept.html">RP verbessern</a>
+        <a href="index.html">Dossier</a>
         <a href="warum-ich.html">Warum ich?</a>
-        <a href="schlusswort.html">Schlusswort</a>
+        <a href="rp-konzept.html">RP-Vision</a>
+        <a href="abteilungen.html">Einheiten</a>
+        <a href="rangkonzept.html">Ränge 30–1</a>
+        <a href="schlusswort.html">Abschluss</a>
       </div>
     </div>
   </footer>
