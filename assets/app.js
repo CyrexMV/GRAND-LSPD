@@ -38,14 +38,31 @@
   });
   syncTheme();
 
-  /* 2. Scroll Progress Line & Mobile Menu */
+  /* 2. Tablet Live Clock, Scroll Progress Line & Mobile Menu */
+  const clockEl = document.querySelector('[data-mdt-clock]');
+  if (clockEl) {
+    const updateClock = () => {
+      const now = new Date();
+      clockEl.textContent = now.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+    };
+    updateClock();
+    setInterval(updateClock, 10000);
+  }
+
+  const viewport = document.querySelector('.mdt-viewport');
   const scrollLine = document.querySelector('.scroll-line');
   const onScroll = () => {
     if (!scrollLine) return;
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    scrollLine.style.width = `${max > 0 ? Math.min((window.scrollY / max) * 100, 100) : 0}%`;
+    if (viewport && window.innerWidth > 720) {
+      const max = viewport.scrollHeight - viewport.clientHeight;
+      scrollLine.style.width = `${max > 0 ? Math.min((viewport.scrollTop / max) * 100, 100) : 0}%`;
+    } else {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      scrollLine.style.width = `${max > 0 ? Math.min((window.scrollY / max) * 100, 100) : 0}%`;
+    }
   };
   onScroll();
+  viewport?.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('scroll', onScroll, { passive: true });
 
   const menuBtn = document.querySelector('[data-menu-toggle]');
@@ -61,9 +78,10 @@
     if (nav?.classList.contains('is-open') && !e.target.closest('#site-nav, [data-menu-toggle]')) setMenu(false);
   });
 
-  /* 3. Clean Scroll Reveal */
+  /* 3. Clean Scroll Reveal (supports inner tablet viewport) */
   const revealEls = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window) {
+    const ioRoot = (viewport && window.innerWidth > 720) ? viewport : null;
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
@@ -73,7 +91,7 @@
           }
         });
       },
-      { threshold: 0.06, rootMargin: '0px 0px -20px 0px' }
+      { root: ioRoot, threshold: 0.05, rootMargin: '0px 0px -16px 0px' }
     );
     revealEls.forEach((el) => io.observe(el));
   } else {
@@ -301,16 +319,16 @@
 
   /* 8. Command Palette (Strg+K) & Copy Notification */
   const cmdItems = [
-    { title: '00 · Personalakte & Übersicht', sub: 'Scott Sanchez (#170396), Mission Row HQ & Inhaltsverzeichnis', tag: '00 AKTE', href: 'index.html' },
-    { title: '01 · Warum genau ich Leader?', sub: 'Ex-Admin Erfahrung, Führungsstil & verbindliche Standards', tag: '01 PERSON', href: 'warum-ich.html' },
-    { title: '02 · RP-Konzept & Einsatzprotokolle', sub: 'Eskalationsstufen, Einsatzfälle A–D & 30-Tage-Plan', tag: '02 RP-PLAN', href: 'rp-konzept.html' },
-    { title: '03 · Abteilungen & Organigramm', sub: 'Patrol, Academy, S.W.A.T., Detective Bureau, IA & Air Support', tag: '03 UNITS', href: 'abteilungen.html' },
-    { title: '04 · Rangkonzept 30 bis 01', sub: 'Vollständige Rang-Datenbank mit ausziehbarer Dienstakte', tag: '04 RÄNGE', href: 'rangkonzept.html' },
-    { title: '05 · Schlusswort & Datenblatt', sub: 'Alle Stammdaten auf einen Blick & Abschluss', tag: '05 FINALE', href: 'schlusswort.html' },
-    { title: 'Rang 30 · Chief of Police', sub: 'Leader des LSPD – Dienstakte öffnen', tag: 'RANG 30', href: 'rangkonzept.html#rang-30' },
-    { title: 'Rang 25 · Captain', sub: 'Abteilungsleitung High Command', tag: 'RANG 25', href: 'rangkonzept.html#rang-25' },
-    { title: 'Rang 16 · S.W.A.T. Operator', sub: 'Taktische Spezialeinheit', tag: 'RANG 16', href: 'rangkonzept.html#rang-16' },
-    { title: 'Rang 15 · Detective', sub: 'Ermittlungsdienst CID', tag: 'RANG 15', href: 'rangkonzept.html#rang-15' }
+    { title: 'Übersicht & Personalakte', sub: 'Scott Sanchez (#170396), Mission Row HQ & Kapitelübersicht', tag: 'Übersicht', href: 'index.html' },
+    { title: 'Warum genau ich Leader?', sub: 'Ex-Admin Erfahrung, Führungsstil & verbindliche Standards', tag: 'Warum ich?', href: 'warum-ich.html' },
+    { title: 'RP-Konzept & Einsatzprotokolle', sub: 'Eskalationsstufen, Einsatzfälle 01–04 & 4-Wochen-Plan', tag: 'RP-Konzept', href: 'rp-konzept.html' },
+    { title: 'Abteilungen & Organigramm', sub: 'Patrol, Academy, S.W.A.T., Detective Bureau, IA & Air Support', tag: 'Abteilungen', href: 'abteilungen.html' },
+    { title: 'Rangsystem (30 bis 01)', sub: 'Vollständige Rang-Datenbank mit ausziehbarer Dienstakte', tag: 'Rangsystem', href: 'rangkonzept.html' },
+    { title: 'Schlusswort & Datenblatt', sub: 'Alle Stammdaten auf einen Blick & persönlicher Abschluss', tag: 'Schlusswort', href: 'schlusswort.html' },
+    { title: 'Rang 30 · Chief of Police', sub: 'Leader des LSPD – Dienstakte direkt öffnen', tag: 'Rang 30', href: 'rangkonzept.html#rang-30' },
+    { title: 'Rang 25 · Captain', sub: 'Abteilungsleitung im High Command', tag: 'Rang 25', href: 'rangkonzept.html#rang-25' },
+    { title: 'Rang 16 · S.W.A.T. Operator', sub: 'Taktische Spezialeinheit', tag: 'Rang 16', href: 'rangkonzept.html#rang-16' },
+    { title: 'Rang 15 · Detective', sub: 'Ermittlungsdienst CID', tag: 'Rang 15', href: 'rangkonzept.html#rang-15' }
   ];
 
   const cmdWrap = document.createElement('div');
