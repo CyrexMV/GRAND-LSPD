@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <defs>
+    <linearGradient id="govBg" x1="90" y1="10" x2="90" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="60%" stop-color="#0F1F4B"/>
+      <stop offset="100%" stop-color="#071026"/>
+    </linearGradient>
+    <linearGradient id="govGold" x1="20" y1="20" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Seal Ring -->
+  <circle cx="90" cy="90" r="82" fill="url(#govBg)" stroke="url(#govGold)" stroke-width="5"/>
+  <circle cx="90" cy="90" r="72" fill="none" stroke="rgba(254,240,138,0.45)" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="90" cy="90" r="52" fill="#0B1838" stroke="url(#govGold)" stroke-width="2"/>
+  <!-- Top & Bottom Circular Labels -->
+  <defs>
+    <path id="topArc" d="M 28,90 A 62,62 0 1,1 152,90"/>
+    <path id="botArc" d="M 152,90 A 62,62 0 1,1 28,90"/>
+  </defs>
+  <text fill="#FEF08A" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="10.2" letter-spacing="2.2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">GOVERNMENT OF SAN ANDREAS</textPath>
+  </text>
+  <text fill="#BFDBFE" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="9" letter-spacing="2.4">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">STATE DEPARTMENT · LOS SANTOS</textPath>
+  </text>
+  <!-- Capitol / Justice Columns Icon in Center -->
+  <polygon points="90,52 122,68 58,68" fill="url(#govGold)"/>
+  <rect x="61" y="70" width="58" height="4" rx="1" fill="#BFDBFE"/>
+  <rect x="66" y="76" width="7" height="28" rx="1.5" fill="#EFF6FF"/>
+  <rect x="79" y="76" width="7" height="28" rx="1.5" fill="#EFF6FF"/>
+  <rect x="94" y="76" width="7" height="28" rx="1.5" fill="#EFF6FF"/>
+  <rect x="107" y="76" width="7" height="28" rx="1.5" fill="#EFF6FF"/>
+  <rect x="59" y="106" width="62" height="5" rx="1.5" fill="url(#govGold)"/>
+  <rect x="54" y="113" width="72" height="5" rx="1.5" fill="#93C5FD"/>
+  <!-- 3 Small Stars -->
+  <circle cx="72" cy="126" r="2.2" fill="#FEF08A"/>
+  <circle cx="90" cy="128" r="2.8" fill="#FEF08A"/>
+  <circle cx="108" cy="126" r="2.2" fill="#FEF08A"/>
+</svg>

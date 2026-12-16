@@ -24,7 +24,7 @@
     themeButtons.forEach((btn) => {
       btn.setAttribute('aria-label', theme === 'light' ? 'Dunkles Design aktivieren' : 'Helles Design aktivieren');
     });
-    themeColor?.setAttribute('content', theme === 'light' ? '#f6f3ec' : '#07070a');
+    themeColor?.setAttribute('content', theme === 'light' ? '#eef3fa' : '#060a14');
   };
 
   themeButtons.forEach((btn) => {
