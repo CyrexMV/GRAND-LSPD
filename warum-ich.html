@@ -3,255 +3,215 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Warum ich? · Scott Sanchez (#170396) | LSPD Akte</title>
-  <meta name="description" content="Warum Scott Sanchez (Leon, Ex-Admin) der richtige Chief of Police für das LSPD auf Grand RP ist.">
-  <meta name="theme-color" content="#050a16">
+  <title>01 · Qualifikation · Scott Sanchez (#170396) | LSPD Bewerbungsakte</title>
+  <meta name="description" content="Warum Scott Sanchez (Leon, Ex-Admin) der richtige Chief of Police für das LSPD auf Grand Roleplay ist.">
+  <meta name="theme-color" content="#060b14">
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=11">
+  <link rel="stylesheet" href="assets/style.css?v=12">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=11" defer></script>
+  <script src="assets/app.js?v=12" defer></script>
 </head>
 <body>
-  <div class="scroll-laser" aria-hidden="true"></div>
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
-  <div class="blueprint-overlay" aria-hidden="true"></div>
+  <div class="scroll-line" aria-hidden="true"></div>
 
-  <header class="hud-topbar workspace">
-    <div class="hud-topbar-inner">
-      <a class="hud-identity" href="index.html">
-        <span class="hud-crests">
-          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="28" height="28">
-          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="28" height="28">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-seals">
+          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="30" height="30">
+          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="30" height="30">
         </span>
-        <span class="hud-id-text">
-          <strong>Scott Sanchez</strong>
-          <span class="hud-callsign">MODUL 01 // PERSON</span>
+        <span class="brand-text">
+          <strong>Los Santos Police Dept.</strong>
+          <small>AKTE // S. SANCHEZ (#170396)</small>
         </span>
       </a>
 
-      <div class="hud-controls">
-        <div class="hud-pill hud-clock-pill"><span class="live-dot"></span><span>LS // <b data-live-clock>--:--:--</b></span></div>
-        <button class="hud-pill" type="button" data-cmd-open>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <span>Schnellsuche</span><span class="kbd-tag">Strg+K</span>
+      <nav class="top-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html"><span>00</span>Akte</a></li>
+          <li><a href="warum-ich.html" aria-current="page"><span>01</span>Qualifikation</a></li>
+          <li><a href="rp-konzept.html"><span>02</span>RP-Konzept</a></li>
+          <li><a href="abteilungen.html"><span>03</span>Abteilungen</a></li>
+          <li><a href="rangkonzept.html"><span>04</span>Ränge</a></li>
+          <li><a href="schlusswort.html"><span>05</span>Abschluss</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="tool-btn" type="button" data-cmd-open aria-label="Akte durchsuchen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>STRG+K</span>
         </button>
-        <button class="hud-pill theme-btn" type="button" data-theme-toggle aria-label="Design wechseln">
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        <button class="tool-btn tool-icon theme-toggle" type="button" data-theme-toggle aria-label="Design wechseln">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="tool-btn tool-icon menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <main class="workspace">
-    <div class="bento-board">
-
-      <!-- HERO BENTO TILE (7 Cols) -->
-      <section class="tile tile-blueprint glare-tile col-7" data-reveal>
-        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
-          <span class="tag-mono" style="margin:0;">Modul 01 // Motivation &amp; Background</span>
-          <span class="hand-note">Kein Vitamin B – Leistung zählt!</span>
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-inner">
+        <div data-reveal>
+          <span class="sec-label">Akte 01 // Eignung &amp; Führungsanspruch</span>
+          <h1 class="h1">Warum genau <span class="accent-blue">ich</span> als Leader?</h1>
+          <p class="lead" style="margin-top:12px;">
+            Eine Behörde wie das LSPD braucht Ruhe an der Spitze, konsequente Regelkenntnis und jemanden, der auch nach den ersten Wochen jeden Tag selbst mit anpackt.
+          </p>
         </div>
-        <h1 class="h-hero" style="margin-top:10px;">
-          Warum genau <span class="grad-blue">ich</span> das LSPD führen sollte.
-        </h1>
-        <p style="margin-top:16px;color:var(--muted);font-size:1.01rem;">
-          Eine große Staatsorga bricht selten am ersten Tag auseinander – meistens erst dann, wenn Regeln schleifen gelassen werden, Freunde bevorzugt werden oder der Leader kaum noch da ist. Genau da setze ich an.
-        </p>
-
-        <!-- Career Stepping Graphic -->
-        <div style="margin-top:22px;padding:16px;border-radius:18px;background:var(--panel-tint);border:1px solid var(--border);">
-          <div style="font-family:var(--font-mono);font-size:.67rem;color:var(--cyan);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;">MEIN WEG AUF GRAND RP</div>
-          <svg viewBox="0 0 620 82" fill="none" style="width:100%;height:auto;">
-            <line x1="55" y1="34" x2="565" y2="34" stroke="#1e3a8a" stroke-width="3"/>
-            <line x1="55" y1="34" x2="565" y2="34" stroke="#38bdf8" stroke-width="3" stroke-dasharray="8 8">
-              <animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.6s" repeatCount="indefinite"/>
-            </line>
-            <circle cx="70" cy="34" r="14" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>
-            <text x="70" y="38" text-anchor="middle" fill="#fff" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">01</text>
-            <text x="70" y="68" text-anchor="middle" fill="#93a8c8" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="600">Visum 30 Spieler</text>
-
-            <circle cx="310" cy="34" r="16" fill="#0284c7" stroke="#bae6fd" stroke-width="2"/>
-            <text x="310" y="38" text-anchor="middle" fill="#fff" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">02</text>
-            <text x="310" y="68" text-anchor="middle" fill="#eff6ff" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">Admin-Team Erfahrung</text>
-
-            <circle cx="550" cy="34" r="18" fill="#059669" stroke="#a7f3d0" stroke-width="2.5"/>
-            <text x="550" y="38" text-anchor="middle" fill="#fff" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">30</text>
-            <text x="550" y="68" text-anchor="middle" fill="#34d399" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">Chief of Police Ziel</text>
-          </svg>
+        <div class="banner-meta" data-reveal style="--d:1">
+          <small>Schlüsselqualifikation</small>
+          <strong>Ehem. Admin-Team</strong>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ANIMATED PENTAGON RADAR CHART TILE (5 Cols) -->
-      <section class="tile tile-accent glare-tile col-5" data-reveal style="--d:1">
-        <div style="display:flex;align-items:center;justify-content:space-between;">
-          <span class="tag-mono" style="margin:0;">Führungs-Radar</span>
-          <span class="pill-badge emerald">Ex-Admin Bonus</span>
+    <section class="section">
+      <div class="container">
+        <!-- FEATURED EX-ADMIN BLOCK -->
+        <article class="dossier-box highlight" data-reveal style="margin-bottom:28px;">
+          <div class="box-head">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span class="tac-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h2 class="h3">Direkte Erfahrung aus dem Grand-RP Admin-Team</h2>
+                <small style="font-family:var(--font-mono);font-size:.7rem;color:var(--blue-hi);">KERNVORTEIL FÜR DIE ORGANISATION</small>
+              </div>
+            </div>
+            <span class="tag tag-ok">VERIFIZIERT</span>
+          </div>
+          <p style="color:var(--muted);max-width:85ch;">
+            Da ich bereits selbst im <strong>Admin-Team</strong> auf Grand RP tätig war, kenne ich nicht nur die Sichtweise eines normalen Spielers, sondern auch die Abläufe und Erwartungen der Verwaltung. Ich weiß genau, wie schnell aus fehlender Disziplin unnötige Regelbrüche oder Orga-Warns entstehen – und wie man seine Mannschaft von Anfang an so schult, dass Einsätze sauber, fair und regelkonform ablaufen.
+          </p>
+        </article>
+
+        <!-- 2x2 SPACIOUS QUALIFICATION SHEETS -->
+        <div class="grid-2">
+          <article class="dossier-box" data-reveal>
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h6"/></svg></span>
+              <span class="tag tag-blue">PUNKT 01</span>
+            </div>
+            <h3 class="h3">Sichere Regelwerkskenntnis im Alltag</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.95rem;">
+              Im LSPD entstehen täglich knappe Situationen bei Geiselnahmen, Verfolgungen und Festnahmen. Weil das Regelwerk bei mir zu 100 % sitzt, kann ich klare Leitlinien vorgeben, an denen sich jeder Officer orientieren kann.
+            </p>
+          </article>
+
+          <article class="dossier-box" data-reveal style="--d:1">
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="m3 14 2-7 2 7a2 2 0 0 1-4 0zM17 14l2-7 2 7a2 2 0 0 1-4 0z"/></svg></span>
+              <span class="tag tag-blue">PUNKT 02</span>
+            </div>
+            <h3 class="h3">Neutrale Klärung bei Beschwerden</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.95rem;">
+              Wenn es intern oder mit einer anderen Fraktion knallt, wird nichts unter den Teppich gekehrt. Ich höre mir immer beide Seiten ruhig an und entscheide nach Fakten statt nach persönlicher Sympathie.
+            </p>
+          </article>
+
+          <article class="dossier-box" data-reveal>
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+              <span class="tag tag-blue">PUNKT 03</span>
+            </div>
+            <h3 class="h3">Leistung statt Vetternwirtschaft</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.95rem;">
+              Hohe Ränge für Freunde ohne Aktivität machen jede Orga kaputt. Bei mir steigt auf, wer im Dienst präsent ist, sauberes RP abliefert und Verantwortung übernimmt – völlig egal, ob man sich vorher kannte.
+            </p>
+          </article>
+
+          <article class="dossier-box" data-reveal style="--d:1">
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span>
+              <span class="tag tag-blue">PUNKT 04</span>
+            </div>
+            <h3 class="h3">Präsent auf Streife statt nur im Büro</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.95rem;">
+              Ein Chief gehört nicht nur in Besprechungen. Ich fahre selbst aktiv auf Streife mit, übernehme Einsatzleitungen bei Großlagen und bin für jeden Officer vom Recruit bis zum Deputy Chief direkt ansprechbar.
+            </p>
+          </article>
         </div>
-        <h2 class="h-card" style="margin-top:4px;">Was ich ab Tag 1 mitbringe</h2>
+      </div>
+    </section>
 
-        <!-- Custom Animated SVG Radar Chart -->
-        <div style="display:grid;place-items:center;margin-top:8px;">
-          <svg viewBox="0 0 300 235" fill="none" style="max-width:300px;width:100%;">
-            <!-- Outer Pentagon Rings -->
-            <polygon points="150,24 252,92 214,202 86,202 48,92" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1.2"/>
-            <polygon points="150,56 222,104 195,180 105,180 78,104" stroke="#60a5fa" stroke-opacity="0.18" stroke-width="1"/>
-            <polygon points="150,88 192,116 176,158 124,158 108,116" stroke="#60a5fa" stroke-opacity="0.14" stroke-width="1"/>
-            <!-- Axis Lines -->
-            <g stroke="#60a5fa" stroke-opacity="0.15" stroke-width="1">
-              <line x1="150" y1="122" x2="150" y2="24"/>
-              <line x1="150" y1="122" x2="252" y2="92"/>
-              <line x1="150" y1="122" x2="214" y2="202"/>
-              <line x1="150" y1="122" x2="86" y2="202"/>
-              <line x1="150" y1="122" x2="48" y2="92"/>
-            </g>
-            <!-- Active Skill Polygon -->
-            <polygon points="150,28 245,95 208,196 92,196 56,95" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="2.4">
-              <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite"/>
-            </polygon>
-            <!-- Vertex Dots -->
-            <circle cx="150" cy="28" r="4.5" fill="#38bdf8"/>
-            <circle cx="245" cy="95" r="4.5" fill="#3b82f6"/>
-            <circle cx="208" cy="196" r="4.5" fill="#2dd4bf"/>
-            <circle cx="92" cy="196" r="4.5" fill="#2dd4bf"/>
-            <circle cx="56" cy="95" r="4.5" fill="#3b82f6"/>
-            <!-- Labels -->
-            <text x="150" y="15" text-anchor="middle" fill="#eff6ff" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">REGELWERK</text>
-            <text x="260" y="95" text-anchor="start" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-size="9.5">RUHE</text>
-            <text x="220" y="218" text-anchor="middle" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-size="9.5">FAIRPLAY</text>
-            <text x="80" y="218" text-anchor="middle" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-size="9.5">PRÄSENZ</text>
-            <text x="40" y="95" text-anchor="end" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-size="9.5">STRUKTUR</text>
-          </svg>
-        </div>
-      </section>
-
-      <!-- 3 CORE STRENGTH TILES (4 + 4 + 4 Cols) -->
-      <article class="tile glare-tile col-4" data-reveal>
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <span class="duo-icon">
-            <svg viewBox="0 0 24 24" fill="none">
-              <path d="M12 2L4 5.5v6.2c0 5.1 3.4 9.3 8 10.3 4.6-1 8-5.2 8-10.3V5.5L12 2z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.8"/>
-              <path d="M12 8v4m0 4h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-          </span>
-          <span class="pill-badge blue">EX-ADMIN</span>
-        </div>
-        <h3 class="h-card">Regeln sitzen zu 100 %</h3>
-        <p style="margin-top:8px;color:var(--muted);font-size:.92rem;">
-          Durch meine Zeit im Admin-Team kenne ich jede Grauzone. Ich weiß genau, wie schnell aus Chaos im Funk ein Orga-Warn wird – und wie ich meine Leute von Anfang an richtig ausbilde.
-        </p>
-      </article>
-
-      <article class="tile glare-tile col-4" data-reveal style="--d:1">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <span class="duo-icon cyan">
-            <svg viewBox="0 0 24 24" fill="none">
-              <path d="M12 3v18M5 7h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
-              <path d="m3 14 2-7 2 7a2 2 0 0 1-4 0zM17 14l2-7 2 7a2 2 0 0 1-4 0z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.7"/>
-            </svg>
-          </span>
-          <span class="pill-badge cyan">NEUTRAL</span>
-        </div>
-        <h3 class="h-card">Fakten statt Sympathie</h3>
-        <p style="margin-top:8px;color:var(--muted);font-size:.92rem;">
-          Egal ob interner Streit oder Stress mit einer anderen Fraktion: Ich höre mir immer beide Seiten ruhig an und entscheide ehrlich nach Fakten – nicht danach, wer mit wem befreundet ist.
-        </p>
-      </article>
-
-      <article class="tile glare-tile col-4" data-reveal style="--d:2">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <span class="duo-icon emerald">
-            <svg viewBox="0 0 24 24" fill="none">
-              <circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.8"/>
-              <path d="M8 12.5 11 15.5 16.5 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </span>
-          <span class="pill-badge emerald">AKTIV</span>
-        </div>
-        <h3 class="h-card">Mit draußen auf Streife</h3>
-        <p style="margin-top:8px;color:var(--muted);font-size:.92rem;">
-          Ich will kein Chief sein, den man nur auf dem Papier sieht. Ich fahre aktiv mit raus, übernehme Einsatzleitungen und halte meine Tür für jeden einzelnen Officer offen.
-        </p>
-      </article>
-
-      <!-- INTERACTIVE MODE SWITCHER TILE (12 Cols): Vorher vs. Mein Standard -->
-      <section class="tile col-12" data-mdt data-reveal>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px;">
+    <!-- DIREKTIVE / VERGLEICH -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head" data-reveal>
           <div>
-            <span class="tag-mono" style="margin:0;">Direkter Vergleich</span>
-            <h2 class="h-section" style="margin-top:4px;">Schalte um: <span class="grad-blue">Was sich unter mir ändert</span></h2>
-          </div>
-          <div class="mode-switch-bar" role="tablist">
-            <button class="mode-btn is-active" type="button" data-target="mode-good">✓ Unter Scott Sanchez</button>
-            <button class="mode-btn" type="button" data-target="mode-bad">✕ Typische Orga-Fehler</button>
+            <span class="sec-label">Führungsrichtlinie // Klare Kante</span>
+            <h2 class="h2">Verbindliche Standards im Dienst</h2>
           </div>
         </div>
 
-        <div class="mdt-pane is-active" id="mode-good">
-          <div class="bento-board" style="gap:12px;">
-            <div class="tile tile-accent col-6" style="padding:18px 20px;">
-              <strong style="font-family:var(--font-display);font-size:1.05rem;">1. Echte Aufstiegschancen ohne Vitamin B</strong>
-              <p style="margin-top:6px;color:var(--muted);font-size:.9rem;">Jeder Rang von 01 bis 30 hat klare Aufgaben. Wer aktiv ist und sauberes RP liefert, steigt auf – völlig egal, ob wir uns vorher kannten.</p>
+        <div class="grid-2">
+          <article class="dossier-box" data-reveal>
+            <div class="box-head">
+              <h3 class="h3">Was im LSPD ausgeschlossen ist</h3>
+              <span class="tag">NULL TOLERANZ</span>
             </div>
-            <div class="tile tile-accent col-6" style="padding:18px 20px;">
-              <strong style="font-family:var(--font-display);font-size:1.05rem;">2. Praxis-Streifen mit FTOs statt Trocken-Theorie</strong>
-              <p style="margin-top:6px;color:var(--muted);font-size:.9rem;">Neue Cadets werden nicht allein ins kalte Wasser geworfen, sondern direkt von erfahrenen Ausbildern auf echten Streifen begleitet.</p>
+            <ul class="tac-list">
+              <li>Geschenkte Ränge oder Posten durch private Freundschaften („Vitamin B“)</li>
+              <li>Neue Bewerber nach kurzer Theorie ohne Begleitung allein auf Streife schicken</li>
+              <li>Wortloses Abfertigen oder respektloses Provozieren von Festgenommenen im SG</li>
+              <li>OOC-Diskussionen, Toxizität im Funk oder Ego-Gänge gegen andere Staatsorgas</li>
+            </ul>
+          </article>
+
+          <article class="dossier-box highlight" data-reveal style="--d:1">
+            <div class="box-head">
+              <h3 class="h3">Wie es unter Scott Sanchez läuft</h3>
+              <span class="tag tag-ok">VERBINDLICH</span>
             </div>
-          </div>
+            <ul class="tac-list">
+              <li><strong>Transparente Beförderungen:</strong> Klare Kriterien über alle 30 Ränge hinweg</li>
+              <li><strong>FTO-Praxisbegleitung:</strong> Neue Cadets lernen den Alltag direkt mit erfahrenen Ausbildern</li>
+              <li><strong>Ruhiger Umgangston:</strong> Klare Funkdisziplin und faires RP auf Augenhöhe</li>
+              <li><strong>Konsequente Aufsicht:</strong> Internal Affairs und Leitung klären Vorfälle sofort sachlich</li>
+            </ul>
+          </article>
         </div>
 
-        <div class="mdt-pane" id="mode-bad">
-          <div class="bento-board" style="gap:12px;">
-            <div class="tile col-6" style="padding:18px 20px;border-color:rgba(251,113,133,0.35);">
-              <strong style="font-family:var(--font-display);font-size:1.05rem;color:var(--rose);">✕ Freunde direkt ins High Command setzen</strong>
-              <p style="margin-top:6px;color:var(--muted);font-size:.9rem;">Nichts zerstört die Motivation einer Mannschaft schneller als unverdiente Ränge für Kumpels. Das wird es bei mir nicht geben.</p>
-            </div>
-            <div class="tile col-6" style="padding:18px 20px;border-color:rgba(251,113,133,0.35);">
-              <strong style="font-family:var(--font-display);font-size:1.05rem;color:var(--rose);">✕ Arroganz im SG &amp; OOC-Toxizität</strong>
-              <p style="margin-top:6px;color:var(--muted);font-size:.9rem;">Stummes Abfertigen, Provokationen gegenüber Festgenommenen oder OOC-Stress im Funk werden sofort durch Internal Affairs &amp; Leitung unterbunden.</p>
-            </div>
-          </div>
-        </div>
-
-        <div style="margin-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
-          <a class="btn-soft" href="index.html">← Zurück zur Akte</a>
-          <a class="btn-action" href="rp-konzept.html">
-            Weiter zu Modul 02: RP-Plan &amp; Funk-MDT
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        <div class="pager-row" data-reveal>
+          <a class="pager-box" href="index.html">
+            <small>← Zurück</small>
+            <strong>00 · Personalakte &amp; Übersicht</strong>
+          </a>
+          <a class="pager-box next" href="rp-konzept.html">
+            <small>Nächste Akte →</small>
+            <strong>02 · RP-Konzept &amp; Einsatzprotokolle</strong>
           </a>
         </div>
-      </section>
-
-    </div>
+      </div>
+    </section>
   </main>
 
-  <nav class="spatial-dock" aria-label="Hauptnavigation">
-    <a class="dock-item" href="index.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>
-      <span class="dock-label">Akte</span>
-    </a>
-    <a class="dock-item" href="warum-ich.html" aria-current="page">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-      <span class="dock-label">Warum ich</span>
-    </a>
-    <a class="dock-item" href="rp-konzept.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-      <span class="dock-label">RP-Plan</span>
-    </a>
-    <a class="dock-item" href="abteilungen.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M10.5 7.5 6.5 16.5M13.5 7.5l4 9"/></svg></span>
-      <span class="dock-label">Units</span>
-    </a>
-    <a class="dock-item" href="rangkonzept.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="m9 12 2 2 4-4"/></svg></span>
-      <span class="dock-label">Ränge</span>
-    </a>
-    <a class="dock-item" href="schlusswort.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M15 9h2M15 13h2M7 16h10"/></svg></span>
-      <span class="dock-label">Finale</span>
-    </a>
-  </nav>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="24" height="24">
+        <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="24" height="24">
+        <span>LSPD BEWERBUNGSAKTE // <strong>SCOTT SANCHEZ (#170396)</strong></span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">00 Akte</a>
+        <a href="warum-ich.html">01 Qualifikation</a>
+        <a href="rp-konzept.html">02 RP-Konzept</a>
+        <a href="abteilungen.html">03 Abteilungen</a>
+        <a href="rangkonzept.html">04 Ränge</a>
+        <a href="schlusswort.html">05 Abschluss</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

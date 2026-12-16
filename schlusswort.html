@@ -3,172 +3,183 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Finale &amp; Dienstausweis · Scott Sanchez (#170396) | LSPD Akte</title>
-  <meta name="description" content="3D LSPD-Bewerberausweis und persönliches Schlusswort von Scott Sanchez (ID 170396 / Leon, 19) für Grand Roleplay.">
-  <meta name="theme-color" content="#050a16">
+  <title>05 · Abschluss · Scott Sanchez (#170396) | LSPD Bewerbungsakte</title>
+  <meta name="description" content="Schlusswort und vollständige Stammdaten-Übersicht der LSPD Bewerbung von Scott Sanchez (ID 170396) auf Grand Roleplay.">
+  <meta name="theme-color" content="#060b14">
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=11">
+  <link rel="stylesheet" href="assets/style.css?v=12">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=11" defer></script>
+  <script src="assets/app.js?v=12" defer></script>
 </head>
 <body>
-  <div class="scroll-laser" aria-hidden="true"></div>
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
-  <div class="blueprint-overlay" aria-hidden="true"></div>
+  <div class="scroll-line" aria-hidden="true"></div>
 
-  <header class="hud-topbar workspace">
-    <div class="hud-topbar-inner">
-      <a class="hud-identity" href="index.html">
-        <span class="hud-crests">
-          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="28" height="28">
-          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="28" height="28">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-seals">
+          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="30" height="30">
+          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="30" height="30">
         </span>
-        <span class="hud-id-text">
-          <strong>Scott Sanchez</strong>
-          <span class="hud-callsign">MODUL 05 // FINALE</span>
+        <span class="brand-text">
+          <strong>Los Santos Police Dept.</strong>
+          <small>AKTE // S. SANCHEZ (#170396)</small>
         </span>
       </a>
 
-      <div class="hud-controls">
-        <div class="hud-pill hud-clock-pill"><span class="live-dot"></span><span>LS // <b data-live-clock>--:--:--</b></span></div>
-        <button class="hud-pill" type="button" data-cmd-open>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <span>Schnellsuche</span><span class="kbd-tag">Strg+K</span>
+      <nav class="top-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html"><span>00</span>Akte</a></li>
+          <li><a href="warum-ich.html"><span>01</span>Qualifikation</a></li>
+          <li><a href="rp-konzept.html"><span>02</span>RP-Konzept</a></li>
+          <li><a href="abteilungen.html"><span>03</span>Abteilungen</a></li>
+          <li><a href="rangkonzept.html"><span>04</span>Ränge</a></li>
+          <li><a href="schlusswort.html" aria-current="page"><span>05</span>Abschluss</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="tool-btn" type="button" data-cmd-open aria-label="Akte durchsuchen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>STRG+K</span>
         </button>
-        <button class="hud-pill theme-btn" type="button" data-theme-toggle aria-label="Design wechseln">
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        <button class="tool-btn tool-icon theme-toggle" type="button" data-theme-toggle aria-label="Design wechseln">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="tool-btn tool-icon menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <main class="workspace">
-    <div class="bento-board">
-
-      <!-- 3D HOLOGRAPHIC LSPD SMARTCARD ID BADGE (6 Cols) -->
-      <section class="col-6" data-reveal>
-        <div class="holo-id-card" style="height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:18px;">
-          <div class="holo-top">
-            <div>
-              <span style="font-family:var(--font-mono);font-size:.66rem;letter-spacing:.12em;color:#7dd3fc;text-transform:uppercase;">LOS SANTOS POLICE DEPARTMENT</span>
-              <h1 style="font-size:1.55rem;font-weight:800;margin-top:3px;">Bewerber-Dienstausweis</h1>
-            </div>
-            <div class="holo-seals">
-              <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="44" height="44">
-              <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="44" height="44">
-            </div>
-          </div>
-
-          <div style="position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;">
-            <div style="padding:11px 13px;border-radius:13px;background:rgb(255 255 255 / .05);border:1px solid rgb(147 197 253 / .18);">
-              <small style="font-family:var(--font-mono);font-size:.63rem;color:#93c5fd;display:block;">IC CHARAKTER</small>
-              <strong style="font-size:1rem;" data-copy="Scott Sanchez">Scott Sanchez</strong>
-            </div>
-            <div style="padding:11px 13px;border-radius:13px;background:rgb(255 255 255 / .05);border:1px solid rgb(147 197 253 / .18);">
-              <small style="font-family:var(--font-mono);font-size:.63rem;color:#93c5fd;display:block;">REISEPASS-ID (KOPIEREN)</small>
-              <strong style="font-size:1rem;color:#38bdf8;" data-copy="170396">#170396</strong>
-            </div>
-            <div style="padding:11px 13px;border-radius:13px;background:rgb(255 255 255 / .05);border:1px solid rgb(147 197 253 / .18);">
-              <small style="font-family:var(--font-mono);font-size:.63rem;color:#93c5fd;display:block;">VISUMSTUFE</small>
-              <strong style="font-size:1rem;">Visum 30</strong>
-            </div>
-            <div style="padding:11px 13px;border-radius:13px;background:rgb(255 255 255 / .05);border:1px solid rgb(147 197 253 / .18);">
-              <small style="font-family:var(--font-mono);font-size:.63rem;color:#93c5fd;display:block;">OOC SPIELER</small>
-              <strong style="font-size:1rem;">Leon · 19 Jahre</strong>
-            </div>
-          </div>
-
-          <!-- Tactical Vector Barcode Footer -->
-          <div style="position:relative;z-index:1;padding-top:14px;border-top:1px solid rgb(147 197 253 / .18);display:flex;align-items:center;justify-content:space-between;gap:12px;">
-            <div>
-              <span class="pill-badge emerald">✓ Ehem. Admin-Team</span>
-              <span class="pill-badge cyan" style="margin-left:4px;">Rang 30 Kandidat</span>
-            </div>
-            <svg width="108" height="26" viewBox="0 0 108 26" fill="none" aria-hidden="true" style="opacity:.75;">
-              <rect x="2" y="2" width="3" height="22" fill="#93c5fd"/><rect x="8" y="2" width="1.5" height="22" fill="#93c5fd"/>
-              <rect x="13" y="2" width="4" height="22" fill="#38bdf8"/><rect x="20" y="2" width="2" height="22" fill="#93c5fd"/>
-              <rect x="25" y="2" width="1.5" height="22" fill="#93c5fd"/><rect x="30" y="2" width="5" height="22" fill="#93c5fd"/>
-              <rect x="38" y="2" width="2" height="22" fill="#38bdf8"/><rect x="43" y="2" width="3" height="22" fill="#93c5fd"/>
-              <rect x="49" y="2" width="1.5" height="22" fill="#93c5fd"/><rect x="54" y="2" width="4" height="22" fill="#93c5fd"/>
-              <rect x="61" y="2" width="2" height="22" fill="#38bdf8"/><rect x="66" y="2" width="1.5" height="22" fill="#93c5fd"/>
-              <rect x="71" y="2" width="4.5" height="22" fill="#93c5fd"/><rect x="79" y="2" width="2" height="22" fill="#93c5fd"/>
-              <rect x="84" y="2" width="3" height="22" fill="#38bdf8"/><rect x="90" y="2" width="1.5" height="22" fill="#93c5fd"/>
-              <rect x="95" y="2" width="4" height="22" fill="#93c5fd"/><rect x="102" y="2" width="2.5" height="22" fill="#93c5fd"/>
-            </svg>
-          </div>
-        </div>
-      </section>
-
-      <!-- PERSONAL CLOSING MESSAGE + HELI PHOTO (6 Cols) -->
-      <section class="tile tile-blueprint glare-tile col-6" data-reveal style="--d:1" style="display:flex;flex-direction:column;justify-content:space-between;gap:16px;">
-        <div>
-          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
-            <span class="tag-mono" style="margin:0;">Modul 05 // Persönliches Schlusswort</span>
-            <span class="hand-note">Danke fürs Durchklicken!</span>
-          </div>
-          <h2 class="h-section" style="margin-top:8px;">
-            Bereit, das Mission Row PD <span class="grad-blue">nach vorne zu bringen.</span>
-          </h2>
-          <p style="margin-top:12px;color:var(--muted);font-size:.98rem;">
-            Danke, dass ihr euch die Zeit genommen habt, meine Bewerbung anzuschauen. Ich habe richtig Lust auf die Aufgabe, kenne durch meine Zeit im Admin-Team die Abläufe und möchte mit einem motivierten Team ein LSPD aufbauen, das dem ganzen Server guttut.
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-inner">
+        <div data-reveal>
+          <span class="sec-label">Akte 05 // Abschluss &amp; Stammdaten</span>
+          <h1 class="h1">Abschließende <span class="accent-blue">Übersicht.</span></h1>
+          <p class="lead" style="margin-top:12px;">
+            Vielen Dank für die Zeit und das Prüfen meiner Bewerbungsakte zum Chief of Police des Los Santos Police Department.
           </p>
-          <p style="margin-top:10px;color:var(--muted);font-size:.98rem;">
-            Über eine Einladung zum persönlichen Gespräch im Discord freue ich mich sehr – dort beantworte ich euch gerne jede weitere Frage direkt!
-          </p>
-          <div style="margin-top:14px;font-family:var(--font-display);font-weight:700;font-size:1.05rem;">
-            Viele Grüße,<br>
-            <span class="grad-blue">Scott Sanchez / Leon</span>
-          </div>
         </div>
-
-        <div class="photo-card">
-          <img src="assets/img/mrpd-heli.jpg" alt="Mission Row PD mit Helikopter im Einsatz" style="max-height:190px;object-fit:cover;">
-          <div class="photo-cap">
-            <div><small>Mission Row · Los Santos</small><strong>Einsatzbereit ab Tag 1</strong></div>
-            <span class="pill-badge cyan">Vollbild ↗</span>
-          </div>
+        <div class="banner-meta" data-reveal style="--d:1">
+          <small>Aktenstatus</small>
+          <strong>Vollständig · Gesprächsbereit</strong>
         </div>
-      </section>
-
-      <div class="col-12" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;" data-reveal>
-        <a class="btn-soft" href="rangkonzept.html">← Modul 04: Ränge 30–01</a>
-        <a class="btn-action" href="index.html">
-          Zurück zur Start-Akte
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
-        </a>
       </div>
+    </section>
 
-    </div>
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="margin-bottom:28px;">
+          <article class="dossier-box" data-reveal>
+            <div class="box-head">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span class="tac-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h2M15 12h2M7 16h10"/></svg>
+                </span>
+                <div>
+                  <h2 class="h3">Zusammenfassung aller Daten</h2>
+                  <small style="font-family:var(--font-mono);font-size:.7rem;color:var(--muted);">PRÜFBLATT // LSPD-170396</small>
+                </div>
+              </div>
+              <span class="tag tag-ok">KOMPLETT</span>
+            </div>
+
+            <div class="data-table" style="border-top:0;margin-top:0;">
+              <div class="data-row"><span>IC Name</span><b data-copy="Scott Sanchez">Scott Sanchez</b></div>
+              <div class="data-row"><span>Reisepass-ID</span><b data-copy="170396">#170396 (Klick = Kopieren)</b></div>
+              <div class="data-row"><span>Visumstufe</span><b>Stufe 30</b></div>
+              <div class="data-row"><span>OOC Name &amp; Alter</span><b>Leon · 19 Jahre</b></div>
+              <div class="data-row"><span>Vorerfahrung</span><b>Ehemaliges Mitglied im Admin-Team</b></div>
+              <div class="data-row"><span>Bewerbungsziel</span><b>Chief of Police (LSPD · Rang 30)</b></div>
+            </div>
+          </article>
+
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;" data-reveal style="--d:1">
+            <figure class="photo-frame" style="flex:1;">
+              <img src="assets/img/mrpd-heli.jpg" alt="Mission Row Police Department mit Helikopter" style="height:100%;min-height:230px;object-fit:cover;">
+              <figcaption class="photo-frame-cap">
+                <div>
+                  <small>MISSION ROW HQ // LOS SANTOS</small>
+                  <strong>Einsatzbereit ab Tag 1</strong>
+                </div>
+                <span class="tag tag-blue">VOLLBILD ↗</span>
+              </figcaption>
+            </figure>
+
+            <div class="seal-strip" style="margin-top:0;">
+              <div class="seal-box">
+                <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="38" height="38">
+                <div>
+                  <small>Behörde</small>
+                  <strong>Los Santos Police Dept.</strong>
+                </div>
+              </div>
+              <div class="seal-box">
+                <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="38" height="38">
+                <div>
+                  <small>Staat</small>
+                  <strong>City of Los Santos</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <article class="dossier-box highlight" data-reveal>
+          <div class="box-head">
+            <h2 class="h3">Persönliches Schlusswort</h2>
+            <span class="tag tag-blue">SCOTT SANCHEZ // LEON</span>
+          </div>
+          <p style="color:var(--muted);max-width:82ch;">
+            Mir ist bewusst, wie viel Verantwortung an der Leitung des LSPD hängt. Ich habe richtig Lust auf diese Aufgabe, bringe aus meiner Zeit im Admin-Team die nötige Ruhe sowie Regelkenntnis mit und möchte gemeinsam mit einer motivierten Mannschaft ein LSPD aufbauen, das aktiv, fair und verlässlich für ganz Los Santos da ist.
+            <br><br>
+            Über eine Einladung zum persönlichen Gespräch im Discord freue ich mich sehr – dort gehe ich gerne auf alle weiteren Fragen direkt ein.
+            <br><br>
+            Mit freundlichen Grüßen,<br>
+            <strong style="color:var(--text);">Scott Sanchez / Leon</strong>
+          </p>
+          <div style="margin-top:22px;">
+            <a class="btn btn-primary" href="index.html">Zurück zu Akte 00 (Startseite) ↑</a>
+          </div>
+        </article>
+
+        <div class="pager-row" data-reveal>
+          <a class="pager-box" href="rangkonzept.html">
+            <small>← Zurück</small>
+            <strong>04 · Rangkonzept 30 bis 01</strong>
+          </a>
+          <a class="pager-box next" href="index.html">
+            <small>Übersicht →</small>
+            <strong>00 · Personalakte &amp; Start</strong>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <nav class="spatial-dock" aria-label="Hauptnavigation">
-    <a class="dock-item" href="index.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>
-      <span class="dock-label">Akte</span>
-    </a>
-    <a class="dock-item" href="warum-ich.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-      <span class="dock-label">Warum ich</span>
-    </a>
-    <a class="dock-item" href="rp-konzept.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-      <span class="dock-label">RP-Plan</span>
-    </a>
-    <a class="dock-item" href="abteilungen.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M10.5 7.5 6.5 16.5M13.5 7.5l4 9"/></svg></span>
-      <span class="dock-label">Units</span>
-    </a>
-    <a class="dock-item" href="rangkonzept.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="m9 12 2 2 4-4"/></svg></span>
-      <span class="dock-label">Ränge</span>
-    </a>
-    <a class="dock-item" href="schlusswort.html" aria-current="page">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M15 9h2M15 13h2M7 16h10"/></svg></span>
-      <span class="dock-label">Finale</span>
-    </a>
-  </nav>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="24" height="24">
+        <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="24" height="24">
+        <span>LSPD BEWERBUNGSAKTE // <strong>SCOTT SANCHEZ (#170396)</strong></span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">00 Akte</a>
+        <a href="warum-ich.html">01 Qualifikation</a>
+        <a href="rp-konzept.html">02 RP-Konzept</a>
+        <a href="abteilungen.html">03 Abteilungen</a>
+        <a href="rangkonzept.html">04 Ränge</a>
+        <a href="schlusswort.html">05 Abschluss</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

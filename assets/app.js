@@ -1,21 +1,17 @@
 /* ==========================================================================
-   SCOTT SANCHEZ // SPATIAL WORKSPACE ENGINE (app.js)
-   Interactive Constellation Canvas · macOS Proximity Dock · 3D Glare
-   Clickable SVG Organigramm · MDT Simulator · Slide-In Rank Drawer · Ctrl+K
+   LSPD PERSONAL- & BEWERBUNGSAKTE // INTERACTIVE MDC ENGINE (app.js)
+   Clean, Fast, Tactical: Theme · Tabs · Organigramm · Rank Drawer · Strg+K
    ========================================================================== */
 (() => {
   const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 
   const store = {
     get(k) { try { return localStorage.getItem(k); } catch { return null; } },
     set(k, v) { try { localStorage.setItem(k, v); } catch { /* ignore */ } }
   };
 
-  /* ------------------------------------------------------------------------
-     1. Theme Switcher (Dark / Light)
-     ------------------------------------------------------------------------ */
+  /* 1. Theme Switcher */
   const themeMeta = document.querySelector('meta[name="theme-color"]');
   const themeBtns = document.querySelectorAll('[data-theme-toggle]');
   const getTheme = () => (root.dataset.theme === 'light' ? 'light' : 'dark');
@@ -25,7 +21,7 @@
     themeBtns.forEach((b) => {
       b.setAttribute('aria-label', t === 'light' ? 'Dunkles Design aktivieren' : 'Helles Design aktivieren');
     });
-    themeMeta?.setAttribute('content', t === 'light' ? '#eaf1fb' : '#050a16');
+    themeMeta?.setAttribute('content', t === 'light' ? '#f1f5fb' : '#060b14');
   };
 
   themeBtns.forEach((btn) => {
@@ -42,260 +38,83 @@
   });
   syncTheme();
 
-  /* ------------------------------------------------------------------------
-     2. Interactive Constellation / Tactical Radar Background Canvas
-     ------------------------------------------------------------------------ */
-  const canvas = document.getElementById('bg-canvas');
-  if (canvas && !reduceMotion.matches) {
-    const ctx = canvas.getContext('2d');
-    let w = 0, h = 0, nodes = [];
-    const mouse = { x: -9999, y: -9999 };
-
-    const resize = () => {
-      w = canvas.width = window.innerWidth;
-      h = canvas.height = window.innerHeight;
-      const count = Math.min(Math.floor((w * h) / 26000), 48);
-      nodes = Array.from({ length: count }, () => ({
-        x: Math.random() * w,
-        y: Math.random() * h,
-        vx: (Math.random() - 0.5) * 0.34,
-        vy: (Math.random() - 0.5) * 0.34,
-        r: Math.random() * 1.6 + 0.9
-      }));
-    };
-
-    window.addEventListener('resize', resize, { passive: true });
-    window.addEventListener('pointermove', (e) => {
-      mouse.x = e.clientX;
-      mouse.y = e.clientY;
-    }, { passive: true });
-    resize();
-
-    const draw = () => {
-      if (!document.hidden) {
-        ctx.clearRect(0, 0, w, h);
-        const isLight = getTheme() === 'light';
-        const dotColor = isLight ? 'rgba(29,78,216,0.32)' : 'rgba(96,165,250,0.38)';
-
-        for (let i = 0; i < nodes.length; i++) {
-          const n = nodes[i];
-          n.x += n.vx;
-          n.y += n.vy;
-          if (n.x < 0 || n.x > w) n.vx *= -1;
-          if (n.y < 0 || n.y > h) n.vy *= -1;
-
-          ctx.beginPath();
-          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-          ctx.fillStyle = dotColor;
-          ctx.fill();
-
-          for (let j = i + 1; j < nodes.length; j++) {
-            const m = nodes[j];
-            const dx = n.x - m.x;
-            const dy = n.y - m.y;
-            const dist = Math.hypot(dx, dy);
-            if (dist < 145) {
-              const alpha = (1 - dist / 145) * (isLight ? 0.11 : 0.15);
-              ctx.beginPath();
-              ctx.moveTo(n.x, n.y);
-              ctx.lineTo(m.x, m.y);
-              ctx.strokeStyle = isLight ? `rgba(29,78,216,${alpha})` : `rgba(56,189,248,${alpha})`;
-              ctx.lineWidth = 1;
-              ctx.stroke();
-            }
-          }
-
-          const mdx = n.x - mouse.x;
-          const mdy = n.y - mouse.y;
-          const mdist = Math.hypot(mdx, mdy);
-          if (mdist < 180) {
-            const alpha = (1 - mdist / 180) * 0.28;
-            ctx.beginPath();
-            ctx.moveTo(n.x, n.y);
-            ctx.lineTo(mouse.x, mouse.y);
-            ctx.strokeStyle = `rgba(56,189,248,${alpha})`;
-            ctx.lineWidth = 1;
-            ctx.stroke();
-          }
-        }
-      }
-      requestAnimationFrame(draw);
-    };
-    requestAnimationFrame(draw);
-  }
-
-  /* ------------------------------------------------------------------------
-     3. Live HUD Clock & Scroll Laser
-     ------------------------------------------------------------------------ */
-  const clockEl = document.querySelector('[data-live-clock]');
-  if (clockEl) {
-    const tickClock = () => {
-      const now = new Date();
-      clockEl.textContent = now.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
-    };
-    tickClock();
-    setInterval(tickClock, 1000);
-  }
-
-  const laser = document.querySelector('.scroll-laser');
+  /* 2. Scroll Progress Line & Mobile Menu */
+  const scrollLine = document.querySelector('.scroll-line');
   const onScroll = () => {
-    if (!laser) return;
+    if (!scrollLine) return;
     const max = document.documentElement.scrollHeight - window.innerHeight;
-    laser.style.width = `${max > 0 ? Math.min((window.scrollY / max) * 100, 100) : 0}%`;
+    scrollLine.style.width = `${max > 0 ? Math.min((window.scrollY / max) * 100, 100) : 0}%`;
   };
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  /* ------------------------------------------------------------------------
-     4. macOS-Style Floating Bottom Dock Proximity Magnification
-     ------------------------------------------------------------------------ */
-  const dock = document.querySelector('.spatial-dock');
-  if (dock && finePointer.matches && !reduceMotion.matches) {
-    const items = Array.from(dock.querySelectorAll('.dock-item'));
-    dock.addEventListener('pointermove', (e) => {
-      items.forEach((item) => {
-        const r = item.getBoundingClientRect();
-        const center = r.left + r.width / 2;
-        const dist = Math.abs(e.clientX - center);
-        const factor = Math.max(0, 1 - dist / 150);
-        const scale = 1 + factor * 0.16;
-        const lift = factor * -7;
-        item.style.transform = `translateY(${lift.toFixed(1)}px) scale(${scale.toFixed(3)})`;
-      });
-    });
-    dock.addEventListener('pointerleave', () => {
-      items.forEach((item) => { item.style.transform = ''; });
-    });
-  }
-
-  /* ------------------------------------------------------------------------
-     5. Scroll Reveals, Counters, Ring Gauges & 3D Glare
-     ------------------------------------------------------------------------ */
-  const animateCount = (el) => {
-    const target = Number(el.dataset.count);
-    const prefix = el.dataset.prefix || '';
-    const suffix = el.dataset.suffix || '';
-    const dur = 1100;
-    const t0 = performance.now();
-    const frame = (now) => {
-      const p = Math.min((now - t0) / dur, 1);
-      const val = Math.round(target * (1 - (1 - p) ** 4));
-      el.textContent = `${prefix}${val}${suffix}`;
-      if (p < 1) requestAnimationFrame(frame);
-    };
-    requestAnimationFrame(frame);
+  const menuBtn = document.querySelector('[data-menu-toggle]');
+  const nav = document.getElementById('site-nav');
+  const setMenu = (open) => {
+    if (!menuBtn || !nav) return;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
   };
+  menuBtn?.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  nav?.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', (e) => {
+    if (nav?.classList.contains('is-open') && !e.target.closest('#site-nav, [data-menu-toggle]')) setMenu(false);
+  });
 
-  const revealTargets = document.querySelectorAll('[data-reveal], [data-count]');
-  const triggerReveal = (el) => {
-    el.classList.add('is-visible');
-    if (el.dataset.count && !el.dataset.counted && !reduceMotion.matches) {
-      el.dataset.counted = '1';
-      animateCount(el);
-    }
-  };
-
+  /* 3. Clean Scroll Reveal */
+  const revealEls = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(
       (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            triggerReveal(entry.target);
-            io.unobserve(entry.target);
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            io.unobserve(e.target);
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+      { threshold: 0.06, rootMargin: '0px 0px -20px 0px' }
     );
-    revealTargets.forEach((el) => io.observe(el));
+    revealEls.forEach((el) => io.observe(el));
   } else {
-    revealTargets.forEach(triggerReveal);
+    revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 
-  if (finePointer.matches && !reduceMotion.matches) {
-    document.querySelectorAll('.glare-tile, .holo-id-card').forEach((card) => {
-      card.addEventListener('pointermove', (e) => {
-        const r = card.getBoundingClientRect();
-        const x = e.clientX - r.left;
-        const y = e.clientY - r.top;
-        card.style.setProperty('--mx', `${x}px`);
-        card.style.setProperty('--my', `${y}px`);
-        if (card.classList.contains('holo-id-card')) {
-          const rx = ((y / r.height) - 0.5) * -7;
-          const ry = ((x / r.width) - 0.5) * 7;
-          card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-        }
-      });
-      card.addEventListener('pointerleave', () => {
-        if (card.classList.contains('holo-id-card')) card.style.transform = '';
+  /* 4. MRPD 4-View Photo Switcher (index.html) */
+  const viewer = document.querySelector('[data-mrpd-viewer]');
+  if (viewer) {
+    const slides = Array.from(viewer.querySelectorAll('.mrpd-slide'));
+    const tabs = Array.from(viewer.querySelectorAll('.mrpd-tab'));
+    const capTitle = viewer.querySelector('[data-cap-title]');
+    const capSub = viewer.querySelector('[data-cap-sub]');
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => {
+        slides.forEach((s, i) => s.classList.toggle('is-active', i === idx));
+        tabs.forEach((t, i) => t.classList.toggle('is-active', i === idx));
+        if (capTitle) capTitle.textContent = tab.dataset.title || '';
+        if (capSub) capSub.textContent = tab.dataset.sub || '';
       });
     });
   }
 
-  /* ------------------------------------------------------------------------
-     6. Interactive MRPD Station Switcher (index.html)
-     ------------------------------------------------------------------------ */
-  const station = document.querySelector('[data-station]');
-  if (station) {
-    const photos = Array.from(station.querySelectorAll('.station-photo'));
-    const pins = Array.from(station.querySelectorAll('[data-pin]'));
-    const titleEl = station.querySelector('[data-st-title]');
-    const subEl = station.querySelector('[data-st-sub]');
-    const tagEl = station.querySelector('[data-st-tag]');
-    let cur = 0;
-    let timer = null;
-
-    const selectPin = (idx) => {
-      cur = (idx + photos.length) % photos.length;
-      photos.forEach((p, i) => p.classList.toggle('is-active', i === cur));
-      pins.forEach((b) => b.classList.toggle('is-active', Number(b.dataset.pin) === cur));
-      const activeBtn = pins.find((b) => Number(b.dataset.pin) === cur);
-      if (activeBtn) {
-        if (titleEl) titleEl.textContent = activeBtn.dataset.title || '';
-        if (subEl) subEl.textContent = activeBtn.dataset.sub || '';
-        if (tagEl) tagEl.textContent = activeBtn.dataset.tag || '';
-      }
-    };
-
-    const autoLoop = () => {
-      if (reduceMotion.matches) return;
-      clearInterval(timer);
-      timer = setInterval(() => selectPin(cur + 1), 5400);
-    };
-
-    pins.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        selectPin(Number(btn.dataset.pin));
-        autoLoop();
-      });
-    });
-
-    station.addEventListener('pointerenter', () => clearInterval(timer));
-    station.addEventListener('pointerleave', autoLoop);
-    autoLoop();
-  }
-
-  /* ------------------------------------------------------------------------
-     7. Interactive MDT Simulator / Mode Toggle / Clickable SVG Organigramm
-     ------------------------------------------------------------------------ */
-  document.querySelectorAll('[data-mdt]').forEach((mdt) => {
-    const tabs = Array.from(mdt.querySelectorAll('[data-target]'));
-    const panes = Array.from(mdt.querySelectorAll('.mdt-pane'));
-    const svgNodes = Array.from(document.querySelectorAll('[data-org-node]'));
+  /* 5. Protocol Tabs & Clickable SVG Organigramm */
+  document.querySelectorAll('[data-tabs]').forEach((group) => {
+    const btns = Array.from(group.querySelectorAll('[data-target]'));
+    const panes = Array.from(group.querySelectorAll('.proto-pane'));
+    const svgNodes = Array.from(document.querySelectorAll('[data-unit-node]'));
 
     const activate = (id) => {
-      tabs.forEach((t) => t.classList.toggle('is-active', t.dataset.target === id));
+      btns.forEach((b) => b.classList.toggle('is-active', b.dataset.target === id));
       panes.forEach((p) => p.classList.toggle('is-active', p.id === id));
-      svgNodes.forEach((n) => n.classList.toggle('is-selected', n.dataset.orgNode === id));
+      svgNodes.forEach((n) => n.classList.toggle('is-selected', n.dataset.unitNode === id));
     };
 
-    tabs.forEach((t) => t.addEventListener('click', () => activate(t.dataset.target)));
-    svgNodes.forEach((n) => n.addEventListener('click', () => activate(n.dataset.orgNode)));
+    btns.forEach((b) => b.addEventListener('click', () => activate(b.dataset.target)));
+    svgNodes.forEach((n) => n.addEventListener('click', () => activate(n.dataset.unitNode)));
   });
 
-  /* ------------------------------------------------------------------------
-     8. Photo Lightbox
-     ------------------------------------------------------------------------ */
+  /* 6. Clean Photo Lightbox */
   const lb = document.createElement('div');
   lb.className = 'lightbox-backdrop';
   lb.setAttribute('aria-hidden', 'true');
@@ -304,7 +123,7 @@
       <img src="" alt="">
       <div class="lightbox-bar">
         <span class="lightbox-caption"></span>
-        <button type="button" class="close-circle" aria-label="Schließen">×</button>
+        <button type="button" class="close-btn" aria-label="Schließen">×</button>
       </div>
     </div>`;
   document.body.appendChild(lb);
@@ -325,26 +144,22 @@
     document.body.style.overflow = '';
   };
 
-  document.querySelectorAll('.photo-card').forEach((card) => {
-    const img = card.querySelector('img');
+  document.querySelectorAll('.photo-frame').forEach((frame) => {
+    const img = frame.querySelector('img');
     if (!img) return;
-    card.addEventListener('click', () => {
-      openLb(img.currentSrc || img.src, img.alt, card.querySelector('strong')?.textContent);
-    });
+    frame.addEventListener('click', () => openLb(img.currentSrc || img.src, img.alt, frame.querySelector('strong')?.textContent));
   });
 
-  document.querySelector('.station-viewport')?.addEventListener('click', (e) => {
-    const vp = e.currentTarget;
-    const active = vp.querySelector('.station-photo.is-active');
-    if (active) openLb(active.currentSrc || active.src, active.alt, vp.querySelector('[data-st-title]')?.textContent);
+  document.querySelector('.mrpd-stage')?.addEventListener('click', (e) => {
+    const stage = e.currentTarget;
+    const active = stage.querySelector('.mrpd-slide.is-active');
+    if (active) openLb(active.currentSrc || active.src, active.alt, stage.querySelector('[data-cap-title]')?.textContent);
   });
 
-  lb.querySelector('.close-circle')?.addEventListener('click', closeLb);
+  lb.querySelector('.close-btn')?.addEventListener('click', closeLb);
   lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
 
-  /* ------------------------------------------------------------------------
-     9. Rank Matrix (30 -> 01) + Slide-In Right Personnel Drawer
-     ------------------------------------------------------------------------ */
+  /* 7. Rank Database (30 -> 01) + Right-Side Personnel Record Drawer */
   const rankDetails = {
     30: { tier: 'Leader', tasks: ['Gesamtleitung des LSPD und Repräsentation nach außen', 'Zusammenarbeit mit Government, Orga-Verwaltung und anderen Leadern', 'Letzte Entscheidung bei Struktur, Personal und Großprojekten'], req: 'Ernennung durch die Organisationsverwaltung (Scott Sanchez).', perms: 'Volle Befugnisse im gesamten Department, Leitungs- und Vetorecht.' },
     29: { tier: 'Leitung', tasks: ['Vertritt den Chief of Police in allen Bereichen', 'Koordiniert das High Command und größere Orga-Projekte', 'Ansprechpartner für Abteilungsleiter bei wichtigen Entscheidungen'], req: 'Hohes Vertrauen der Leitung, starke Aktivität und nachgewiesene Führungserfahrung.', perms: 'Volle Stellvertreter-Befugnis, Einstellungen, Kündigungen und Beförderungen bis High Command.' },
@@ -362,7 +177,7 @@
     17: { tier: 'Spezialist', tasks: ['Führender Fachspezialist innerhalb von S.W.A.T., Detective Bureau oder FTO-Team', 'Leitet interne Übungen und arbeitet neue Spezialisten ein', 'Übernimmt anspruchsvolle Aufgaben in der eigenen Einheit'], req: 'Längere, sehr gute Arbeit als S.W.A.T. Operator, Detective oder FTO.', perms: 'Teamführung innerhalb der Spezialeinheit und Ausbildung neuer Unit-Mitglieder.' },
     16: { tier: 'Spezialist', tasks: ['Taktische Spezialeinheit für Geiselnahmen, Shoprobs und Razzien', 'Sichert Gefahrenbereiche ab und führt koordinierte Zugriffe durch', 'Nimmt regelmäßig an Taktik- und Schießtrainings teil'], req: 'Mindestens Rang 11+ im Streifendienst und bestandenes S.W.A.T.-Auswahlverfahren.', perms: 'Zugang zu S.W.A.T.-Ausrüstung, Einsatzfahrzeugen und taktischen Einsätzen.' },
     15: { tier: 'Spezialist', tasks: ['Führt eigenständige Ermittlungen gegen Gangs und kriminelle Gruppen', 'Wertet Beweise aus, führt Vernehmungen und schreibt Fallakten', 'Arbeitet eng mit FIB und Staatsanwaltschaft (Government) zusammen'], req: 'Bewährter Junior Detective mit sauberer, verlässlicher Aktenführung.', perms: 'Zivilstreife (nach Vorgabe), eigene Ermittlungsakten und Beweissicherung.' },
-    14: { tier: 'Spezialist', tasks: ['Einstieg in das Detective Bureau', 'Unterstützt erfahrene Detectives bei Zeugengesprächen und Spurensicherung', 'Lernt den Aufbau rechtssicherer Ermittlungsakten'], req: 'Gutes RP-Verständnis, ruhige Arbeitsweise und Aufnahme ins Detective Bureau.', perms: 'Mitarbeit an Ermittlungsfällen unter Anleitung erfahrene Detectives.' },
+    14: { tier: 'Spezialist', tasks: ['Einstieg in das Detective Bureau', 'Unterstützt erfahrene Detectives bei Zeugengesprächen und Spurensicherung', 'Lernt den Aufbau rechtssicherer Ermittlungsakten'], req: 'Gutes RP-Verständnis, ruhige Arbeitsweise und Aufnahme ins Detective Bureau.', perms: 'Mitarbeit an Ermittlungsfällen unter Anleitung erfahrener Detectives.' },
     13: { tier: 'Spezialist', tasks: ['Bildet neue Recruits und Cadets in Theorie und Praxis aus', 'Fährt begleitete Ausbildungsstreifen und gibt ehrliches Feedback', 'Nimmt Grund- und Modulprüfungen ab'], req: 'Vorbildliches Verhalten, Geduld, Regelwerkssicherheit und FTO-Einweisung.', perms: 'Ausbildungs- und Prüfungsberechtigung für Recruits, Cadets und Probationary Officers.' },
     12: { tier: 'Spezialist', tasks: ['Spezialist für Verfolgungsjagden, Schwerpunktkontrollen und Luftunterstützung', 'Unterstützt Bodeneinheiten mit dem Helikopter bei Fluchten', 'Hilft bei Fahrsicherheits- und Präventionsaktionen'], req: 'Sehr sicheres Fahrverhalten, Flugschein (für ASU) und Einweisung.', perms: 'Zugang zu schnellen Pursuit-Fahrzeugen und LSPD-Helikoptern.' },
     11: { tier: 'Streifendienst', tasks: ['Koordiniert mehrere Streifenwagen bei größeren Einsätzen in der Stadt', 'Bildet die Schnittstelle zwischen Patrol Division und Spezialisten', 'Unterstützt Sergeants bei der Einteilung der Streifen'], req: 'Sehr erfahrener Master Officer mit starker Übersicht und Ruhe.', perms: 'Vor-Ort-Koordination mehrerer Streifen und Qualifikation für Spezialisierungen.' },
@@ -382,17 +197,10 @@
   if (rankList) {
     const rows = Array.from(rankList.querySelectorAll('.rank-row'));
     const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
-    const svgTierBars = Array.from(document.querySelectorAll('[data-svg-tier]'));
     const searchInput = document.querySelector('#rank-search');
     const emptyState = document.querySelector('#rank-empty');
     const countBadge = document.querySelector('#rank-count');
     let activeTier = 'all';
-
-    const setTier = (tier) => {
-      activeTier = tier;
-      filterBtns.forEach((b) => b.classList.toggle('active', b.dataset.filter === tier));
-      applyFilters();
-    };
 
     const applyFilters = () => {
       const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
@@ -403,14 +211,17 @@
         r.style.display = show ? '' : 'none';
         if (show) vis += 1;
       });
-      if (countBadge) countBadge.textContent = `${vis} / ${rows.length} Ränge`;
+      if (countBadge) countBadge.textContent = `${vis} / ${rows.length}`;
       if (emptyState) emptyState.style.display = vis === 0 ? 'block' : 'none';
     };
 
-    filterBtns.forEach((b) => b.addEventListener('click', () => setTier(b.dataset.filter || 'all')));
-    svgTierBars.forEach((bar) => {
-      bar.style.cursor = 'pointer';
-      bar.addEventListener('click', () => setTier(bar.dataset.svgTier));
+    filterBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        filterBtns.forEach((x) => x.classList.remove('active'));
+        b.classList.add('active');
+        activeTier = b.dataset.filter || 'all';
+        applyFilters();
+      });
     });
     searchInput?.addEventListener('input', applyFilters);
     applyFilters();
@@ -423,7 +234,7 @@
     const dTasks = document.querySelector('#drawer-tasks');
     const dReq = document.querySelector('#drawer-req');
     const dPerms = document.querySelector('#drawer-perms');
-    const dFill = document.querySelector('#drawer-power-fill');
+    const dFill = document.querySelector('#drawer-level-fill');
     const dClose = document.querySelector('#drawer-close');
     const dHigher = document.querySelector('#drawer-higher');
     const dLower = document.querySelector('#drawer-lower');
@@ -484,35 +295,32 @@
     const hashMatch = window.location.hash.match(/^#rang-(\d{1,2})$/);
     if (hashMatch) {
       const n = Number(hashMatch[1]);
-      if (n >= 1 && n <= 30) setTimeout(() => openDrawer(n), 180);
+      if (n >= 1 && n <= 30) setTimeout(() => openDrawer(n), 150);
     }
   }
 
-  /* ------------------------------------------------------------------------
-     10. Command Palette (Strg+K) & Copy Toast
-     ------------------------------------------------------------------------ */
+  /* 8. Command Palette (Strg+K) & Copy Notification */
   const cmdItems = [
-    { title: '00 · Akte & Workspace', sub: 'Personalakte Scott Sanchez (#170396), MRPD Radar & Schnellzugriff', tag: 'Start', href: 'index.html' },
-    { title: '01 · Warum genau ich?', sub: 'Admin-Team Erfahrung, Kompetenz-Radar & Vorher/Nachher-Umschalter', tag: 'Person', href: 'warum-ich.html' },
-    { title: '02 · RP-Plan & Funk-MDT', sub: 'Interaktives Einsatz-Terminal, Eskalationsstufen & 4-Wochen-Plan', tag: 'RP-Vision', href: 'rp-konzept.html' },
-    { title: '03 · Units & Live-Organigramm', sub: 'Klickbares SVG-Netzwerk: Patrol, Academy, S.W.A.T., CID, IA & ASU', tag: 'Units', href: 'abteilungen.html' },
-    { title: '04 · Rang-Datenbank (30 bis 01)', sub: 'Alle 30 Ränge mit Rechts-Drawer-Akte, Suche & Stufenfilter', tag: '30–01', href: 'rangkonzept.html' },
-    { title: '05 · Finale & 3D Dienstausweis', sub: 'Holografische LSPD-ID-Card (#170396) & persönliches Schlusswort', tag: 'Finale', href: 'schlusswort.html' },
-    { title: 'Rang 30 · Chief of Police', sub: 'Gesamtleitung LSPD – Personalakte direkt öffnen', tag: 'Rang 30', href: 'rangkonzept.html#rang-30' },
-    { title: 'Rang 25 · Captain', sub: 'Abteilungsleitung im High Command', tag: 'Rang 25', href: 'rangkonzept.html#rang-25' },
-    { title: 'Rang 16 · S.W.A.T. Operator', sub: 'Taktische Spezialeinheit', tag: 'Rang 16', href: 'rangkonzept.html#rang-16' },
-    { title: 'Rang 15 · Detective (CID)', sub: 'Ermittlungen & Beweissicherung', tag: 'Rang 15', href: 'rangkonzept.html#rang-15' },
-    { title: 'Rang 13 · Field Training Officer', sub: 'Praxisausbilder für neue Officers', tag: 'Rang 13', href: 'rangkonzept.html#rang-13' }
+    { title: '00 · Personalakte & Übersicht', sub: 'Scott Sanchez (#170396), Mission Row HQ & Inhaltsverzeichnis', tag: '00 AKTE', href: 'index.html' },
+    { title: '01 · Warum genau ich Leader?', sub: 'Ex-Admin Erfahrung, Führungsstil & verbindliche Standards', tag: '01 PERSON', href: 'warum-ich.html' },
+    { title: '02 · RP-Konzept & Einsatzprotokolle', sub: 'Eskalationsstufen, Einsatzfälle A–D & 30-Tage-Plan', tag: '02 RP-PLAN', href: 'rp-konzept.html' },
+    { title: '03 · Abteilungen & Organigramm', sub: 'Patrol, Academy, S.W.A.T., Detective Bureau, IA & Air Support', tag: '03 UNITS', href: 'abteilungen.html' },
+    { title: '04 · Rangkonzept 30 bis 01', sub: 'Vollständige Rang-Datenbank mit ausziehbarer Dienstakte', tag: '04 RÄNGE', href: 'rangkonzept.html' },
+    { title: '05 · Schlusswort & Datenblatt', sub: 'Alle Stammdaten auf einen Blick & Abschluss', tag: '05 FINALE', href: 'schlusswort.html' },
+    { title: 'Rang 30 · Chief of Police', sub: 'Leader des LSPD – Dienstakte öffnen', tag: 'RANG 30', href: 'rangkonzept.html#rang-30' },
+    { title: 'Rang 25 · Captain', sub: 'Abteilungsleitung High Command', tag: 'RANG 25', href: 'rangkonzept.html#rang-25' },
+    { title: 'Rang 16 · S.W.A.T. Operator', sub: 'Taktische Spezialeinheit', tag: 'RANG 16', href: 'rangkonzept.html#rang-16' },
+    { title: 'Rang 15 · Detective', sub: 'Ermittlungsdienst CID', tag: 'RANG 15', href: 'rangkonzept.html#rang-15' }
   ];
 
   const cmdWrap = document.createElement('div');
   cmdWrap.className = 'cmd-backdrop';
   cmdWrap.setAttribute('aria-hidden', 'true');
   cmdWrap.innerHTML = `
-    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Schnellsuche">
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Akten-Suche">
       <div class="cmd-input-wrap">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <input type="search" class="cmd-input" placeholder="Suche nach Bereich, Unit oder Rang (z. B. SWAT, Rang 30, Admin)..." aria-label="Schnellsuche">
+        <input type="search" class="cmd-input" placeholder="Akte durchsuchen (Kapitel, Einheit oder Rang)..." aria-label="Akte durchsuchen">
       </div>
       <div class="cmd-results"></div>
     </div>`;
@@ -528,9 +336,9 @@
       ? res.map((it, idx) => `
           <a class="cmd-item${idx === 0 ? ' is-selected' : ''}" href="${it.href}">
             <div><strong>${it.title}</strong><small>${it.sub}</small></div>
-            <span class="pill-badge blue">${it.tag}</span>
+            <span class="tag tag-blue">${it.tag}</span>
           </a>`).join('')
-      : `<div style="padding:18px;text-align:center;color:var(--muted);font-size:.86rem;">Kein Treffer für „${q}“</div>`;
+      : `<div style="padding:16px;text-align:center;color:var(--muted);font-size:.85rem;">Kein Eintrag gefunden.</div>`;
   };
 
   const openCmd = () => {
@@ -539,7 +347,7 @@
     cmdWrap.classList.add('is-open');
     cmdWrap.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
-    setTimeout(() => cmdInput.focus(), 40);
+    setTimeout(() => cmdInput.focus(), 30);
   };
   const closeCmd = () => {
     cmdWrap.classList.remove('is-open');
@@ -570,10 +378,10 @@
       if (!val) return;
       try {
         await navigator.clipboard.writeText(val);
-        toast.textContent = `✓ Kopiert: ${val}`;
+        toast.textContent = `KOPIERT // ${val}`;
         toast.classList.add('is-open');
         clearTimeout(toastT);
-        toastT = setTimeout(() => toast.classList.remove('is-open'), 1900);
+        toastT = setTimeout(() => toast.classList.remove('is-open'), 1800);
       } catch { /* ignore */ }
     });
   });
@@ -587,6 +395,7 @@
     if (e.key === 'Escape') {
       if (cmdWrap.classList.contains('is-open')) closeCmd();
       if (lb.classList.contains('is-open')) closeLb();
+      if (nav?.classList.contains('is-open')) setMenu(false);
     }
   });
 })();

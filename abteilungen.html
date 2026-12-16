@@ -3,272 +3,286 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>6 Units &amp; Netzwerk · Scott Sanchez (#170396) | LSPD Akte</title>
-  <meta name="description" content="Klickbares Live-Organigramm und alle 6 Abteilungen des LSPD unter Scott Sanchez auf Grand Roleplay.">
-  <meta name="theme-color" content="#050a16">
+  <title>03 · Abteilungen · Scott Sanchez (#170396) | LSPD Bewerbungsakte</title>
+  <meta name="description" content="Organigramm und alle 6 Abteilungen des LSPD unter Scott Sanchez auf Grand Roleplay.">
+  <meta name="theme-color" content="#060b14">
   <link rel="icon" href="assets/img/lspd-wappen.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=11">
+  <link rel="stylesheet" href="assets/style.css?v=12">
   <script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('lspd-theme');if(t==='light'||t==='dark')d.dataset.theme=t;}catch(e){}})(document.documentElement);</script>
-  <script src="assets/app.js?v=11" defer></script>
+  <script src="assets/app.js?v=12" defer></script>
 </head>
 <body>
-  <div class="scroll-laser" aria-hidden="true"></div>
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
-  <div class="blueprint-overlay" aria-hidden="true"></div>
+  <div class="scroll-line" aria-hidden="true"></div>
 
-  <header class="hud-topbar workspace">
-    <div class="hud-topbar-inner">
-      <a class="hud-identity" href="index.html">
-        <span class="hud-crests">
-          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="28" height="28">
-          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="28" height="28">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-seals">
+          <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="30" height="30">
+          <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="30" height="30">
         </span>
-        <span class="hud-id-text">
-          <strong>Scott Sanchez</strong>
-          <span class="hud-callsign">MODUL 03 // UNITS</span>
+        <span class="brand-text">
+          <strong>Los Santos Police Dept.</strong>
+          <small>AKTE // S. SANCHEZ (#170396)</small>
         </span>
       </a>
 
-      <div class="hud-controls">
-        <div class="hud-pill hud-clock-pill"><span class="live-dot"></span><span>LS // <b data-live-clock>--:--:--</b></span></div>
-        <button class="hud-pill" type="button" data-cmd-open>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <span>Schnellsuche</span><span class="kbd-tag">Strg+K</span>
+      <nav class="top-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html"><span>00</span>Akte</a></li>
+          <li><a href="warum-ich.html"><span>01</span>Qualifikation</a></li>
+          <li><a href="rp-konzept.html"><span>02</span>RP-Konzept</a></li>
+          <li><a href="abteilungen.html" aria-current="page"><span>03</span>Abteilungen</a></li>
+          <li><a href="rangkonzept.html"><span>04</span>Ränge</a></li>
+          <li><a href="schlusswort.html"><span>05</span>Abschluss</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="tool-btn" type="button" data-cmd-open aria-label="Akte durchsuchen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>STRG+K</span>
         </button>
-        <button class="hud-pill theme-btn" type="button" data-theme-toggle aria-label="Design wechseln">
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        <button class="tool-btn tool-icon theme-toggle" type="button" data-theme-toggle aria-label="Design wechseln">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="tool-btn tool-icon menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
+          <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <main class="workspace">
-    <div class="bento-board">
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-inner">
+        <div data-reveal>
+          <span class="sec-label">Akte 03 // Organisationsstruktur</span>
+          <h1 class="h1">Sechs klare <span class="accent-blue">Abteilungen.</span></h1>
+          <p class="lead" style="margin-top:12px;">
+            Statt unübersichtlicher Mini-Gruppen gliedert sich das LSPD in sechs klar abgegrenzte Einheiten, die im Dienstalltag zuverlässig besetzt werden können.
+          </p>
+        </div>
+        <div class="banner-meta" data-reveal style="--d:1">
+          <small>Einheitsführung</small>
+          <strong>Je 1 Captain (Rang 25)</strong>
+        </div>
+      </div>
+    </section>
 
-      <!-- CLICKABLE INTERACTIVE SVG ORGANIGRAMM (12 Cols) -->
-      <section class="tile tile-blueprint col-12" data-reveal>
-        <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px;">
+    <!-- 1. ANGULAR ORGANIGRAMM -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head" data-reveal>
           <div>
-            <span class="tag-mono" style="margin:0;">Modul 03 // Abteilungs-Architektur</span>
-            <h1 class="h-hero" style="margin-top:6px;font-size:clamp(1.9rem,3.6vw,3rem);">
-              Sechs <span class="grad-blue">aktive Units</span> statt 15 toter Gruppen.
-            </h1>
+            <span class="sec-label">Befehlskette // Strukturdiagramm</span>
+            <h2 class="h2">Organigramm des LSPD</h2>
           </div>
-          <span class="hand-note">↓ Klick direkt auf eine Box im Diagramm!</span>
         </div>
 
-        <!-- Inline Interactive SVG Organigramm -->
-        <div style="padding:14px;border-radius:20px;background:var(--bg-deep);border:1px solid var(--border-hi);overflow:hidden;">
-          <svg class="interactive-svg-org" viewBox="0 0 960 300" fill="none" style="width:100%;height:auto;">
-            <!-- Animated Signal Lines -->
-            <g stroke="#1e3a8a" stroke-width="2.2">
-              <line x1="480" y1="74" x2="480" y2="104"/>
-              <line x1="480" y1="152" x2="480" y2="184"/>
-              <line x1="94" y1="184" x2="866" y2="184"/>
-              <line x1="94" y1="184" x2="94" y2="206"/>
-              <line x1="248" y1="184" x2="248" y2="206"/>
-              <line x1="402" y1="184" x2="402" y2="206"/>
-              <line x1="558" y1="184" x2="558" y2="206"/>
-              <line x1="712" y1="184" x2="712" y2="206"/>
-              <line x1="866" y1="184" x2="866" y2="206"/>
-            </g>
-            <g stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="10 14">
-              <line x1="480" y1="74" x2="480" y2="184"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="1.8s" repeatCount="indefinite"/></line>
-              <line x1="480" y1="184" x2="94" y2="184"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2.2s" repeatCount="indefinite"/></line>
-              <line x1="480" y1="184" x2="866" y2="184"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2.2s" repeatCount="indefinite"/></line>
+        <div class="diagram-frame" data-reveal style="margin-bottom:32px;">
+          <svg class="org-svg" viewBox="0 0 960 290" fill="none" style="width:100%;height:auto;">
+            <g stroke="#2563eb" stroke-opacity="0.5" stroke-width="1.8">
+              <line x1="480" y1="70" x2="480" y2="102"/>
+              <line x1="480" y1="150" x2="480" y2="182"/>
+              <line x1="94" y1="182" x2="866" y2="182"/>
+              <line x1="94" y1="182" x2="94" y2="204"/>
+              <line x1="248" y1="182" x2="248" y2="204"/>
+              <line x1="402" y1="182" x2="402" y2="204"/>
+              <line x1="558" y1="182" x2="558" y2="204"/>
+              <line x1="712" y1="182" x2="712" y2="204"/>
+              <line x1="866" y1="182" x2="866" y2="204"/>
             </g>
 
-            <!-- Chief Node -->
-            <rect x="320" y="14" width="320" height="60" rx="15" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1.5"/>
-            <text x="480" y="37" text-anchor="middle" fill="#bae6fd" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" letter-spacing="1.8">RANG 30 // CHIEF OF POLICE</text>
-            <text x="480" y="59" text-anchor="middle" fill="#ffffff" font-family="Bricolage Grotesque, sans-serif" font-size="16" font-weight="800">Scott Sanchez · Gesamtleitung</text>
+            <!-- Chief -->
+            <rect x="320" y="14" width="320" height="56" rx="3" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1.5"/>
+            <text x="480" y="36" text-anchor="middle" fill="#dbeafe" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" letter-spacing="1.6">RANG 30 // GESAMTLEITUNG</text>
+            <text x="480" y="56" text-anchor="middle" fill="#ffffff" font-family="Space Grotesk, sans-serif" font-size="15.5" font-weight="700">Chief of Police · Scott Sanchez</text>
 
-            <!-- High Command Node -->
-            <rect x="270" y="104" width="420" height="48" rx="13" fill="#0b1938" stroke="#3b82f6" stroke-width="1.4"/>
-            <text x="480" y="124" text-anchor="middle" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">RANG 29 – 23 // HIGH COMMAND</text>
-            <text x="480" y="142" text-anchor="middle" fill="#eff6ff" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="700">Deputy Chief · Assistant Chief · Commander · Captains</text>
+            <!-- High Command -->
+            <rect x="260" y="102" width="440" height="48" rx="3" fill="#0e1b34" stroke="#3b82f6" stroke-width="1.4"/>
+            <text x="480" y="122" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">RANG 29 – 23 // HIGH COMMAND</text>
+            <text x="480" y="140" text-anchor="middle" fill="#f1f5fb" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Deputy Chief · Assistant Chief · Commander · Captains</text>
 
-            <!-- 6 Clickable Unit Nodes -->
-            <g class="org-node is-selected" data-org-node="u-pd">
-              <rect x="24" y="206" width="140" height="76" rx="14" fill="#0b1834" stroke="#3b82f6" stroke-width="1.5"/>
-              <text x="94" y="231" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">01 // PD</text>
-              <text x="94" y="252" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque, sans-serif" font-size="13.5" font-weight="700">Patrol Division</text>
-              <text x="94" y="269" text-anchor="middle" fill="#92a8c8" font-family="DM Sans, sans-serif" font-size="10.5">Klick für Details</text>
-            </g>
-            <g class="org-node" data-org-node="u-pa">
-              <rect x="178" y="206" width="140" height="76" rx="14" fill="#0b1834" stroke="#38bdf8" stroke-width="1.5"/>
-              <text x="248" y="231" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">02 // PA</text>
-              <text x="248" y="252" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque, sans-serif" font-size="13.5" font-weight="700">Police Academy</text>
-              <text x="248" y="269" text-anchor="middle" fill="#92a8c8" font-family="DM Sans, sans-serif" font-size="10.5">Klick für Details</text>
-            </g>
-            <g class="org-node" data-org-node="u-swat">
-              <rect x="332" y="206" width="140" height="76" rx="14" fill="#0b1834" stroke="#2dd4bf" stroke-width="1.5"/>
-              <text x="402" y="231" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">03 // SWAT</text>
-              <text x="402" y="252" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque, sans-serif" font-size="13.5" font-weight="700">S.W.A.T. Unit</text>
-              <text x="402" y="269" text-anchor="middle" fill="#92a8c8" font-family="DM Sans, sans-serif" font-size="10.5">Klick für Details</text>
-            </g>
-            <g class="org-node" data-org-node="u-cid">
-              <rect x="488" y="206" width="140" height="76" rx="14" fill="#0b1834" stroke="#3b82f6" stroke-width="1.5"/>
-              <text x="558" y="231" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">04 // CID</text>
-              <text x="558" y="252" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque, sans-serif" font-size="13.5" font-weight="700">Detective Bureau</text>
-              <text x="558" y="269" text-anchor="middle" fill="#92a8c8" font-family="DM Sans, sans-serif" font-size="10.5">Klick für Details</text>
-            </g>
-            <g class="org-node" data-org-node="u-ia">
-              <rect x="642" y="206" width="140" height="76" rx="14" fill="#0b1834" stroke="#38bdf8" stroke-width="1.5"/>
-              <text x="712" y="231" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">05 // IA</text>
-              <text x="712" y="252" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque, sans-serif" font-size="13.5" font-weight="700">Internal Affairs</text>
-              <text x="712" y="269" text-anchor="middle" fill="#92a8c8" font-family="DM Sans, sans-serif" font-size="10.5">Klick für Details</text>
-            </g>
-            <g class="org-node" data-org-node="u-asu">
-              <rect x="796" y="206" width="140" height="76" rx="14" fill="#0b1834" stroke="#2dd4bf" stroke-width="1.5"/>
-              <text x="866" y="231" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">06 // ASU</text>
-              <text x="866" y="252" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque, sans-serif" font-size="13.5" font-weight="700">Traffic &amp; Air</text>
-              <text x="866" y="269" text-anchor="middle" fill="#92a8c8" font-family="DM Sans, sans-serif" font-size="10.5">Klick für Details</text>
+            <!-- 6 Units -->
+            <g>
+              <rect x="24" y="204" width="140" height="72" rx="3" fill="#0d1930" stroke="#3b82f6" stroke-width="1.3"/>
+              <text x="94" y="228" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">01 // PD</text>
+              <text x="94" y="248" text-anchor="middle" fill="#fff" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Patrol Division</text>
+              <text x="94" y="264" text-anchor="middle" fill="#94a7c4" font-family="Inter, sans-serif" font-size="10.5">Streifendienst</text>
+
+              <rect x="178" y="204" width="140" height="72" rx="3" fill="#0d1930" stroke="#3b82f6" stroke-width="1.3"/>
+              <text x="248" y="228" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">02 // PA</text>
+              <text x="248" y="248" text-anchor="middle" fill="#fff" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Police Academy</text>
+              <text x="248" y="264" text-anchor="middle" fill="#94a7c4" font-family="Inter, sans-serif" font-size="10.5">Ausbildung &amp; HR</text>
+
+              <rect x="332" y="204" width="140" height="72" rx="3" fill="#0d1930" stroke="#3b82f6" stroke-width="1.3"/>
+              <text x="402" y="228" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">03 // SWAT</text>
+              <text x="402" y="248" text-anchor="middle" fill="#fff" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">S.W.A.T. Unit</text>
+              <text x="402" y="264" text-anchor="middle" fill="#94a7c4" font-family="Inter, sans-serif" font-size="10.5">Taktik &amp; Zugriffe</text>
+
+              <rect x="488" y="204" width="140" height="72" rx="3" fill="#0d1930" stroke="#3b82f6" stroke-width="1.3"/>
+              <text x="558" y="228" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">04 // CID</text>
+              <text x="558" y="248" text-anchor="middle" fill="#fff" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Detective Bureau</text>
+              <text x="558" y="264" text-anchor="middle" fill="#94a7c4" font-family="Inter, sans-serif" font-size="10.5">Ermittlungen</text>
+
+              <rect x="642" y="204" width="140" height="72" rx="3" fill="#0d1930" stroke="#3b82f6" stroke-width="1.3"/>
+              <text x="712" y="228" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">05 // IA</text>
+              <text x="712" y="248" text-anchor="middle" fill="#fff" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Internal Affairs</text>
+              <text x="712" y="264" text-anchor="middle" fill="#94a7c4" font-family="Inter, sans-serif" font-size="10.5">Dienstaufsicht</text>
+
+              <rect x="796" y="204" width="140" height="72" rx="3" fill="#0d1930" stroke="#3b82f6" stroke-width="1.3"/>
+              <text x="866" y="228" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">06 // ASU</text>
+              <text x="866" y="248" text-anchor="middle" fill="#fff" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Traffic &amp; Air</text>
+              <text x="866" y="264" text-anchor="middle" fill="#94a7c4" font-family="Inter, sans-serif" font-size="10.5">Verkehr &amp; Luft</text>
             </g>
           </svg>
         </div>
-      </section>
 
-      <!-- LINKED LIVE UNIT INSPECTOR + OFFICE PHOTO (7 + 5 Cols) -->
-      <section class="col-7" data-reveal>
-        <div class="mdt-shell" data-mdt style="height:100%;">
-          <div class="mdt-topbar">
-            <span style="font-family:var(--font-mono);font-size:.72rem;color:var(--cyan);font-weight:700;">UNIT-AKTE // AUSWAHL OBEN ODER HIER</span>
-            <div style="display:flex;gap:5px;flex-wrap:wrap;">
-              <button class="filter-btn is-active" type="button" data-target="u-pd">PD</button>
-              <button class="filter-btn" type="button" data-target="u-pa">PA</button>
-              <button class="filter-btn" type="button" data-target="u-swat">SWAT</button>
-              <button class="filter-btn" type="button" data-target="u-cid">CID</button>
-              <button class="filter-btn" type="button" data-target="u-ia">IA</button>
-              <button class="filter-btn" type="button" data-target="u-asu">ASU</button>
+        <!-- 6 CLEAN DEPARTMENT SHEETS (3x2 Spacious Grid) -->
+        <div class="grid-3">
+          <article class="dossier-box" data-reveal>
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg></span>
+              <span class="tag tag-blue">UNIT 01 // PD</span>
             </div>
-          </div>
+            <h3 class="h3">Patrol Division</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.93rem;">
+              Das Rückgrat im täglichen Dienst: Streifenfahrten, Notrufe, Verkehrskontrollen und Erstmaßnahmen in ganz Los Santos.
+            </p>
+            <ul class="tac-list">
+              <li>Einstieg ab Rang 06 (Officer I)</li>
+              <li>Sichtbare 24/7-Präsenz im Stadtgebiet</li>
+              <li>Fundament vor jeder Spezialisierung</li>
+            </ul>
+          </article>
 
-          <div class="mdt-screen">
-            <div class="mdt-pane is-active" id="u-pd">
-              <span class="pill-badge blue">01 // Patrol Division</span>
-              <h2 class="h-section" style="margin-top:8px;">Das Rückgrat auf den Straßen von Los Santos</h2>
-              <p style="margin-top:8px;color:var(--muted);">Normale Streifenfahrten, Notrufe, Verkehrskontrollen und Erstmaßnahmen. Jeder Officer wächst hier rein, bevor er in eine Spezialeinheit wechselt.</p>
-              <div class="kv-stack">
-                <div class="kv-line"><span>Einstieg ab</span><b>Rang 06 · Officer I</b></div>
-                <div class="kv-line"><span>Schichtleitung</span><b>Sergeants (Rang 19–21)</b></div>
-                <div class="kv-line"><span>Hauptaufgabe</span><b>24/7 Präsenz &amp; Bürgerkontakt</b></div>
-              </div>
+          <article class="dossier-box" data-reveal style="--d:1">
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+              <span class="tag tag-blue">UNIT 02 // PA</span>
             </div>
+            <h3 class="h3">Police Academy &amp; HR</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.93rem;">
+              Verantwortlich für Bewerbungsrunden, Grundausbildung, FTO-Praxisstreifen und faire Prüfungsabnahmen.
+            </p>
+            <ul class="tac-list">
+              <li>Ausbilder ab Rang 13 (FTO)</li>
+              <li>Praxisnahe Begleitung statt Trocken-Theorie</li>
+              <li>Sauberes Onboarding neuer Bewerber</li>
+            </ul>
+          </article>
 
-            <div class="mdt-pane" id="u-pa">
-              <span class="pill-badge cyan">02 // Police Academy &amp; HR</span>
-              <h2 class="h-section" style="margin-top:8px;">Echte Praxis-Ausbildung statt langweiliger Vorlesungen</h2>
-              <p style="margin-top:8px;color:var(--muted);">Unsere Field Training Officers (FTOs) führen Bewerbungsgespräche, bringen neuen Recruits Funk &amp; Gesetze verständlich bei und fahren sofort mit ihnen raus.</p>
-              <div class="kv-stack">
-                <div class="kv-line"><span>Ausbilder-Rang</span><b>Ab Rang 13 · FTO</b></div>
-                <div class="kv-line"><span>Betreut</span><b>Ränge 02 bis 05</b></div>
-                <div class="kv-line"><span>Hauptaufgabe</span><b>Bewerbungen, Praxisstreifen &amp; Prüfungen</b></div>
-              </div>
+          <article class="dossier-box" data-reveal style="--d:2">
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg></span>
+              <span class="tag tag-blue">UNIT 03 // SWAT</span>
             </div>
+            <h3 class="h3">S.W.A.T. Spezialeinheit</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.93rem;">
+              Taktische Einheit für Geiselnahmen, Shoprobs, Razzien und gefährliche Zugriffe in Abstimmung mit Verhandlungsführern.
+            </p>
+            <ul class="tac-list">
+              <li>Operator ab Rang 16 nach Sichtung</li>
+              <li>Regelmäßige Taktik- und Zugriffstrainings</li>
+              <li>Enge Kooperation mit FIB &amp; SAHP</li>
+            </ul>
+          </article>
 
-            <div class="mdt-pane" id="u-swat">
-              <span class="pill-badge emerald">03 // S.W.A.T. Unit</span>
-              <h2 class="h-section" style="margin-top:8px;">Taktik &amp; Disziplin für Hochrisiko-Einsätze</h2>
-              <p style="margin-top:8px;color:var(--muted);">Zuständig für Geiselnahmen, Shoprobs, Razzien und Zugriffe. Trainiert regelmäßig Häuserkampf, Funkruhe und saubere Koordination mit Verhandlungsführern.</p>
-              <div class="kv-stack">
-                <div class="kv-line"><span>Operator-Rang</span><b>Rang 16 · S.W.A.T. Operator</b></div>
-                <div class="kv-line"><span>Aufnahme</span><b>Sichtung &amp; Taktik-Prüfung</b></div>
-                <div class="kv-line"><span>Partner</span><b>Enge Abstimmung mit FIB &amp; SAHP</b></div>
-              </div>
+          <article class="dossier-box" data-reveal>
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+              <span class="tag tag-blue">UNIT 04 // CID</span>
             </div>
+            <h3 class="h3">Detective Bureau</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.93rem;">
+              Ermittlungsdienst gegen organisierte Kriminalität: Beweissicherung, Zeugenbefragungen und rechtssichere Fallakten.
+            </p>
+            <ul class="tac-list">
+              <li>Einstieg ab Rang 14 (Junior Detective)</li>
+              <li>Direkte Aktenarbeit mit Staatsanwaltschaft (GOV)</li>
+              <li>Ruhiges, langfristiges Ermittlungs-RP</li>
+            </ul>
+          </article>
 
-            <div class="mdt-pane" id="u-cid">
-              <span class="pill-badge blue">04 // Detective Bureau (CID)</span>
-              <h2 class="h-section" style="margin-top:8px;">Spurensicherung, Verhöre &amp; saubere Ermittlungsakten</h2>
-              <p style="margin-top:8px;color:var(--muted);">Ermittelt langfristig gegen organisierte Kriminalität und Gangs, befragt Zeugen und liefert der Staatsanwaltschaft (GOV) und dem FIB stichfeste Akten.</p>
-              <div class="kv-stack">
-                <div class="kv-line"><span>Einstieg ab</span><b>Rang 14 · Junior Detective</b></div>
-                <div class="kv-line"><span>Voll-Ermittler</span><b>Rang 15 · Detective</b></div>
-                <div class="kv-line"><span>Fokus</span><b>Tiefgehendes Ermittlungs-RP</b></div>
-              </div>
+          <article class="dossier-box" data-reveal style="--d:1">
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="m3 14 2-7 2 7a2 2 0 0 1-4 0zM17 14l2-7 2 7a2 2 0 0 1-4 0z"/></svg></span>
+              <span class="tag tag-blue">UNIT 05 // IA</span>
             </div>
+            <h3 class="h3">Internal Affairs</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.93rem;">
+              Unabhängige Dienstaufsicht für Bürgerbeschwerden und interne Vorfälle – komplett neutral und faktenbasiert.
+            </p>
+            <ul class="tac-list">
+              <li>Inspector auf Rang 22 (direkt an Leitung)</li>
+              <li>Anhörung beider Seiten ohne Vorverurteilung</li>
+              <li>Schutz vor Regelbrüchen &amp; Orga-Warns</li>
+            </ul>
+          </article>
 
-            <div class="mdt-pane" id="u-ia">
-              <span class="pill-badge cyan">05 // Internal Affairs</span>
-              <h2 class="h-section" style="margin-top:8px;">Neutrale Dienstaufsicht ohne Wegschauen</h2>
-              <p style="margin-top:8px;color:var(--muted);">Prüft Bürgerbeschwerden und interne Vorfälle komplett unparteiisch. Hört beide Seiten an und schützt das LSPD vor Fehlverhalten und Orga-Warns.</p>
-              <div class="kv-stack">
-                <div class="kv-line"><span>Inspector-Rang</span><b>Rang 22 · IA Inspector</b></div>
-                <div class="kv-line"><span>Anbindung</span><b>Direkt an die Leitungsebene</b></div>
-                <div class="kv-line"><span>Grundsatz</span><b>100 % Fakten statt Freundschaft</b></div>
-              </div>
+          <article class="dossier-box" data-reveal style="--d:2">
+            <div class="box-head">
+              <span class="tac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 12 20 4"/><circle cx="12" cy="12" r="2"/></svg></span>
+              <span class="tag tag-blue">UNIT 06 // ASU</span>
             </div>
-
-            <div class="mdt-pane" id="u-asu">
-              <span class="pill-badge emerald">06 // Traffic &amp; Air Support (ASU)</span>
-              <h2 class="h-section" style="margin-top:8px;">Übersicht aus dem Helikopter &amp; Ordnung auf den Straßen</h2>
-              <p style="margin-top:8px;color:var(--muted);">Übernimmt bei Fluchten die Luftaufklärung, gibt ruhige Calls an die Streifen am Boden und organisiert Schwerpunktkontrollen sowie Fahrtrainings.</p>
-              <div class="kv-stack">
-                <div class="kv-line"><span>Spezialisten-Rang</span><b>Rang 12 · Traffic &amp; Air</b></div>
-                <div class="kv-line"><span>Voraussetzung</span><b>Flug- &amp; Pursuit-Lizenz</b></div>
-                <div class="kv-line"><span>Vorteil</span><b>Koordinierte Verfolgungen ohne Geramme</b></div>
-              </div>
-            </div>
-          </div>
+            <h3 class="h3">Traffic &amp; Air Support</h3>
+            <p style="margin-top:8px;color:var(--muted);font-size:.93rem;">
+              Luftaufklärung per Helikopter bei Verfolgungsjagden sowie Organisation von Verkehrsschwerpunkten in der Stadt.
+            </p>
+            <ul class="tac-list">
+              <li>Spezialist ab Rang 12 mit Fluglizenz</li>
+              <li>Ruhige Luft-Calls statt Chaos am Boden</li>
+              <li>Fahrsicherheits-Aktionen für Bürger</li>
+            </ul>
+          </article>
         </div>
-      </section>
 
-      <section class="tile glare-tile col-5" data-reveal style="--d:1" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
-        <div class="photo-card">
-          <img src="assets/img/mrpd-offices.jpg" alt="Büros und Arbeitsbereich im Mission Row PD">
-          <div class="photo-cap">
-            <div><small>Mission Row · Bullpen</small><strong>Kurze Wege zwischen allen Units</strong></div>
-            <span class="pill-badge cyan">Vollbild ↗</span>
-          </div>
-        </div>
-        <div>
-          <h3 class="h-card">Jede Unit hat einen festen Captain (Rang 25)</h3>
-          <p style="margin-top:6px;color:var(--muted);font-size:.9rem;">
-            Abteilungsleiter bekommen bei mir echte Verantwortung für ihr Team, statt bei jeder Kleinigkeit betteln zu müssen – bleiben aber im wöchentlichen Austausch eng mit der Leitung verbunden.
-          </p>
-        </div>
-      </section>
+        <figure class="photo-frame" data-reveal style="margin-top:28px;">
+          <img src="assets/img/mrpd-offices.jpg" alt="Innenbereich und Büros der Abteilungen im Mission Row Police Department">
+          <figcaption class="photo-frame-cap">
+            <div>
+              <small>MISSION ROW HQ // INNENDIENST &amp; BÜROS</small>
+              <strong>Arbeitsbereich für Einsatzleitung, Detectives und Abteilungsleiter</strong>
+            </div>
+            <span class="tag tag-blue">VOLLBILD ↗</span>
+          </figcaption>
+        </figure>
 
-      <div class="col-12" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;" data-reveal>
-        <a class="btn-soft" href="rp-konzept.html">← Modul 02: RP-Plan</a>
-        <a class="btn-action" href="rangkonzept.html">
-          Weiter zu Modul 04: Rang-Datenbank (30–01)
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
-        </a>
+        <div class="pager-row" data-reveal>
+          <a class="pager-box" href="rp-konzept.html">
+            <small>← Zurück</small>
+            <strong>02 · RP-Konzept &amp; Einsatzprotokolle</strong>
+          </a>
+          <a class="pager-box next" href="rangkonzept.html">
+            <small>Nächste Akte →</small>
+            <strong>04 · Rangkonzept 30 bis 01</strong>
+          </a>
+        </div>
       </div>
-
-    </div>
+    </section>
   </main>
 
-  <nav class="spatial-dock" aria-label="Hauptnavigation">
-    <a class="dock-item" href="index.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>
-      <span class="dock-label">Akte</span>
-    </a>
-    <a class="dock-item" href="warum-ich.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-      <span class="dock-label">Warum ich</span>
-    </a>
-    <a class="dock-item" href="rp-konzept.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-      <span class="dock-label">RP-Plan</span>
-    </a>
-    <a class="dock-item" href="abteilungen.html" aria-current="page">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M10.5 7.5 6.5 16.5M13.5 7.5l4 9"/></svg></span>
-      <span class="dock-label">Units</span>
-    </a>
-    <a class="dock-item" href="rangkonzept.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="m9 12 2 2 4-4"/></svg></span>
-      <span class="dock-label">Ränge</span>
-    </a>
-    <a class="dock-item" href="schlusswort.html">
-      <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M15 9h2M15 13h2M7 16h10"/></svg></span>
-      <span class="dock-label">Finale</span>
-    </a>
-  </nav>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/lspd-wappen.png" alt="LSPD Wappen" width="24" height="24">
+        <img src="assets/img/gov-wappen.png" alt="City of Los Santos Wappen" width="24" height="24">
+        <span>LSPD BEWERBUNGSAKTE // <strong>SCOTT SANCHEZ (#170396)</strong></span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">00 Akte</a>
+        <a href="warum-ich.html">01 Qualifikation</a>
+        <a href="rp-konzept.html">02 RP-Konzept</a>
+        <a href="abteilungen.html">03 Abteilungen</a>
+        <a href="rangkonzept.html">04 Ränge</a>
+        <a href="schlusswort.html">05 Abschluss</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
