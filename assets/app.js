@@ -384,13 +384,16 @@
       const info = rankDetails[num];
       currentRankNum = num;
 
-      modalRankNum.textContent = `Rang ${String(num).padStart(2, '0')}`;
+      modalRankNum.textContent = `Rang ${String(num).padStart(2, '0')} / 30`;
       modalTier.textContent = info.tier;
       modalTitle.textContent = row ? row.querySelector('.rank-title').textContent : `Rang ${num}`;
       modalDesc.textContent = row ? row.querySelector('.rank-desc').textContent : '';
       modalTasks.innerHTML = info.tasks.map((t) => `<li>${t}</li>`).join('');
       modalReq.textContent = info.req;
       modalPerms.textContent = info.perms;
+
+      const progressFill = document.querySelector('#modal-progress-fill');
+      if (progressFill) progressFill.style.width = `${Math.round((num / 30) * 100)}%`;
 
       if (modalHigher) modalHigher.disabled = num >= 30;
       if (modalLower) modalLower.disabled = num <= 1;
@@ -432,9 +435,101 @@
       if (currentRankNum && currentRankNum > 1) openRankModal(currentRankNum - 1);
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modalBackdrop?.classList.contains('is-open')) {
-        closeRankModal();
-      }
+      if (!modalBackdrop?.classList.contains('is-open')) return;
+      if (e.key === 'Escape') closeRankModal();
+      if (e.key === 'ArrowLeft' && currentRankNum && currentRankNum < 30) openRankModal(currentRankNum + 1);
+      if (e.key === 'ArrowRight' && currentRankNum && currentRankNum > 1) openRankModal(currentRankNum - 1);
     });
   }
+
+  /* ---------- Photo Lightbox (Mission Row PD Bilder) ---------- */
+  const mediaFrames = document.querySelectorAll('.media-frame');
+  if (mediaFrames.length > 0) {
+    const lb = document.createElement('div');
+    lb.className = 'lightbox-backdrop';
+    lb.setAttribute('aria-hidden', 'true');
+    lb.innerHTML = `
+      <div class="lightbox-inner" role="dialog" aria-modal="true" aria-label="Bildansicht">
+        <img src="" alt="">
+        <div class="lightbox-bar">
+          <span class="lightbox-caption"></span>
+          <button type="button" class="rank-modal-close" aria-label="Bild schließen">×</button>
+        </div>
+      </div>`;
+    document.body.appendChild(lb);
+
+    const lbImg = lb.querySelector('img');
+    const lbCap = lb.querySelector('.lightbox-caption');
+    const lbClose = lb.querySelector('.rank-modal-close');
+
+    const closeLb = () => {
+      lb.classList.remove('is-open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    };
+
+    mediaFrames.forEach((frame) => {
+      const img = frame.querySelector('img');
+      if (!img) return;
+      const hint = document.createElement('span');
+      hint.className = 'media-zoom-hint';
+      hint.textContent = 'Vergrößern';
+      frame.appendChild(hint);
+
+      frame.addEventListener('click', () => {
+        lbImg.src = img.currentSrc || img.src;
+        lbImg.alt = img.alt;
+        const capStrong = frame.querySelector('figcaption strong');
+        lbCap.textContent = capStrong ? capStrong.textContent : img.alt;
+        lb.classList.add('is-open');
+        lb.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    lbClose?.addEventListener('click', closeLb);
+    lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb();
+    });
+  }
+
+  /* ---------- Copy-to-Clipboard Toast ---------- */
+  const copyEls = document.querySelectorAll('[data-copy]');
+  if (copyEls.length > 0) {
+    const toast = document.createElement('div');
+    toast.className = 'copy-toast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+
+    let toastTimer = null;
+    copyEls.forEach((el) => {
+      el.setAttribute('title', 'Klicken zum Kopieren');
+      el.addEventListener('click', async () => {
+        const val = el.getAttribute('data-copy');
+        if (!val) return;
+        try {
+          await navigator.clipboard.writeText(val);
+          toast.textContent = `Kopiert: ${val}`;
+          toast.classList.add('is-open');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => toast.classList.remove('is-open'), 1900);
+        } catch { /* ignore */ }
+      });
+    });
+  }
+
+  /* ---------- Floating Back-to-Top Button ---------- */
+  const topBtn = document.createElement('button');
+  topBtn.type = 'button';
+  topBtn.className = 'back-to-top';
+  topBtn.setAttribute('aria-label', 'Nach oben scrollen');
+  topBtn.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>`;
+  document.body.appendChild(topBtn);
+
+  const syncTopBtn = () => topBtn.classList.toggle('is-visible', window.scrollY > 380);
+  syncTopBtn();
+  window.addEventListener('scroll', syncTopBtn, { passive: true });
+  topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 })();
