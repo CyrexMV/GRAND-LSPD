@@ -39,10 +39,10 @@
   --b3: light-dark(#1d4ed8, #2563eb);
   --on-accent: #ffffff;
 
-  /* Secondary Badge Gold (subtle accent for Chief/Gov) */
-  --gold: light-dark(#9a6b12, #e9c46a);
-  --gold-soft: light-dark(rgb(154 107 18 / .1), rgb(233 196 106 / .11));
-  --gold-line: light-dark(rgb(154 107 18 / .34), rgb(233 196 106 / .36));
+  /* Secondary LSPD Sky / Ice Blue (einheitlich wie RP verbessern) */
+  --gold: light-dark(#0284c7, #38bdf8);
+  --gold-soft: light-dark(rgb(2 132 199 / .1), rgb(56 189 248 / .14));
+  --gold-line: light-dark(rgb(2 132 199 / .36), rgb(56 189 248 / .42));
 
   --ic: var(--accent-bright);
   --ic-soft: var(--accent-soft);
@@ -1087,11 +1087,11 @@ p, li { text-wrap: pretty; }
   cursor: not-allowed;
 }
 
-.rank-row[data-tier="executive"] { border-left: 3px solid var(--gold); }
-.rank-row[data-tier="command"] { border-left: 3px solid var(--purple); }
+.rank-row[data-tier="executive"] { border-left: 3px solid #60a5fa; }
+.rank-row[data-tier="command"] { border-left: 3px solid #3b82f6; }
 .rank-row[data-tier="supervisor"] { border-left: 3px solid #2563eb; }
-.rank-row[data-tier="specialist"] { border-left: 3px solid var(--success); }
-.rank-row[data-tier="patrol"] { border-left: 3px solid #38bdf8; }
+.rank-row[data-tier="specialist"] { border-left: 3px solid #38bdf8; }
+.rank-row[data-tier="patrol"] { border-left: 3px solid #0ea5e9; }
 .rank-row[data-tier="academy"] { border-left: 3px solid var(--subtle); }
 
 .rank-num {
